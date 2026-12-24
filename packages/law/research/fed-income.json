@@ -1,0 +1,2845 @@
+{
+  "2025": {
+    "brackets": {
+      "single": {
+        "v": [
+          [
+            11925,
+            "0.10"
+          ],
+          [
+            48475,
+            "0.12"
+          ],
+          [
+            103350,
+            "0.22"
+          ],
+          [
+            197300,
+            "0.24"
+          ],
+          [
+            250525,
+            "0.32"
+          ],
+          [
+            626350,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2024-40 §2.01 Table 3 (§1(j)(2)(C), Unmarried Individuals)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "Over $626,350 $187,031.50 plus 37% of the excess over $626,350",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+      },
+      "mfj": {
+        "v": [
+          [
+            23850,
+            "0.10"
+          ],
+          [
+            96950,
+            "0.12"
+          ],
+          [
+            206700,
+            "0.22"
+          ],
+          [
+            394600,
+            "0.24"
+          ],
+          [
+            501050,
+            "0.32"
+          ],
+          [
+            751600,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2024-40 §2.01 Table 1 (§1(j)(2)(A), Married Filing Jointly / Surviving Spouses)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "Over $751,600 $202,154.50 plus 37% of the excess over $751,600",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+      },
+      "mfs": {
+        "v": [
+          [
+            11925,
+            "0.10"
+          ],
+          [
+            48475,
+            "0.12"
+          ],
+          [
+            103350,
+            "0.22"
+          ],
+          [
+            197300,
+            "0.24"
+          ],
+          [
+            250525,
+            "0.32"
+          ],
+          [
+            375800,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2024-40 §2.01 Table 4 (§1(j)(2)(D), Married Filing Separately)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "Over $375,800 $101,077.25 plus 37% of the excess over $375,800",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+      },
+      "hoh": {
+        "v": [
+          [
+            17000,
+            "0.10"
+          ],
+          [
+            64850,
+            "0.12"
+          ],
+          [
+            103350,
+            "0.22"
+          ],
+          [
+            197300,
+            "0.24"
+          ],
+          [
+            250500,
+            "0.32"
+          ],
+          [
+            626350,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2024-40 §2.01 Table 2 (§1(j)(2)(B), Heads of Households)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "Over $626,350 $187,031.50 plus 37% of the excess over $626,350",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+      }
+    },
+    "stdDeduction": {
+      "single": {
+        "v": 15750,
+        "src": "2025 Instructions for Form 1040, What's New p.6 (IRC §63(c)(7) as amended by P.L. 119-21 §70102; restated in Rev. Proc. 2025-32 §3.01)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+        "quote": "$15,750–Single or Married filing separately.",
+        "verified": true,
+        "note": "Supersedes the $15,000 in Rev. Proc. 2024-40 §2.15(1), which Rev. Proc. 2025-32 §3.01 removed."
+      },
+      "mfj": {
+        "v": 31500,
+        "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+        "quote": "$31,500–Married filing jointly or Qualifying surviving spouse.",
+        "verified": true,
+        "note": "Supersedes the $30,000 in Rev. Proc. 2024-40."
+      },
+      "mfs": {
+        "v": 15750,
+        "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+        "quote": "$15,750–Single or Married filing separately.",
+        "verified": true,
+        "note": "Supersedes the $15,000 in Rev. Proc. 2024-40."
+      },
+      "hoh": {
+        "v": 23625,
+        "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+        "quote": "$23,625–Head of household.",
+        "verified": true,
+        "note": "Supersedes the $22,500 in Rev. Proc. 2024-40."
+      }
+    },
+    "stdAdditional": {
+      "married": {
+        "v": 1600,
+        "src": "Rev. Proc. 2024-40 §2.15(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "for the aged or the blind is $1,600. The additional standard deduction amount is increased to $2,000 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind), per person. Not changed by OBBBA (only §2.15(1) of Rev. Proc. 2024-40 was removed). Confirmed by 2025 Instructions for Form 1040 p.35 worksheet line 4b: 'multiply the number on line 1 by $1,600 ($2,000 if single or head of household)'. Applies to married (joint or separate) and qualifying surviving spouse."
+      },
+      "unmarried": {
+        "v": 2000,
+        "src": "Rev. Proc. 2024-40 §2.15(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+        "quote": "for the aged or the blind is $1,600. The additional standard deduction amount is increased to $2,000 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind), per person. Not changed by OBBBA (only §2.15(1) of Rev. Proc. 2024-40 was removed). Confirmed by 2025 Instructions for Form 1040 p.35 worksheet line 4b: 'multiply the number on line 1 by $1,600 ($2,000 if single or head of household)'. Applies to single and head of household."
+      }
+    },
+    "stdDependentMin": {
+      "v": 1350,
+      "src": "Rev. Proc. 2024-40 §2.15(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+      "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual’s earned income.",
+      "verified": true,
+      "note": "Not changed by OBBBA. Confirmed by 2025 Instructions for Form 1040 p.35 (Standard Deduction Worksheet for Dependents). Result is capped at the regular standard deduction for the filing status."
+    },
+    "stdDependentEarnedAdd": {
+      "v": 450,
+      "src": "Rev. Proc. 2024-40 §2.15(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+      "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual’s earned income.",
+      "verified": true,
+      "note": "Earned income + $450, if greater than $1,350, up to the regular standard deduction."
+    },
+    "seniorDeduction": {
+      "amount": {
+        "v": 6000,
+        "src": "IRC §151(d)(5)(C)(i) (added by P.L. 119-21 §70103)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "there shall be allowed a deduction in an amount equal to $6,000 for each qualified individual with respect to the taxpayer",
+        "verified": true,
+        "note": "Per qualified individual (taxpayer age 65+ by year end, and spouse age 65+ on a joint return): up to $12,000 on a joint return. Allowed whether or not the taxpayer itemizes; in addition to the §63(f) additional standard deduction. If married, a joint return is required (no deduction for MFS). SSN of the qualified individual required. 2025 IRS confirmation: 2025 Schedule 1-A Part V lines 31-37 and 2025 Instructions for Form 1040 (What's New; Schedule 1-A Part V)."
+      },
+      "phaseoutStartMfj": {
+        "v": 150000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. MAGI = AGI plus amounts excluded under §§911, 931, 933."
+      },
+      "phaseoutStartOther": {
+        "v": 75000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. Applies to single, head of household, qualifying surviving spouse."
+      },
+      "phaseoutRate": {
+        "v": "0.06",
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "the $6,000 amount in clause (i) shall be reduced (but not below zero) by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000",
+        "verified": true,
+        "note": "The reduction applies to EACH $6,000 amount (per qualified individual). On a joint return with two qualified individuals the combined $12,000 is reduced by 12% of excess MAGI; fully phased out at MAGI $175,000 (other) / $250,000 (joint) [derived: 6,000/0.06 = 100,000 above the threshold]. 2025 Schedule 1-A line 34: 'Multiply line 33 by 6% (0.06)', then lines 36a/36b each take the reduced amount."
+      },
+      "firstYear": {
+        "v": 2025,
+        "src": "P.L. 119-21 §70103(c), effective-date note under IRC §151",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "The amendments made by this section [amending this section and section 6213 of this title] shall apply to taxable years beginning after December 31, 2024.”",
+        "verified": true
+      },
+      "lastYear": {
+        "v": 2028,
+        "src": "IRC §151(d)(5)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "In the case of a taxable year beginning before January 1, 2029, there shall be allowed a deduction",
+        "verified": true,
+        "note": "Applies to tax years 2025, 2026, 2027 and 2028; expires for tax years beginning on or after Jan. 1, 2029."
+      }
+    },
+    "capGains": {
+      "zeroRateMax": {
+        "single": {
+          "v": 48350,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "All Other Individuals $48,350 $533,400",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "mfj": {
+          "v": 96700,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Married Individuals Filing Joint Returns and Surviving Spouse $96,700 $600,050",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "mfs": {
+          "v": 48350,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Married Individuals Filing Separate Returns $48,350 $300,000",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "hoh": {
+          "v": 64750,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Heads of Household $64,750 $566,700",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        }
+      },
+      "fifteenRateMax": {
+        "single": {
+          "v": 533400,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "All Other Individuals $48,350 $533,400",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "mfj": {
+          "v": 600050,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Married Individuals Filing Joint Returns and Surviving Spouse $96,700 $600,050",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "mfs": {
+          "v": 300000,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Married Individuals Filing Separate Returns $48,350 $300,000",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        },
+        "hoh": {
+          "v": 566700,
+          "src": "Rev. Proc. 2024-40 §2.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Heads of Household $64,750 $566,700",
+          "verified": true,
+          "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+        }
+      }
+    },
+    "amt": {
+      "exemption": {
+        "single": {
+          "v": 88100,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+          "verified": true
+        },
+        "mfj": {
+          "v": 137000,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+          "verified": true
+        },
+        "mfs": {
+          "v": 68500,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+          "verified": true
+        }
+      },
+      "phaseoutStart": {
+        "single": {
+          "v": 626350,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+          "verified": true
+        },
+        "mfj": {
+          "v": 1252700,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+          "verified": true
+        },
+        "mfs": {
+          "v": 626350,
+          "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+          "verified": true,
+          "note": "MFS filers above the complete phase-out ($900,350) must also add back up to $68,500 (25% of excess) to AMTI per §55(d)(2) flush language / Form 6251 line 4 instructions."
+        }
+      },
+      "phaseoutRate": {
+        "v": "0.25",
+        "src": "2025 Instructions for Form 6251, Exemption Worksheet line 5 (IRC §55(d)(2))",
+        "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+        "quote": "Multiply line 4 by 25% (0.25)",
+        "verified": true,
+        "note": "25% for 2025. OBBBA §70107 raises this to 50% only for tax years beginning after Dec. 31, 2025. Complete phase-out 2025 (Rev. Proc. 2024-40): $978,750 single, $1,800,700 MFJ, $900,350 MFS."
+      },
+      "rate28Threshold": {
+        "other": {
+          "v": 239100,
+          "src": "2025 Instructions for Form 6251, What's New (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "the 26% tax rate applies to the first $239,100 ($119,550 if",
+          "verified": true,
+          "note": "26% applies to AMT taxable excess (AMTI minus exemption) up to this amount; 28% above."
+        },
+        "mfs": {
+          "v": 119550,
+          "src": "2025 Instructions for Form 6251, What's New (also Rev. Proc. 2024-40 §2.11)",
+          "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+          "quote": "the 26% tax rate applies to the first $239,100 ($119,550 if",
+          "verified": true
+        }
+      }
+    },
+    "qbi": {
+      "threshold": {
+        "mfj": {
+          "v": 394600,
+          "src": "Rev. Proc. 2024-40 §2.27 (confirmed by 2025 Form 8995-A line 21)",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "Married Individuals Filing Joint Returns $394,600 $494,600",
+          "verified": true
+        },
+        "other": {
+          "v": 197300,
+          "src": "Rev. Proc. 2024-40 §2.27 (confirmed by 2025 Form 8995-A line 21)",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+          "quote": "All Other Returns $197,300 $247,300",
+          "verified": true,
+          "note": "For 2025 married filing separately is also $197,300."
+        }
+      },
+      "phaseInRange": {
+        "mfj": {
+          "v": 100000,
+          "src": "2025 Form 8995-A, Part III line 23 (pre-OBBBA IRC §199A(b)(3)(B))",
+          "url": "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+          "quote": "Phase-in range. Enter $50,000 ($100,000 if",
+          "verified": true,
+          "note": "Width of the phase-in range above the threshold: 2025 range ends at $494,600 MFJ."
+        },
+        "other": {
+          "v": 50000,
+          "src": "2025 Form 8995-A, Part III line 23 (pre-OBBBA IRC §199A(b)(3)(B))",
+          "url": "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+          "quote": "Phase-in range. Enter $50,000 ($100,000 if",
+          "verified": true,
+          "note": "Width of the phase-in range above the threshold: 2025 range ends at $247,300."
+        }
+      },
+      "minDeduction": {
+        "v": null,
+        "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+        "verified": true,
+        "note": "not in effect"
+      },
+      "minQbiForMinDeduction": {
+        "v": null,
+        "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+        "verified": true,
+        "note": "not in effect"
+      },
+      "minDeductionRule": {
+        "v": null,
+        "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+        "verified": true,
+        "note": "not in effect for 2025; the §199A(i) minimum deduction first applies to tax years beginning after Dec. 31, 2025."
+      }
+    },
+    "salt": {
+      "cap": {
+        "v": 40000,
+        "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(A)(i) as amended by P.L. 119-21 §70120)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "and property taxes has increased to $40,000 ($20,000 if married filing separately)",
+        "verified": true,
+        "note": "Schedule under IRC §164(b)(7)(A): 2025 $40,000; 2026 $40,400; 2027-2029 each 101% of the prior year's amount; tax years beginning after 2029: $10,000 (reverts in 2030). MFS = half."
+      },
+      "capMfs": {
+        "v": 20000,
+        "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(6)(B))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "and property taxes has increased to $40,000 ($20,000 if married filing separately)",
+        "verified": true,
+        "note": "Half the applicable limitation amount."
+      },
+      "phaseDownMagiStart": {
+        "v": 500000,
+        "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(B)(ii)(I))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+        "verified": true,
+        "note": "MAGI = AGI + amounts excluded under §§911, 931, 933. Threshold schedule: 2025 $500,000; 2026 $505,000; later years 101% of prior year; phase-down ends with tax years beginning before Jan. 1, 2030."
+      },
+      "phaseDownMagiStartMfs": {
+        "v": 250000,
+        "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(B)(i))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+        "verified": true
+      },
+      "phaseDownRate": {
+        "v": "0.30",
+        "src": "2025 Instructions for Schedule A, State and Local Tax Deduction Worksheet line 7 (IRC §164(b)(7)(B)(i))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "Multiply line 6 by 30% (0.30)",
+        "verified": true,
+        "note": "Cap is reduced by 30% of MAGI over the threshold, not below the floor. MFS mechanics per the IRS worksheet: start from the full $40,000, subtract 30% of MAGI over $250,000, floor at $10,000, THEN halve (worksheet line 10) - so the MFS cap falls 15 cents per dollar from $20,000 to $5,000."
+      },
+      "floor": {
+        "v": 10000,
+        "src": "2025 Instructions for Schedule A, Worksheet line 9 (IRC §164(b)(7)(B)(iii))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "Enter the larger of the amount on line 8 or $10,000",
+        "verified": true,
+        "note": "Fully phased down to $10,000 at MAGI of $600,000 in 2025 [derived: 500,000 + 30,000/0.30]."
+      },
+      "floorMfs": {
+        "v": 5000,
+        "src": "2025 Instructions for Schedule A, What's New",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+        "verified": true,
+        "note": "Half of $10,000; reached at MAGI of $350,000 for MFS in 2025 [derived]."
+      }
+    },
+    "itemized": {
+      "medicalFloorPct": {
+        "v": "0.075",
+        "src": "2025 Schedule A (Form 1040) line 3 (IRC §213(a))",
+        "url": "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf",
+        "quote": "Multiply line 2 by 7.5% (0.075)",
+        "verified": true
+      },
+      "charitableFloorPctAgi": {
+        "v": null,
+        "src": "P.L. 119-21 §70425(c), effective-date note under IRC §170",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "Pub. L. 119-21, title VII, § 70425(c), July 4, 2025, 139 Stat. 237, provided that:",
+        "verified": true,
+        "note": "not in effect for 2025. The 0.5%-of-contribution-base floor (IRC §170(b)(1)(I)) first applies to tax years beginning after Dec. 31, 2025 (first year 2026)."
+      },
+      "overallLimitRule": {
+        "v": "No overall limitation on itemized deductions applies for 2025. Former §68 (the 'Pease' limitation) did not apply to tax years beginning after 2017 and before 2026; the new §68 (2/37 reduction for taxpayers in the 37% bracket) applies only to tax years beginning after Dec. 31, 2025.",
+        "src": "IRC §68, 2025 amendment note and P.L. 119-21 §70111(c) effective-date note",
+        "url": "https://uscode.house.gov/us/usc/t26/s68",
+        "quote": "this section not applying to any taxable year beginning after Dec. 31, 2017, and before Jan. 1, 2026.",
+        "verified": true
+      },
+      "nonItemizerCharitable": {
+        "mfj": {
+          "v": null,
+          "src": "P.L. 119-21 §70424(b), effective-date note under IRC §170",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "Pub. L. 119-21, title VII, § 70424(b), July 4, 2025, 139 Stat. 235, provided that:",
+          "verified": true,
+          "note": "not in effect for 2025 (no charitable deduction for non-itemizers). §170(p) as amended applies to tax years beginning after Dec. 31, 2025; first year 2026."
+        },
+        "other": {
+          "v": null,
+          "src": "P.L. 119-21 §70424(b), effective-date note under IRC §170",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "Pub. L. 119-21, title VII, § 70424(b), July 4, 2025, 139 Stat. 235, provided that:",
+          "verified": true,
+          "note": "not in effect for 2025 (no charitable deduction for non-itemizers). First year 2026."
+        }
+      },
+      "cashCharityAgiLimitPct": {
+        "v": "0.60",
+        "src": "IRC §170(b)(1)(G)(i) as in effect for 2025 (pre-amendment text quoted in the 2025 amendment note)",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "for any taxable year beginning after December 31, 2017, and before January 1, 2026, shall not exceed 60 percent of the taxpayer’s contribution base for such year.",
+        "verified": true,
+        "note": "60% of contribution base (AGI computed without NOL carryback) for cash gifts to §170(b)(1)(A) organizations (public charities etc.). The 2025 Schedule A instructions do not state the 60% figure directly (they refer to Pub. 526), so the statute is cited."
+      },
+      "mortgageDebtLimit": {
+        "v": 750000,
+        "src": "2025 Instructions for Schedule A, lines 8a-8c 'Limit on loans taken out after December 15, 2017' (IRC §163(h)(3)(F)(i)(II))",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+        "quote": "deduct home mortgage interest on up to $750,000 ($375,000 if you are married filing separately) of that debt",
+        "verified": true,
+        "note": "$375,000 if MFS. Debt incurred on or before Dec. 15, 2017 is grandfathered at $1,000,000 ($500,000 MFS) and reduces the $750,000 limit. Home-equity (non-acquisition) interest not deductible."
+      }
+    },
+    "ctc": {
+      "perChild": {
+        "v": 2200,
+        "src": "2025 Instructions for Schedule 8812, What's New (IRC §24(h)(2) as amended by P.L. 119-21 §70104)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040s8--2025.pdf",
+        "quote": "each qualifying child increased to $2,200.",
+        "verified": true,
+        "note": "Supersedes the pre-OBBBA $2,000. Qualifying child under 17 with a work-eligible SSN; at least one taxpayer SSN required."
+      },
+      "otherDependent": {
+        "v": 500,
+        "src": "IRC §24(h)(4)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be increased by $500 for each dependent of the taxpayer (as defined in section 152) other than a qualifying child",
+        "verified": true,
+        "note": "Credit for other dependents; nonrefundable; not indexed."
+      },
+      "refundableMax": {
+        "v": 1700,
+        "src": "2025 Instructions for Schedule 8812, Reminders (also Rev. Proc. 2024-40 §2.05)",
+        "url": "https://www.irs.gov/pub/irs-prior/i1040s8--2025.pdf",
+        "quote": "qualifying child is $1,700.",
+        "verified": true,
+        "note": "Maximum additional child tax credit (refundable portion) per qualifying child."
+      },
+      "phaseoutStartMfj": {
+        "v": 400000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed. Confirmed on 2025 Schedule 8812 line 9 ($400,000 MFJ; $200,000 all other filing statuses)."
+      },
+      "phaseoutStartOther": {
+        "v": 200000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed. Includes married filing separately."
+      },
+      "phaseoutPer1000": {
+        "v": 50,
+        "src": "IRC §24(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be reduced (but not below zero) by $50 for each $1,000 (or fraction thereof) by which the taxpayer’s modified adjusted gross income exceeds the threshold amount",
+        "verified": true,
+        "note": "$50 per $1,000 or fraction thereof (round the excess UP to the next $1,000), i.e. 5%. Applied to the combined CTC + other-dependent credit. 2025 Schedule 8812 lines 10-11: round excess up to next $1,000, multiply by 5%."
+      },
+      "earnedIncomeFloor": {
+        "v": 2500,
+        "src": "IRC §24(h)(6)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "Subsection (d)(1)(B)(i) shall be applied by substituting “$2,500” for “$3,000”.",
+        "verified": true,
+        "note": "Not indexed."
+      },
+      "refundableRate": {
+        "v": "0.15",
+        "src": "IRC §24(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "15 percent of so much of the taxpayer’s earned income (within the meaning of section 32) which is taken into account in computing taxable income",
+        "verified": true
+      }
+    },
+    "sec179": {
+      "limit": {
+        "v": 2500000,
+        "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(1) as amended by P.L. 119-21 §70306; Rev. Proc. 2025-32 §3.02)",
+        "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+        "quote": "deduction is $2,500,000. This limit is reduced by the amount",
+        "verified": true,
+        "note": "Supersedes the $1,250,000 in Rev. Proc. 2024-40 §2.25 (removed by Rev. Proc. 2025-32). Applies to property placed in service in tax years beginning after Dec. 31, 2024."
+      },
+      "phaseoutStart": {
+        "v": 4000000,
+        "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(2))",
+        "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+        "quote": "during the tax year exceeds $4,000,000.",
+        "verified": true,
+        "note": "Dollar-for-dollar reduction; supersedes the $3,130,000 in Rev. Proc. 2024-40. Fully phased out at $6,500,000 [derived]."
+      },
+      "suvLimit": {
+        "v": 31300,
+        "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(5)(A) as indexed)",
+        "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+        "quote": "(SUVs) placed in service in tax years beginning in 2025 is $31,300.",
+        "verified": true,
+        "note": "Originally in Rev. Proc. 2024-40 §2.25, which Rev. Proc. 2025-32 §3.02 removed in full without restating the SUV figure; the final 2025 Form 4562 instructions confirm $31,300."
+      }
+    },
+    "bonus": {
+      "rule": {
+        "v": "Property placed in service in tax year 2025: (1) Qualified property ACQUIRED AFTER Jan. 19, 2025 (acquisition is treated as occurring no later than the date a written binding contract is entered into): 100% bonus depreciation, permanent (IRC §168(k)(1)(A) as amended by P.L. 119-21 §70301). (2) Qualified property acquired BEFORE Jan. 20, 2025 (after Sept. 27, 2017) and placed in service in 2025: 40% (60% for long-production-period property and certain aircraft) under the pre-OBBBA phase-down. (3) Transitional election (§168(k)(10)): for qualified property placed in service during the FIRST tax year ending after Jan. 19, 2025, the taxpayer may elect 40% (60% for long-production-period property/certain aircraft) instead of 100%. Specified plants: 100% if planted/grafted after Jan. 19, 2025; 40% if before Jan. 20, 2025.",
+        "src": "2025 Instructions for Form 4562, What's New (IRC §168(k)(1), (k)(10); P.L. 119-21 §70301(c))",
+        "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+        "quote": "reinstated the 100% special depreciation allowance for certain qualified property acquired and placed in service after January 19, 2025",
+        "verified": true,
+        "note": "Also see 2025 Form 4562 instructions: 'However, you can elect to take a 40% special depreciation allowance (60% for long production period property and certain aircraft) for this property during first tax year ending after January 19, 2025'."
+      }
+    },
+    "excessBusinessLoss": {
+      "mfj": {
+        "v": 626000,
+        "src": "2025 Instructions for Form 461, Definitions - Threshold amount (also Rev. Proc. 2024-40 §2.32; 2025 Form 461 line 15)",
+        "url": "https://www.irs.gov/pub/irs-prior/i461--2025.pdf",
+        "quote": "$313,000 ($626,000 for taxpayers filing a joint return)",
+        "verified": true,
+        "note": "Not changed for 2025 by OBBBA."
+      },
+      "other": {
+        "v": 313000,
+        "src": "2025 Instructions for Form 461, Definitions - Threshold amount (also Rev. Proc. 2024-40 §2.32; 2025 Form 461 line 15)",
+        "url": "https://www.irs.gov/pub/irs-prior/i461--2025.pdf",
+        "quote": "$313,000 ($626,000 for taxpayers filing a joint return)",
+        "verified": true,
+        "note": "Not changed for 2025 by OBBBA."
+      }
+    },
+    "qcdLimit": {
+      "v": 108000,
+      "src": "2025 Instructions for Form 1040, lines 4a-4b Exception 3 (p.27) (IRC §408(d)(8)(A) as indexed)",
+      "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "quote": "year can’t be more than $108,000.",
+      "verified": true,
+      "note": "Per individual, age 70 1/2 or older; each spouse has a separate limit. Includes up to $54,000 one-time QCD to a split-interest entity."
+    },
+    "niit": {
+      "rate": {
+        "v": "0.038",
+        "src": "IRC §1411(a)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1411",
+        "quote": "a tax equal to 3.8 percent of the lesser of—",
+        "verified": true,
+        "note": "3.8% of the lesser of net investment income or the excess of MAGI over the threshold amount."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §1411(b)(1)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a taxpayer making a joint return under section 6013 or a surviving spouse (as defined in section 2(a)), $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Also applies to a surviving spouse (qualifying surviving spouse)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §1411(b)(2)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under paragraph (1), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. The 2025 Instructions for Form 1040 (Schedule 2 line 12) state $125,000 for married filing separately."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        }
+      }
+    },
+    "addlMedicare": {
+      "rate": {
+        "v": "0.009",
+        "src": "IRC §3101(b)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s3101",
+        "quote": "a tax equal to 0.9 percent of wages which are received with respect to employment",
+        "verified": true,
+        "note": "Also 0.9% on self-employment income above the threshold under IRC §1401(b)(2)."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §3101(b)(2)(A)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(A) in the case of a joint return, $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §3101(b)(2)(B)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under subparagraph (A), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages). Unlike the NIIT, a qualifying surviving spouse uses $200,000 here (no surviving-spouse rule in §3101(b)(2))."
+        }
+      }
+    },
+    "capitalLossLimit": {
+      "other": {
+        "v": 3000,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed. Net capital loss deductible against ordinary income per year."
+      },
+      "mfs": {
+        "v": 1500,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed."
+      }
+    },
+    "estSafeHarbor": {
+      "currentYearPct": {
+        "v": "0.90",
+        "src": "IRC §6654(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(i) 90 percent of the tax shown on the return for the taxable year",
+        "verified": true,
+        "note": "66 2/3% instead of 90% for qualifying farmers and fishermen (§6654(i))."
+      },
+      "priorYearPct": {
+        "v": "1.00",
+        "src": "IRC §6654(d)(1)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(ii) 100 percent of the tax shown on the return of the individual for the preceding taxable year.",
+        "verified": true,
+        "note": "Not available if the preceding tax year was not 12 months or no return was filed for it."
+      },
+      "priorYearPctHighIncome": {
+        "v": "1.10",
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "exceeds $150,000, clause (ii) of subparagraph (B) shall be applied by substituting “110 percent” for “100 percent”.",
+        "verified": true
+      },
+      "highIncomeAgi": {
+        "v": 150000,
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "If the adjusted gross income shown on the return of the individual for the preceding taxable year beginning in any calendar year exceeds $150,000",
+        "verified": true,
+        "note": "Test uses PRIOR-year AGI. Not indexed."
+      },
+      "highIncomeAgiMfs": {
+        "v": 75000,
+        "src": "IRC §6654(d)(1)(C)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "clause (i) shall be applied by substituting “$75,000” for “$150,000”.",
+        "verified": true,
+        "note": "Applies to a married individual filing a separate return for the CURRENT year (the year for which the installment is determined). Not indexed."
+      }
+    },
+    "passive": {
+      "specialAllowance": {
+        "v": 25000,
+        "src": "IRC §469(i)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "The aggregate amount to which paragraph (1) applies for any taxable year shall not exceed $25,000.",
+        "verified": true,
+        "note": "Not indexed. Requires active participation. MFS living apart all year: $12,500 with phase-out starting at $50,000 MAGI; MFS who lived with spouse at any time: no allowance (§469(i)(5))."
+      },
+      "phaseoutStart": {
+        "v": 100000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "AGI is modified per §469(i)(3)(E) (without taxable social security, §§85(c)/135/137 exclusions, §§219/221/250 deductions, passive losses). Not indexed."
+      },
+      "phaseoutEnd": {
+        "v": 150000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "DERIVED: $25,000 allowance reduced 50 cents per dollar over $100,000 reaches zero at $150,000 modified AGI. (MFS living apart: $50,000 to $75,000.)"
+      }
+    },
+    "nol": {
+      "limitPct": {
+        "v": "0.80",
+        "src": "IRC §172(a)(2)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s172",
+        "quote": "(ii) 80 percent of the excess (if any) of—",
+        "verified": true,
+        "note": "For tax years beginning after 2020: deduction for post-2017 NOLs limited to 80% of taxable income (computed without §§172, 199A, 250 deductions) remaining after pre-2018 NOL carryovers, which are deductible without the 80% limit."
+      }
+    },
+    "ssTaxability": {
+      "base1Single": {
+        "v": 25000,
+        "src": "IRC §86(c)(1)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $25,000,",
+        "verified": true,
+        "note": "Base amount (50% tier). Applies to single, HOH, QSS, and MFS who lived apart from spouse all year. Not indexed. Test amount = MAGI + 1/2 of benefits. Confirmed by the 2025 Social Security Benefits Worksheet (2025 Instructions for Form 1040 p.32, line 8)."
+      },
+      "base1Mfj": {
+        "v": 32000,
+        "src": "IRC §86(c)(1)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $32,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Base amount (50% tier). Not indexed."
+      },
+      "base2Single": {
+        "v": 34000,
+        "src": "IRC §86(c)(2)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $34,000,",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "base2Mfj": {
+        "v": 44000,
+        "src": "IRC §86(c)(2)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $44,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "mfsLivedTogether": {
+        "v": 0,
+        "src": "IRC §86(c)(1)(C) and (c)(2)(C)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(C) zero in the case of a taxpayer who—",
+        "verified": true,
+        "note": "Both the base amount and adjusted base amount are zero for a married taxpayer filing separately who did not live apart from the spouse at all times during the year."
+      }
+    }
+  },
+  "2026": {
+    "brackets": {
+      "single": {
+        "v": [
+          [
+            12400,
+            "0.10"
+          ],
+          [
+            50400,
+            "0.12"
+          ],
+          [
+            105700,
+            "0.22"
+          ],
+          [
+            201775,
+            "0.24"
+          ],
+          [
+            256225,
+            "0.32"
+          ],
+          [
+            640600,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2025-32 §4.01 Table 3 (§1(j)(2)(C), Unmarried Individuals)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Over $640,600 $191,171 plus 37% of the excess over $640,600",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      },
+      "mfj": {
+        "v": [
+          [
+            24800,
+            "0.10"
+          ],
+          [
+            100800,
+            "0.12"
+          ],
+          [
+            211400,
+            "0.22"
+          ],
+          [
+            403550,
+            "0.24"
+          ],
+          [
+            512450,
+            "0.32"
+          ],
+          [
+            768700,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2025-32 §4.01 Table 1 (§1(j)(2)(A), Married Filing Jointly / Surviving Spouses)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Over $768,700 $206,583.50 plus 37% of the excess over $768,700",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      },
+      "mfs": {
+        "v": [
+          [
+            12400,
+            "0.10"
+          ],
+          [
+            50400,
+            "0.12"
+          ],
+          [
+            105700,
+            "0.22"
+          ],
+          [
+            201775,
+            "0.24"
+          ],
+          [
+            256225,
+            "0.32"
+          ],
+          [
+            384350,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2025-32 §4.01 Table 4 (§1(j)(2)(D), Married Filing Separately)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Over $384,350 $103,291.75 plus 37% of the excess over $384,350",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      },
+      "hoh": {
+        "v": [
+          [
+            17700,
+            "0.10"
+          ],
+          [
+            67450,
+            "0.12"
+          ],
+          [
+            105700,
+            "0.22"
+          ],
+          [
+            201750,
+            "0.24"
+          ],
+          [
+            256200,
+            "0.32"
+          ],
+          [
+            640600,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2025-32 §4.01 Table 2 (§1(j)(2)(B), Heads of Households)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Over $640,600 $191,171 plus 37% of the excess over $640,600",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      }
+    },
+    "stdDeduction": {
+      "single": {
+        "v": 16100,
+        "src": "Rev. Proc. 2025-32 §4.14(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Unmarried Individuals (other than Surviving Spouses and Heads of $16,100",
+        "verified": true
+      },
+      "mfj": {
+        "v": 32200,
+        "src": "Rev. Proc. 2025-32 §4.14(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Married Individuals Filing Joint Returns and Surviving Spouses $32,200",
+        "verified": true
+      },
+      "mfs": {
+        "v": 16100,
+        "src": "Rev. Proc. 2025-32 §4.14(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Married Individuals Filing Separate Returns (§ 1(j)(2)(D)) $16,100",
+        "verified": true
+      },
+      "hoh": {
+        "v": 24150,
+        "src": "Rev. Proc. 2025-32 §4.14(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "Heads of Households (§ 1(j)(2)(B)) $24,150",
+        "verified": true
+      }
+    },
+    "stdAdditional": {
+      "married": {
+        "v": 1650,
+        "src": "Rev. Proc. 2025-32 §4.14(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "for the aged or the blind is $1,650. The additional standard deduction amount is increased to $2,050 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind), per person; married (joint or separate) and qualifying surviving spouse."
+      },
+      "unmarried": {
+        "v": 2050,
+        "src": "Rev. Proc. 2025-32 §4.14(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "for the aged or the blind is $1,650. The additional standard deduction amount is increased to $2,050 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind); single and head of household."
+      }
+    },
+    "stdDependentMin": {
+      "v": 1350,
+      "src": "Rev. Proc. 2025-32 §4.14(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual's earned income.",
+      "verified": true,
+      "note": "Result is capped at the regular standard deduction for the filing status."
+    },
+    "stdDependentEarnedAdd": {
+      "v": 450,
+      "src": "Rev. Proc. 2025-32 §4.14(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual's earned income.",
+      "verified": true
+    },
+    "seniorDeduction": {
+      "amount": {
+        "v": 6000,
+        "src": "IRC §151(d)(5)(C)(i) (added by P.L. 119-21 §70103)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "there shall be allowed a deduction in an amount equal to $6,000 for each qualified individual with respect to the taxpayer",
+        "verified": true,
+        "note": "Per qualified individual (taxpayer age 65+ by year end, and spouse age 65+ on a joint return): up to $12,000 on a joint return. Allowed whether or not the taxpayer itemizes; in addition to the §63(f) additional standard deduction. If married, a joint return is required (no deduction for MFS). SSN of the qualified individual required."
+      },
+      "phaseoutStartMfj": {
+        "v": 150000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. MAGI = AGI plus amounts excluded under §§911, 931, 933."
+      },
+      "phaseoutStartOther": {
+        "v": 75000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. Applies to single, head of household, qualifying surviving spouse."
+      },
+      "phaseoutRate": {
+        "v": "0.06",
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "the $6,000 amount in clause (i) shall be reduced (but not below zero) by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000",
+        "verified": true,
+        "note": "The reduction applies to EACH $6,000 amount (per qualified individual). On a joint return with two qualified individuals the combined $12,000 is reduced by 12% of excess MAGI; fully phased out at MAGI $175,000 (other) / $250,000 (joint) [derived: 6,000/0.06 = 100,000 above the threshold]."
+      },
+      "firstYear": {
+        "v": 2025,
+        "src": "P.L. 119-21 §70103(c), effective-date note under IRC §151",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "The amendments made by this section [amending this section and section 6213 of this title] shall apply to taxable years beginning after December 31, 2024.”",
+        "verified": true
+      },
+      "lastYear": {
+        "v": 2028,
+        "src": "IRC §151(d)(5)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "In the case of a taxable year beginning before January 1, 2029, there shall be allowed a deduction",
+        "verified": true,
+        "note": "Applies to tax years 2025, 2026, 2027 and 2028; expires for tax years beginning on or after Jan. 1, 2029."
+      }
+    },
+    "capGains": {
+      "zeroRateMax": {
+        "single": {
+          "v": 49450,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "All Other Individuals $49,450 $545,500",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "mfj": {
+          "v": 98900,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Joint Returns and $98,900 $613,700",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "mfs": {
+          "v": 49450,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Separate Returns $49,450 $306,850",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "hoh": {
+          "v": 66200,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Heads of Household $66,200 $579,600",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        }
+      },
+      "fifteenRateMax": {
+        "single": {
+          "v": 545500,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "All Other Individuals $49,450 $545,500",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "mfj": {
+          "v": 613700,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Joint Returns and $98,900 $613,700",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "mfs": {
+          "v": 306850,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Separate Returns $49,450 $306,850",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "hoh": {
+          "v": 579600,
+          "src": "Rev. Proc. 2025-32 §4.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Heads of Household $66,200 $579,600",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        }
+      }
+    },
+    "amt": {
+      "exemption": {
+        "single": {
+          "v": 90100,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Unmarried Individuals (other than Surviving Spouses) $90,100",
+          "verified": true
+        },
+        "mfj": {
+          "v": 140200,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Joint Returns or Surviving Spouses $140,200",
+          "verified": true
+        },
+        "mfs": {
+          "v": 70100,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Separate Returns $70,100",
+          "verified": true
+        }
+      },
+      "phaseoutStart": {
+        "single": {
+          "v": 500000,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Unmarried Individuals (other than $500,000 $680,200",
+          "verified": true,
+          "note": "OBBBA §70107 reset the phase-out thresholds to $500,000 / $1,000,000 for 2026 (down from $626,350 / $1,252,700 in 2025); the $1,000,000 amount is not indexed until tax years beginning after 2026."
+        },
+        "mfj": {
+          "v": 1000000,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Joint Returns or Surviving Spouses $1,000,000 $1,280,400",
+          "verified": true,
+          "note": "See IRC §55(d)(4)(A)(ii)(I) and (B) as amended by P.L. 119-21 §70107."
+        },
+        "mfs": {
+          "v": 500000,
+          "src": "Rev. Proc. 2025-32 §4.10",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Separate $500,000 $640,200",
+          "verified": true,
+          "note": "MFS filers above the complete phase-out must also add back part of the exemption to AMTI under the flush language of §55(d)(2)."
+        }
+      },
+      "phaseoutRate": {
+        "v": "0.50",
+        "src": "IRC §55(d)(4)(A)(ii)(IV) (added by P.L. 119-21 §70107(c), effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s55",
+        "quote": "(IV) by substituting “50 percent” for “25 percent”, and",
+        "verified": true,
+        "note": "Exemption is reduced by 50% (was 25% through 2025) of AMTI over the phase-out threshold. Complete phase-out per the same table: $680,200 single, $1,280,400 MFJ, $640,200 MFS, consistent with a 50% rate (e.g. MFJ $1,000,000 + $140,200/0.50)."
+      },
+      "rate28Threshold": {
+        "other": {
+          "v": 244500,
+          "src": "Rev. Proc. 2025-32 §4.10 (§55(b)(1))",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "All Other Taxpayers $244,500",
+          "verified": true,
+          "note": "26% applies to AMT taxable excess (AMTI minus exemption) up to this amount; 28% above."
+        },
+        "mfs": {
+          "v": 122250,
+          "src": "Rev. Proc. 2025-32 §4.10 (§55(b)(1))",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Separate Returns $122,250",
+          "verified": true
+        }
+      }
+    },
+    "qbi": {
+      "threshold": {
+        "mfj": {
+          "v": 403500,
+          "src": "Rev. Proc. 2025-32 §4.26",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "Married Individuals Filing Joint Returns $403,500 $553,500",
+          "verified": true
+        },
+        "other": {
+          "v": 201750,
+          "src": "Rev. Proc. 2025-32 §4.26",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "quote": "All Other Returns $201,750 $276,750",
+          "verified": true,
+          "note": "Married filing separately has its own threshold: $201,775 (phase-in range ends at $276,775), slightly different from 'all other returns'."
+        }
+      },
+      "phaseInRange": {
+        "mfj": {
+          "v": 150000,
+          "src": "IRC §199A(b)(3)(B)(i)(I) and (d)(3) as amended by P.L. 119-21 §70105(a) (tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s199A",
+          "quote": "does not exceed the sum of the threshold amount plus $75,000 ($150,000 in the case of a joint return)",
+          "verified": true,
+          "note": "Width of the phase-in range (was $100,000 through 2025). Not indexed. Consistent with Rev. Proc. 2025-32: range $403,500 to $553,500."
+        },
+        "other": {
+          "v": 75000,
+          "src": "IRC §199A(b)(3)(B)(i)(I) and (d)(3) as amended by P.L. 119-21 §70105(a) (tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s199A",
+          "quote": "does not exceed the sum of the threshold amount plus $75,000 ($150,000 in the case of a joint return)",
+          "verified": true,
+          "note": "Width of the phase-in range (was $50,000 through 2025). Not indexed. Consistent with Rev. Proc. 2025-32: range $201,750 to $276,750. Also $75,000 for MFS."
+        }
+      },
+      "minDeduction": {
+        "v": 400,
+        "src": "IRC §199A(i)(1)(B) (P.L. 119-21 §70105(b)); Rev. Proc. 2025-32 §2.12",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "(B) $400.",
+        "verified": true,
+        "note": "First year in effect. Rev. Proc. 2025-32 §2.12: 'amended § 199A(i) to add a minimum deduction of $400'. Indexed for tax years beginning after 2026."
+      },
+      "minQbiForMinDeduction": {
+        "v": 1000,
+        "src": "Rev. Proc. 2025-32 §2.12; IRC §199A(i)(2)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "a taxpayer will be required to have a minimum of $1,000 of qualified business income to be eligible for the deduction, effective for taxable years beginning after December 31, 2025",
+        "verified": true,
+        "note": "Statute: aggregate QBI from all ACTIVE qualified trades or businesses must be at least $1,000. Indexed for tax years beginning after 2026."
+      },
+      "minDeductionRule": {
+        "v": "Beginning with tax years after Dec. 31, 2025, an 'applicable taxpayer' gets a QBI deduction equal to the GREATER of (A) the deduction computed under the regular §199A rules or (B) the minimum deduction amount ($400 for 2026, inflation-indexed after 2026). An 'applicable taxpayer' is one whose aggregate qualified business income from all ACTIVE qualified trades or businesses for the year is at least the minimum-QBI amount ($1,000 for 2026, indexed after 2026). An 'active qualified trade or business' is any qualified trade or business in which the taxpayer materially participates within the meaning of §469(h). QBI from businesses in which the taxpayer does not materially participate does not count toward the minimum-QBI test.",
+        "src": "IRC §199A(i) (as amended by P.L. 119-21 §70105(b), effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "any qualified trade or business of the taxpayer in which the taxpayer materially participates (within the meaning of section 469(h))",
+        "verified": true,
+        "note": "Statute §199A(i)(1): 'the deduction allowed under subsection (a) for the taxable year shall be equal to the greater of (A) the amount of such deduction determined without regard to this subsection, or (B) $400.' §199A(i)(2)(A): applicable taxpayer = 'aggregate qualified business income with respect to all active qualified trades or businesses ... is at least $1,000.'"
+      }
+    },
+    "salt": {
+      "cap": {
+        "v": 40400,
+        "src": "IRC §164(b)(7)(A)(ii) (P.L. 119-21 §70120)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(ii) in the case of any taxable year beginning in calendar year 2026, $40,400,",
+        "verified": true,
+        "note": "Schedule under IRC §164(b)(7)(A): 2025 $40,000; 2026 $40,400; 2027-2029 each 101% of the prior year's amount (2027 $40,804; 2028 $41,212.04; 2029 $41,624.16 - the statute provides no rounding rule); tax years beginning after 2029: $10,000 (reverts in 2030, no phase-down). MFS = half. Confirmed by draft 2026 Schedule A (dated 5/12/26) line 5e. CAUTION: the 2026 Form 1040-ES 'Reminders' text still recites the 2025 figures ($40,000 / $500,000)."
+      },
+      "capMfs": {
+        "v": 20200,
+        "src": "Draft 2026 Schedule A (Form 1040) line 5e (draft dated 5/12/26); IRC §164(b)(6)(B) (half the applicable limitation amount)",
+        "url": "https://www.irs.gov/pub/irs-dft/f1040sa--dft.pdf",
+        "quote": "Enter the smaller of line 5d or $40,400 ($20,200 if married filing",
+        "verified": true,
+        "note": "Half of $40,400 per statute; figure read from an IRS DRAFT form (final 2026 Schedule A not yet released)."
+      },
+      "phaseDownMagiStart": {
+        "v": 505000,
+        "src": "IRC §164(b)(7)(B)(ii)(II)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(II) in the case of any taxable year beginning in calendar year 2026, $505,000, and",
+        "verified": true,
+        "note": "MAGI = AGI + amounts excluded under §§911, 931, 933. Later years: 101% of prior year (2027 $510,050; 2028 $515,150.50; 2029 $520,302.005 - no rounding rule in statute)."
+      },
+      "phaseDownMagiStartMfs": {
+        "v": 252500,
+        "src": "Draft 2026 Schedule A (Form 1040) line 5e (draft dated 5/12/26); IRC §164(b)(7)(B)(i) (half the threshold amount)",
+        "url": "https://www.irs.gov/pub/irs-dft/f1040sa--dft.pdf",
+        "quote": "$505,000 ($252,500 if married filing separately)",
+        "verified": true,
+        "note": "Half of $505,000 per statute; figure read from an IRS DRAFT form."
+      },
+      "phaseDownRate": {
+        "v": "0.30",
+        "src": "IRC §164(b)(7)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "the applicable limitation amount shall be reduced by 30 percent of the excess (if any) of the taxpayer’s modified adjusted gross income over the threshold amount",
+        "verified": true,
+        "note": "Applies to tax years beginning before Jan. 1, 2030. MFS mechanics (per the 2025 IRS worksheet and the statute): reduce the FULL applicable limitation amount by 30% of MAGI over the halved threshold, floor at $10,000, then halve."
+      },
+      "floor": {
+        "v": 10000,
+        "src": "IRC §164(b)(7)(B)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "The reduction under clause (i) shall not result in the applicable limitation amount being less than $10,000.",
+        "verified": true
+      },
+      "floorMfs": {
+        "v": 5000,
+        "src": "IRC §164(b)(6)(B) with (b)(7)(B)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(half the applicable limitation amount in the case of a married individual filing a separate return)",
+        "verified": true,
+        "note": "DERIVED: half of the $10,000 floor. The 2026 Form 1040-ES also says the limit 'will not be reduced below $10,000 ($5,000 if married filing separately)'."
+      }
+    },
+    "itemized": {
+      "medicalFloorPct": {
+        "v": "0.075",
+        "src": "IRC §213(a)",
+        "url": "https://uscode.house.gov/us/usc/t26/s213",
+        "quote": "to the extent that such expenses exceed 7.5 percent of adjusted gross income",
+        "verified": true
+      },
+      "charitableFloorPctAgi": {
+        "v": "0.005",
+        "src": "IRC §170(b)(1)(I) (added by P.L. 119-21 §70425(a); tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "shall be allowed only to the extent that the aggregate of such contributions exceeds 0.5 percent of the taxpayer’s contribution base for the taxable year",
+        "verified": true,
+        "note": "First year: 2026. Contribution base = AGI computed without any NOL carryback. Applies to itemizers only (the §170(p) non-itemizer deduction is determined without regard to the floor). Floor is absorbed in the order §170(b)(1)(D), (C), (B), (E), (A), (G) contributions. Under §170(d)(1)(C) the amount disallowed by the floor is added to the carryover only for a year from which an excess is otherwise carried forward."
+      },
+      "overallLimitRule": {
+        "v": "For tax years beginning after Dec. 31, 2025 (first year 2026): itemized deductions otherwise allowable are reduced by 2/37 of the LESSER of (1) the total itemized deductions, or (2) the amount by which taxable income (computed without regard to §68 and increased by the itemized deductions, i.e. taxable income before itemized deductions) exceeds the dollar amount at which the 37% bracket begins for the taxpayer's filing status. For 2026: $640,600 single, $640,600 head of household, $768,700 married filing jointly/surviving spouse, $384,350 married filing separately. Applied after all other limitations on itemized deductions. The effect is to cap the tax benefit of itemized deductions at 35 cents per dollar for income in the 37% bracket. §68 is disregarded in computing taxable income for the §199A (QBI) deduction.",
+        "src": "IRC §68(a)-(b) (as amended by P.L. 119-21 §70111; effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s68",
+        "quote": "shall be reduced by 2⁄37 of the lesser of—",
+        "verified": true,
+        "note": "Fraction is exactly 2/37 (about 5.405%); the 2026 Form 1040-ES rounds this to '5.4%'. 37% bracket thresholds are from the Rev. Proc. rate tables for the year."
+      },
+      "nonItemizerCharitable": {
+        "mfj": {
+          "v": 2000,
+          "src": "IRC §170(p) (as amended by P.L. 119-21 §70424; tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "not in excess of $1,000 ($2,000 in the case of a joint return)",
+          "verified": true,
+          "note": "First year: 2026. Not indexed. Cash contributions only, to §170(b)(1)(A) organizations; excludes gifts to §509(a)(3) supporting organizations and donor advised funds; carryovers not counted."
+        },
+        "other": {
+          "v": 1000,
+          "src": "IRC §170(p) (as amended by P.L. 119-21 §70424; tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "not in excess of $1,000 ($2,000 in the case of a joint return)",
+          "verified": true,
+          "note": "First year: 2026. Not indexed. Applies to all non-joint returns. Cash only; no supporting organizations or donor advised funds."
+        }
+      },
+      "cashCharityAgiLimitPct": {
+        "v": "0.60",
+        "src": "IRC §170(b)(1)(G)(i) (made permanent by P.L. 119-21 §70425(b))",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "(I) 60 percent of the taxpayer’s contribution base for the taxable year, over",
+        "verified": true,
+        "note": "Cash contributions to §170(b)(1)(A) organizations: allowed up to 60% of contribution base reduced by other contributions taken into account under subparagraph (A)."
+      },
+      "mortgageDebtLimit": {
+        "v": 750000,
+        "src": "IRC §163(h)(3)(F)(i)(II) (made permanent by P.L. 119-21)",
+        "url": "https://uscode.house.gov/us/usc/t26/s163",
+        "quote": "Subparagraph (B)(ii) shall be applied by substituting “$750,000 ($375,000” for “$1,000,000 ($500,000”.",
+        "verified": true,
+        "note": "$375,000 if MFS. Debt incurred on or before Dec. 15, 2017 is grandfathered at $1,000,000 ($500,000 MFS). Home-equity (non-acquisition) interest not deductible. Beginning 2026 mortgage insurance premiums are again treated as qualified residence interest (draft 2026 Schedule A line 8d)."
+      }
+    },
+    "ctc": {
+      "perChild": {
+        "v": 2200,
+        "src": "Rev. Proc. 2025-32 §4.05(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "maximum amount of the credit allowed under § 24(a) is $2,200.",
+        "verified": true,
+        "note": "Statutory $2,200 (§24(h)(2)) indexed for tax years beginning after 2025."
+      },
+      "otherDependent": {
+        "v": 500,
+        "src": "IRC §24(h)(4)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be increased by $500 for each dependent of the taxpayer (as defined in section 152) other than a qualifying child",
+        "verified": true,
+        "note": "Credit for other dependents; nonrefundable; not indexed."
+      },
+      "refundableMax": {
+        "v": 1700,
+        "src": "Rev. Proc. 2025-32 §4.05(2)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "to determine the amount of the credit under § 24 that may be refundable is $1,700.",
+        "verified": true,
+        "note": "Maximum additional child tax credit per qualifying child."
+      },
+      "phaseoutStartMfj": {
+        "v": 400000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed."
+      },
+      "phaseoutStartOther": {
+        "v": 200000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed. Includes married filing separately."
+      },
+      "phaseoutPer1000": {
+        "v": 50,
+        "src": "IRC §24(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be reduced (but not below zero) by $50 for each $1,000 (or fraction thereof) by which the taxpayer’s modified adjusted gross income exceeds the threshold amount",
+        "verified": true,
+        "note": "$50 per $1,000 or fraction thereof (round the excess UP to the next $1,000), i.e. 5%. Applied to the combined CTC + other-dependent credit."
+      },
+      "earnedIncomeFloor": {
+        "v": 2500,
+        "src": "IRC §24(h)(6)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "Subsection (d)(1)(B)(i) shall be applied by substituting “$2,500” for “$3,000”.",
+        "verified": true,
+        "note": "Not indexed."
+      },
+      "refundableRate": {
+        "v": "0.15",
+        "src": "IRC §24(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "15 percent of so much of the taxpayer’s earned income (within the meaning of section 32) which is taken into account in computing taxable income",
+        "verified": true
+      }
+    },
+    "sec179": {
+      "limit": {
+        "v": 2560000,
+        "src": "Rev. Proc. 2025-32 §4.24",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "to treat as an expense cannot exceed $2,560,000",
+        "verified": true
+      },
+      "phaseoutStart": {
+        "v": 4090000,
+        "src": "Rev. Proc. 2025-32 §4.24",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "during the 2026 taxable year exceeds $4,090,000.",
+        "verified": true,
+        "note": "Dollar-for-dollar reduction of the limit."
+      },
+      "suvLimit": {
+        "v": 32000,
+        "src": "Rev. Proc. 2025-32 §4.24",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "any sport utility vehicle that may be taken into account under § 179 cannot exceed $32,000.",
+        "verified": true
+      }
+    },
+    "bonus": {
+      "rule": {
+        "v": "Property placed in service in tax year 2026: (1) Qualified property ACQUIRED AFTER Jan. 19, 2025 (acquisition treated as occurring no later than the date a written binding contract is entered into): 100% bonus depreciation (IRC §168(k)(1)(A); permanent). (2) Qualified property acquired BEFORE Jan. 20, 2025 and placed in service in 2026: 20% (40% for long-production-period property and certain aircraft) under the pre-OBBBA phase-down, because the OBBBA amendments apply only to property acquired after Jan. 19, 2025. (3) The transitional election to use 40% (60% for long-production-period property/certain aircraft) instead of 100% applies only to property placed in service during the taxpayer's FIRST tax year ending after Jan. 19, 2025 - for a calendar-year taxpayer that is 2025, so it is not available for 2026 (a fiscal-year taxpayer whose first tax year ending after Jan. 19, 2025 is a fiscal 2025 year ending in 2025 likewise cannot use it for later years).",
+        "src": "IRC §168(k)(1)(A), (k)(10) (current); P.L. 119-21 §70301(c) effective-date note; pre-OBBBA IRC §168(k)(6)(A)(v) and (B)(iv) (2023 ed. U.S. Code) for pre-Jan. 20, 2025 acquisitions",
+        "url": "https://uscode.house.gov/us/usc/t26/s168",
+        "quote": "shall include an allowance equal to 100 percent of the adjusted basis of the qualified property",
+        "verified": true,
+        "note": "Pre-OBBBA law for property acquired before Jan. 20, 2025 (2023 ed. U.S. Code, https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapB-partVI-sec168.htm): 'in the case of property placed in service after December 31, 2025, and before January 1, 2027, 20 percent.' P.L. 119-21 §70301(c)(1): amendments 'shall apply to property acquired after January 19, 2025'; (c)(4): 'property shall not be treated as acquired after the date on which a written binding contract is entered into'. The pre-OBBBA percentages are quoted from the 2023 edition of the U.S. Code on govinfo.gov because §168(k)(6) was repealed and no longer appears in the current Code."
+      }
+    },
+    "excessBusinessLoss": {
+      "mfj": {
+        "v": 512000,
+        "src": "Rev. Proc. 2025-32 §4.31 (IRC §461(l)(3)(A)(ii)(II))",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "$256,000 ($512,000 for joint returns).",
+        "verified": true,
+        "note": "OBBBA §70601 made §461(l) permanent and re-based the inflation adjustment ($250,000 indexed from 2024 for tax years beginning after 2025), which is why the threshold is LOWER than 2025's $313,000 / $626,000."
+      },
+      "other": {
+        "v": 256000,
+        "src": "Rev. Proc. 2025-32 §4.31 (IRC §461(l)(3)(A)(ii)(II))",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+        "quote": "$256,000 ($512,000 for joint returns).",
+        "verified": true,
+        "note": "OBBBA §70601 made §461(l) permanent and re-based the inflation adjustment ($250,000 indexed from 2024 for tax years beginning after 2025), which is why the threshold is LOWER than 2025's $313,000 / $626,000."
+      }
+    },
+    "qcdLimit": {
+      "v": 111000,
+      "src": "Notice 2025-67 (2026 retirement plan cost-of-living adjustments), IRC §408(d)(8)(A)",
+      "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+      "quote": "in gross income under section 408(d)(8)(A) is increased from $108,000 to $111,000.",
+      "verified": true,
+      "note": "Per individual age 70 1/2 or older. Not in Rev. Proc. 2025-32."
+    },
+    "niit": {
+      "rate": {
+        "v": "0.038",
+        "src": "IRC §1411(a)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1411",
+        "quote": "a tax equal to 3.8 percent of the lesser of—",
+        "verified": true,
+        "note": "3.8% of the lesser of net investment income or the excess of MAGI over the threshold amount."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §1411(b)(1)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a taxpayer making a joint return under section 6013 or a surviving spouse (as defined in section 2(a)), $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Also applies to a surviving spouse (qualifying surviving spouse)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §1411(b)(2)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under paragraph (1), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. The 2025 Instructions for Form 1040 (Schedule 2 line 12) state $125,000 for married filing separately."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        }
+      }
+    },
+    "addlMedicare": {
+      "rate": {
+        "v": "0.009",
+        "src": "IRC §3101(b)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s3101",
+        "quote": "a tax equal to 0.9 percent of wages which are received with respect to employment",
+        "verified": true,
+        "note": "Also 0.9% on self-employment income above the threshold under IRC §1401(b)(2)."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §3101(b)(2)(A)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(A) in the case of a joint return, $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §3101(b)(2)(B)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under subparagraph (A), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages). Unlike the NIIT, a qualifying surviving spouse uses $200,000 here (no surviving-spouse rule in §3101(b)(2))."
+        }
+      }
+    },
+    "capitalLossLimit": {
+      "other": {
+        "v": 3000,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed. Net capital loss deductible against ordinary income per year."
+      },
+      "mfs": {
+        "v": 1500,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed."
+      }
+    },
+    "estSafeHarbor": {
+      "currentYearPct": {
+        "v": "0.90",
+        "src": "IRC §6654(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(i) 90 percent of the tax shown on the return for the taxable year",
+        "verified": true,
+        "note": "66 2/3% instead of 90% for qualifying farmers and fishermen (§6654(i))."
+      },
+      "priorYearPct": {
+        "v": "1.00",
+        "src": "IRC §6654(d)(1)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(ii) 100 percent of the tax shown on the return of the individual for the preceding taxable year.",
+        "verified": true,
+        "note": "Not available if the preceding tax year was not 12 months or no return was filed for it."
+      },
+      "priorYearPctHighIncome": {
+        "v": "1.10",
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "exceeds $150,000, clause (ii) of subparagraph (B) shall be applied by substituting “110 percent” for “100 percent”.",
+        "verified": true
+      },
+      "highIncomeAgi": {
+        "v": 150000,
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "If the adjusted gross income shown on the return of the individual for the preceding taxable year beginning in any calendar year exceeds $150,000",
+        "verified": true,
+        "note": "Test uses PRIOR-year AGI. Not indexed."
+      },
+      "highIncomeAgiMfs": {
+        "v": 75000,
+        "src": "IRC §6654(d)(1)(C)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "clause (i) shall be applied by substituting “$75,000” for “$150,000”.",
+        "verified": true,
+        "note": "Applies to a married individual filing a separate return for the CURRENT year (the year for which the installment is determined). Not indexed."
+      }
+    },
+    "passive": {
+      "specialAllowance": {
+        "v": 25000,
+        "src": "IRC §469(i)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "The aggregate amount to which paragraph (1) applies for any taxable year shall not exceed $25,000.",
+        "verified": true,
+        "note": "Not indexed. Requires active participation. MFS living apart all year: $12,500 with phase-out starting at $50,000 MAGI; MFS who lived with spouse at any time: no allowance (§469(i)(5))."
+      },
+      "phaseoutStart": {
+        "v": 100000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "AGI is modified per §469(i)(3)(E) (without taxable social security, §§85(c)/135/137 exclusions, §§219/221/250 deductions, passive losses). Not indexed."
+      },
+      "phaseoutEnd": {
+        "v": 150000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "DERIVED: $25,000 allowance reduced 50 cents per dollar over $100,000 reaches zero at $150,000 modified AGI. (MFS living apart: $50,000 to $75,000.)"
+      }
+    },
+    "nol": {
+      "limitPct": {
+        "v": "0.80",
+        "src": "IRC §172(a)(2)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s172",
+        "quote": "(ii) 80 percent of the excess (if any) of—",
+        "verified": true,
+        "note": "For tax years beginning after 2020: deduction for post-2017 NOLs limited to 80% of taxable income (computed without §§172, 199A, 250 deductions) remaining after pre-2018 NOL carryovers, which are deductible without the 80% limit."
+      }
+    },
+    "ssTaxability": {
+      "base1Single": {
+        "v": 25000,
+        "src": "IRC §86(c)(1)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $25,000,",
+        "verified": true,
+        "note": "Base amount (50% tier). Applies to single, HOH, QSS, and MFS who lived apart from spouse all year. Not indexed. Test amount = MAGI + 1/2 of benefits."
+      },
+      "base1Mfj": {
+        "v": 32000,
+        "src": "IRC §86(c)(1)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $32,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Base amount (50% tier). Not indexed."
+      },
+      "base2Single": {
+        "v": 34000,
+        "src": "IRC §86(c)(2)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $34,000,",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "base2Mfj": {
+        "v": 44000,
+        "src": "IRC §86(c)(2)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $44,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "mfsLivedTogether": {
+        "v": 0,
+        "src": "IRC §86(c)(1)(C) and (c)(2)(C)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(C) zero in the case of a taxpayer who—",
+        "verified": true,
+        "note": "Both the base amount and adjusted base amount are zero for a married taxpayer filing separately who did not live apart from the spouse at all times during the year."
+      }
+    }
+  },
+  "2027": {
+    "brackets": {
+      "single": {
+        "v": [
+          [
+            12800,
+            "0.10"
+          ],
+          [
+            52025,
+            "0.12"
+          ],
+          [
+            109125,
+            "0.22"
+          ],
+          [
+            208325,
+            "0.24"
+          ],
+          [
+            264550,
+            "0.32"
+          ],
+          [
+            661375,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2026-35 §3.01 Table 3 (§1(j)(2)(C), Unmarried Individuals)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Over $661,375 $199,237.75 plus 37% of the excess over $661,375",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. Note for 2027 the 37% bracket starts at $661,375 for single but $661,350 for head of household (they were equal in 2025 and 2026); both are as printed in the Rev. Proc."
+      },
+      "mfj": {
+        "v": [
+          [
+            25600,
+            "0.10"
+          ],
+          [
+            104050,
+            "0.12"
+          ],
+          [
+            218250,
+            "0.22"
+          ],
+          [
+            416650,
+            "0.24"
+          ],
+          [
+            529100,
+            "0.32"
+          ],
+          [
+            793650,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2026-35 §3.01 Table 1 (§1(j)(2)(A), Married Filing Jointly / Surviving Spouses)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Over $793,650 $213,290.50 plus 37% of the excess over $793,650",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      },
+      "mfs": {
+        "v": [
+          [
+            12800,
+            "0.10"
+          ],
+          [
+            52025,
+            "0.12"
+          ],
+          [
+            109125,
+            "0.22"
+          ],
+          [
+            208325,
+            "0.24"
+          ],
+          [
+            264550,
+            "0.32"
+          ],
+          [
+            396825,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2026-35 §3.01 Table 4 (§1(j)(2)(D), Married Filing Separately)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Over $396,825 $106,645.25 plus 37% of the excess over $396,825",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row."
+      },
+      "hoh": {
+        "v": [
+          [
+            18250,
+            "0.10"
+          ],
+          [
+            69650,
+            "0.12"
+          ],
+          [
+            109100,
+            "0.22"
+          ],
+          [
+            208300,
+            "0.24"
+          ],
+          [
+            264550,
+            "0.32"
+          ],
+          [
+            661350,
+            "0.35"
+          ],
+          [
+            null,
+            "0.37"
+          ]
+        ],
+        "src": "Rev. Proc. 2026-35 §3.01 Table 2 (§1(j)(2)(B), Heads of Households)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Over $661,350 $197,360.00 plus 37% of the excess over $661,350",
+        "verified": true,
+        "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. Note for 2027 the 37% bracket starts at $661,375 for single but $661,350 for head of household (they were equal in 2025 and 2026); both are as printed in the Rev. Proc."
+      }
+    },
+    "stdDeduction": {
+      "single": {
+        "v": 16600,
+        "src": "Rev. Proc. 2026-35 §3.15(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Unmarried Individuals (other than Surviving Spouses and Heads of $16,600",
+        "verified": true
+      },
+      "mfj": {
+        "v": 33200,
+        "src": "Rev. Proc. 2026-35 §3.15(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Married Individuals Filing Joint Returns and Surviving Spouses $33,200",
+        "verified": true
+      },
+      "mfs": {
+        "v": 16600,
+        "src": "Rev. Proc. 2026-35 §3.15(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Married Individuals Filing Separate Returns (§ 1(j)(2)(D)) $16,600",
+        "verified": true
+      },
+      "hoh": {
+        "v": 24925,
+        "src": "Rev. Proc. 2026-35 §3.15(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "Heads of Households (§ 1(j)(2)(B)) $24,925",
+        "verified": true
+      }
+    },
+    "stdAdditional": {
+      "married": {
+        "v": 1700,
+        "src": "Rev. Proc. 2026-35 §3.15(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "for the aged or the blind is $1,700. The additional standard deduction amount is increased to $2,100 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind), per person; married (joint or separate) and qualifying surviving spouse."
+      },
+      "unmarried": {
+        "v": 2100,
+        "src": "Rev. Proc. 2026-35 §3.15(3)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "for the aged or the blind is $1,700. The additional standard deduction amount is increased to $2,100 if the individual is also unmarried and not a surviving spouse.",
+        "verified": true,
+        "note": "Per condition (age 65+ and/or blind); single and head of household."
+      }
+    },
+    "stdDependentMin": {
+      "v": 1400,
+      "src": "Rev. Proc. 2026-35 §3.15(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "quote": "cannot exceed the greater of (1) $1,400, or (2) the sum of $500 and the individual's earned income.",
+      "verified": true,
+      "note": "Result is capped at the regular standard deduction for the filing status."
+    },
+    "stdDependentEarnedAdd": {
+      "v": 500,
+      "src": "Rev. Proc. 2026-35 §3.15(2)",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "quote": "cannot exceed the greater of (1) $1,400, or (2) the sum of $500 and the individual's earned income.",
+      "verified": true
+    },
+    "seniorDeduction": {
+      "amount": {
+        "v": 6000,
+        "src": "IRC §151(d)(5)(C)(i) (added by P.L. 119-21 §70103)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "there shall be allowed a deduction in an amount equal to $6,000 for each qualified individual with respect to the taxpayer",
+        "verified": true,
+        "note": "Per qualified individual (taxpayer age 65+ by year end, and spouse age 65+ on a joint return): up to $12,000 on a joint return. Allowed whether or not the taxpayer itemizes; in addition to the §63(f) additional standard deduction. If married, a joint return is required (no deduction for MFS). SSN of the qualified individual required."
+      },
+      "phaseoutStartMfj": {
+        "v": 150000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. MAGI = AGI plus amounts excluded under §§911, 931, 933."
+      },
+      "phaseoutStartOther": {
+        "v": 75000,
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+        "verified": true,
+        "note": "Not indexed for inflation. Applies to single, head of household, qualifying surviving spouse."
+      },
+      "phaseoutRate": {
+        "v": "0.06",
+        "src": "IRC §151(d)(5)(C)(iii)(I)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "the $6,000 amount in clause (i) shall be reduced (but not below zero) by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000",
+        "verified": true,
+        "note": "The reduction applies to EACH $6,000 amount (per qualified individual). On a joint return with two qualified individuals the combined $12,000 is reduced by 12% of excess MAGI; fully phased out at MAGI $175,000 (other) / $250,000 (joint) [derived: 6,000/0.06 = 100,000 above the threshold]."
+      },
+      "firstYear": {
+        "v": 2025,
+        "src": "P.L. 119-21 §70103(c), effective-date note under IRC §151",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "The amendments made by this section [amending this section and section 6213 of this title] shall apply to taxable years beginning after December 31, 2024.”",
+        "verified": true
+      },
+      "lastYear": {
+        "v": 2028,
+        "src": "IRC §151(d)(5)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s151",
+        "quote": "In the case of a taxable year beginning before January 1, 2029, there shall be allowed a deduction",
+        "verified": true,
+        "note": "Applies to tax years 2025, 2026, 2027 and 2028; expires for tax years beginning on or after Jan. 1, 2029."
+      }
+    },
+    "capGains": {
+      "zeroRateMax": {
+        "single": {
+          "v": 51050,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "All Other Individuals $51,050 $563,200",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "mfj": {
+          "v": 102100,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Joint Returns and $102,100 $633,600",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "mfs": {
+          "v": 51050,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Separate Returns $51,050 $316,800",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        },
+        "hoh": {
+          "v": 68350,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Heads of Households $68,350 $598,400",
+          "verified": true,
+          "note": "Maximum taxable income for the 0% rate on net capital gain / qualified dividends."
+        }
+      },
+      "fifteenRateMax": {
+        "single": {
+          "v": 563200,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "All Other Individuals $51,050 $563,200",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "mfj": {
+          "v": 633600,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Joint Returns and $102,100 $633,600",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "mfs": {
+          "v": 316800,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Separate Returns $51,050 $316,800",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        },
+        "hoh": {
+          "v": 598400,
+          "src": "Rev. Proc. 2026-35 §3.03",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Heads of Households $68,350 $598,400",
+          "verified": true,
+          "note": "Maximum taxable income for the 15% rate; 20% applies above."
+        }
+      }
+    },
+    "amt": {
+      "exemption": {
+        "single": {
+          "v": 93000,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Unmarried Individuals (other than Surviving Spouses) $93,000",
+          "verified": true
+        },
+        "mfj": {
+          "v": 144700,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Joint Returns or Surviving Spouses $144,700",
+          "verified": true
+        },
+        "mfs": {
+          "v": 72350,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Separate Returns $72,350",
+          "verified": true
+        }
+      },
+      "phaseoutStart": {
+        "single": {
+          "v": 515950,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Unmarried Individuals (other than $515,950 $701,950",
+          "verified": true,
+          "note": "OBBBA §70107 reset the phase-out thresholds to $500,000 / $1,000,000 for 2026 (down from $626,350 / $1,252,700 in 2025); indexed from a 2025 base beginning in 2027."
+        },
+        "mfj": {
+          "v": 1031900,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Joint Returns or Surviving Spouses $1,031,900 $1,321,300",
+          "verified": true,
+          "note": "See IRC §55(d)(4)(A)(ii)(I) and (B) as amended by P.L. 119-21 §70107."
+        },
+        "mfs": {
+          "v": 515950,
+          "src": "Rev. Proc. 2026-35 §3.11",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Separate $515,950 $660,650",
+          "verified": true,
+          "note": "MFS filers above the complete phase-out must also add back part of the exemption to AMTI under the flush language of §55(d)(2)."
+        }
+      },
+      "phaseoutRate": {
+        "v": "0.50",
+        "src": "IRC §55(d)(4)(A)(ii)(IV) (added by P.L. 119-21 §70107(c), effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s55",
+        "quote": "(IV) by substituting “50 percent” for “25 percent”, and",
+        "verified": true,
+        "note": "Exemption is reduced by 50% (was 25% through 2025) of AMTI over the phase-out threshold. Complete phase-out per the same table: $701,950 single, $1,321,300 MFJ, $660,650 MFS, consistent with a 50% rate (e.g. MFJ $1,031,900 + $144,700/0.50)."
+      },
+      "rate28Threshold": {
+        "other": {
+          "v": 252500,
+          "src": "Rev. Proc. 2026-35 §3.11 (§55(b)(1))",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "All Other Taxpayers $252,500",
+          "verified": true,
+          "note": "26% applies to AMT taxable excess (AMTI minus exemption) up to this amount; 28% above."
+        },
+        "mfs": {
+          "v": 126250,
+          "src": "Rev. Proc. 2026-35 §3.11 (§55(b)(1))",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Separate Returns $126,250",
+          "verified": true
+        }
+      }
+    },
+    "qbi": {
+      "threshold": {
+        "mfj": {
+          "v": 416600,
+          "src": "Rev. Proc. 2026-35 §3.28(1)",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "Married Individuals Filing Joint Returns $416,600 $566,600",
+          "verified": true
+        },
+        "other": {
+          "v": 208300,
+          "src": "Rev. Proc. 2026-35 §3.28(1)",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+          "quote": "All Other Returns $208,300 $283,300",
+          "verified": true,
+          "note": "Married filing separately has its own threshold: $208,325 (phase-in range ends at $283,325), slightly different from 'all other returns'."
+        }
+      },
+      "phaseInRange": {
+        "mfj": {
+          "v": 150000,
+          "src": "IRC §199A(b)(3)(B)(i)(I) and (d)(3) as amended by P.L. 119-21 §70105(a) (tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s199A",
+          "quote": "does not exceed the sum of the threshold amount plus $75,000 ($150,000 in the case of a joint return)",
+          "verified": true,
+          "note": "Width of the phase-in range (was $100,000 through 2025). Not indexed. Consistent with Rev. Proc. 2026-35: range $416,600 to $566,600."
+        },
+        "other": {
+          "v": 75000,
+          "src": "IRC §199A(b)(3)(B)(i)(I) and (d)(3) as amended by P.L. 119-21 §70105(a) (tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s199A",
+          "quote": "does not exceed the sum of the threshold amount plus $75,000 ($150,000 in the case of a joint return)",
+          "verified": true,
+          "note": "Width of the phase-in range (was $50,000 through 2025). Not indexed. Consistent with Rev. Proc. 2026-35: range $208,300 to $283,300. Also $75,000 for MFS."
+        }
+      },
+      "minDeduction": {
+        "v": 415,
+        "src": "Rev. Proc. 2026-35 §3.28(2)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "minimum deduction amount provided in § 199A(i)(1)(B) for active qualified business income is $415.",
+        "verified": true,
+        "note": "Inflation-adjusted from the $400 statutory amount."
+      },
+      "minQbiForMinDeduction": {
+        "v": 1030,
+        "src": "Rev. Proc. 2026-35 §3.28(2)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "necessary for a taxpayer to be an \"applicable taxpayer\" under § 199A(i)(2)(A) is $1,030.",
+        "verified": true,
+        "note": "Inflation-adjusted from the $1,000 statutory amount."
+      },
+      "minDeductionRule": {
+        "v": "Beginning with tax years after Dec. 31, 2025, an 'applicable taxpayer' gets a QBI deduction equal to the GREATER of (A) the deduction computed under the regular §199A rules or (B) the minimum deduction amount ($400 for 2026, inflation-indexed after 2026). An 'applicable taxpayer' is one whose aggregate qualified business income from all ACTIVE qualified trades or businesses for the year is at least the minimum-QBI amount ($1,000 for 2026, indexed after 2026). An 'active qualified trade or business' is any qualified trade or business in which the taxpayer materially participates within the meaning of §469(h). QBI from businesses in which the taxpayer does not materially participate does not count toward the minimum-QBI test. For 2027 the amounts are $415 and $1,030 (Rev. Proc. 2026-35 §3.28(2)).",
+        "src": "IRC §199A(i) (as amended by P.L. 119-21 §70105(b), effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s199A",
+        "quote": "any qualified trade or business of the taxpayer in which the taxpayer materially participates (within the meaning of section 469(h))",
+        "verified": true,
+        "note": "Statute §199A(i)(1): 'the deduction allowed under subsection (a) for the taxable year shall be equal to the greater of (A) the amount of such deduction determined without regard to this subsection, or (B) $400.' §199A(i)(2)(A): applicable taxpayer = 'aggregate qualified business income with respect to all active qualified trades or businesses ... is at least $1,000.'"
+      }
+    },
+    "salt": {
+      "cap": {
+        "v": 40804,
+        "src": "IRC §164(b)(7)(A)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "in the case of any taxable year beginning after calendar year 2026 and before 2030, 101 percent of the dollar amount in effect under this subparagraph",
+        "verified": true,
+        "note": "DERIVED: 101% x $40,400 (2026 amount) = $40,804. Statute has no rounding rule. No IRS form or publication stating the 2027 figure exists yet. Schedule under IRC §164(b)(7)(A): 2025 $40,000; 2026 $40,400; 2027-2029 each 101% of the prior year's amount (2027 $40,804; 2028 $41,212.04; 2029 $41,624.16 - the statute provides no rounding rule); tax years beginning after 2029: $10,000 (reverts in 2030, no phase-down). MFS = half."
+      },
+      "capMfs": {
+        "v": 20402,
+        "src": "IRC §164(b)(6)(B) and (b)(7)(A)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(half the applicable limitation amount in the case of a married individual filing a separate return)",
+        "verified": true,
+        "note": "DERIVED: half of $40,804. Not yet stated in any IRS document."
+      },
+      "phaseDownMagiStart": {
+        "v": 510050,
+        "src": "IRC §164(b)(7)(B)(ii)(III)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(III) in the case of any taxable year beginning after calendar year 2026, 101 percent of the dollar amount in effect under this subparagraph",
+        "verified": true,
+        "note": "DERIVED: 101% x $505,000 = $510,050. No rounding rule in statute. Not yet stated in any IRS document. MAGI = AGI + §§911/931/933 exclusions."
+      },
+      "phaseDownMagiStartMfs": {
+        "v": 255025,
+        "src": "IRC §164(b)(7)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(half the threshold amount in the case of a married individual filing a separate return)",
+        "verified": true,
+        "note": "DERIVED: half of $510,050. Not yet stated in any IRS document."
+      },
+      "phaseDownRate": {
+        "v": "0.30",
+        "src": "IRC §164(b)(7)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "the applicable limitation amount shall be reduced by 30 percent of the excess (if any) of the taxpayer’s modified adjusted gross income over the threshold amount",
+        "verified": true,
+        "note": "Applies to tax years beginning before Jan. 1, 2030. MFS mechanics (per the 2025 IRS worksheet and the statute): reduce the FULL applicable limitation amount by 30% of MAGI over the halved threshold, floor at $10,000, then halve."
+      },
+      "floor": {
+        "v": 10000,
+        "src": "IRC §164(b)(7)(B)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "The reduction under clause (i) shall not result in the applicable limitation amount being less than $10,000.",
+        "verified": true
+      },
+      "floorMfs": {
+        "v": 5000,
+        "src": "IRC §164(b)(6)(B) with (b)(7)(B)(iii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s164",
+        "quote": "(half the applicable limitation amount in the case of a married individual filing a separate return)",
+        "verified": true,
+        "note": "DERIVED: half of the $10,000 floor. "
+      }
+    },
+    "itemized": {
+      "medicalFloorPct": {
+        "v": "0.075",
+        "src": "IRC §213(a)",
+        "url": "https://uscode.house.gov/us/usc/t26/s213",
+        "quote": "to the extent that such expenses exceed 7.5 percent of adjusted gross income",
+        "verified": true
+      },
+      "charitableFloorPctAgi": {
+        "v": "0.005",
+        "src": "IRC §170(b)(1)(I) (added by P.L. 119-21 §70425(a); tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "shall be allowed only to the extent that the aggregate of such contributions exceeds 0.5 percent of the taxpayer’s contribution base for the taxable year",
+        "verified": true,
+        "note": "First year: 2026. Contribution base = AGI computed without any NOL carryback. Applies to itemizers only (the §170(p) non-itemizer deduction is determined without regard to the floor). Floor is absorbed in the order §170(b)(1)(D), (C), (B), (E), (A), (G) contributions. Under §170(d)(1)(C) the amount disallowed by the floor is added to the carryover only for a year from which an excess is otherwise carried forward."
+      },
+      "overallLimitRule": {
+        "v": "For tax years beginning after Dec. 31, 2025 (first year 2026): itemized deductions otherwise allowable are reduced by 2/37 of the LESSER of (1) the total itemized deductions, or (2) the amount by which taxable income (computed without regard to §68 and increased by the itemized deductions, i.e. taxable income before itemized deductions) exceeds the dollar amount at which the 37% bracket begins for the taxpayer's filing status. For 2027: $661,375 single, $661,350 head of household, $793,650 married filing jointly/surviving spouse, $396,825 married filing separately. Applied after all other limitations on itemized deductions. The effect is to cap the tax benefit of itemized deductions at 35 cents per dollar for income in the 37% bracket. §68 is disregarded in computing taxable income for the §199A (QBI) deduction.",
+        "src": "IRC §68(a)-(b) (as amended by P.L. 119-21 §70111; effective for tax years beginning after Dec. 31, 2025)",
+        "url": "https://uscode.house.gov/us/usc/t26/s68",
+        "quote": "shall be reduced by 2⁄37 of the lesser of—",
+        "verified": true,
+        "note": "Fraction is exactly 2/37 (about 5.405%); the 2026 Form 1040-ES rounds this to '5.4%'. 37% bracket thresholds are from the Rev. Proc. rate tables for the year."
+      },
+      "nonItemizerCharitable": {
+        "mfj": {
+          "v": 2000,
+          "src": "IRC §170(p) (as amended by P.L. 119-21 §70424; tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "not in excess of $1,000 ($2,000 in the case of a joint return)",
+          "verified": true,
+          "note": "First year: 2026. Not indexed. Cash contributions only, to §170(b)(1)(A) organizations; excludes gifts to §509(a)(3) supporting organizations and donor advised funds; carryovers not counted."
+        },
+        "other": {
+          "v": 1000,
+          "src": "IRC §170(p) (as amended by P.L. 119-21 §70424; tax years beginning after Dec. 31, 2025)",
+          "url": "https://uscode.house.gov/us/usc/t26/s170",
+          "quote": "not in excess of $1,000 ($2,000 in the case of a joint return)",
+          "verified": true,
+          "note": "First year: 2026. Not indexed. Applies to all non-joint returns. Cash only; no supporting organizations or donor advised funds."
+        }
+      },
+      "cashCharityAgiLimitPct": {
+        "v": "0.60",
+        "src": "IRC §170(b)(1)(G)(i) (made permanent by P.L. 119-21 §70425(b))",
+        "url": "https://uscode.house.gov/us/usc/t26/s170",
+        "quote": "(I) 60 percent of the taxpayer’s contribution base for the taxable year, over",
+        "verified": true,
+        "note": "Cash contributions to §170(b)(1)(A) organizations: allowed up to 60% of contribution base reduced by other contributions taken into account under subparagraph (A)."
+      },
+      "mortgageDebtLimit": {
+        "v": 750000,
+        "src": "IRC §163(h)(3)(F)(i)(II) (made permanent by P.L. 119-21)",
+        "url": "https://uscode.house.gov/us/usc/t26/s163",
+        "quote": "Subparagraph (B)(ii) shall be applied by substituting “$750,000 ($375,000” for “$1,000,000 ($500,000”.",
+        "verified": true,
+        "note": "$375,000 if MFS. Debt incurred on or before Dec. 15, 2017 is grandfathered at $1,000,000 ($500,000 MFS). Home-equity (non-acquisition) interest not deductible. Beginning 2026 mortgage insurance premiums are again treated as qualified residence interest (draft 2026 Schedule A line 8d)."
+      }
+    },
+    "ctc": {
+      "perChild": {
+        "v": 2300,
+        "src": "Rev. Proc. 2026-35 §3.05(1)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "maximum amount of the credit allowed under § 24(a) is $2,300.",
+        "verified": true,
+        "note": "Statutory $2,200 (§24(h)(2)) indexed for tax years beginning after 2025. First inflation increase (to $2,300) occurs for 2027."
+      },
+      "otherDependent": {
+        "v": 500,
+        "src": "IRC §24(h)(4)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be increased by $500 for each dependent of the taxpayer (as defined in section 152) other than a qualifying child",
+        "verified": true,
+        "note": "Credit for other dependents; nonrefundable; not indexed."
+      },
+      "refundableMax": {
+        "v": 1800,
+        "src": "Rev. Proc. 2026-35 §3.05(2)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "to determine the amount of the credit under § 24 that may be refundable is $1,800.",
+        "verified": true,
+        "note": "Maximum additional child tax credit per qualifying child."
+      },
+      "phaseoutStartMfj": {
+        "v": 400000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed."
+      },
+      "phaseoutStartOther": {
+        "v": 200000,
+        "src": "IRC §24(h)(3)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+        "verified": true,
+        "note": "Not indexed. Includes married filing separately."
+      },
+      "phaseoutPer1000": {
+        "v": 50,
+        "src": "IRC §24(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "shall be reduced (but not below zero) by $50 for each $1,000 (or fraction thereof) by which the taxpayer’s modified adjusted gross income exceeds the threshold amount",
+        "verified": true,
+        "note": "$50 per $1,000 or fraction thereof (round the excess UP to the next $1,000), i.e. 5%. Applied to the combined CTC + other-dependent credit."
+      },
+      "earnedIncomeFloor": {
+        "v": 2500,
+        "src": "IRC §24(h)(6)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "Subsection (d)(1)(B)(i) shall be applied by substituting “$2,500” for “$3,000”.",
+        "verified": true,
+        "note": "Not indexed."
+      },
+      "refundableRate": {
+        "v": "0.15",
+        "src": "IRC §24(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s24",
+        "quote": "15 percent of so much of the taxpayer’s earned income (within the meaning of section 32) which is taken into account in computing taxable income",
+        "verified": true
+      }
+    },
+    "sec179": {
+      "limit": {
+        "v": 2640000,
+        "src": "Rev. Proc. 2026-35 §3.26",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "to treat as an expense cannot exceed $2,640,000",
+        "verified": true
+      },
+      "phaseoutStart": {
+        "v": 4230000,
+        "src": "Rev. Proc. 2026-35 §3.26",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "during the 2027 taxable year exceeds $4,230,000.",
+        "verified": true,
+        "note": "Dollar-for-dollar reduction of the limit."
+      },
+      "suvLimit": {
+        "v": 33100,
+        "src": "Rev. Proc. 2026-35 §3.26",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "any sport utility vehicle that may be taken into account under § 179 cannot exceed $33,100.",
+        "verified": true
+      }
+    },
+    "bonus": {
+      "rule": {
+        "v": "Property placed in service in tax year 2027: (1) Qualified property ACQUIRED AFTER Jan. 19, 2025: 100% bonus depreciation (IRC §168(k)(1)(A); permanent). (2) Qualified property acquired BEFORE Jan. 20, 2025 and placed in service in 2027: 0% for ordinary qualified property (the pre-OBBBA phase-down ended with property placed in service before Jan. 1, 2027); 20% only for long-production-period property and certain aircraft placed in service in 2027. (3) The transitional 40%/60% election (first tax year ending after Jan. 19, 2025) is not available for 2027.",
+        "src": "IRC §168(k)(1)(A) (current); P.L. 119-21 §70301(c) effective-date note; pre-OBBBA IRC §168(k)(2)(A)(iii) and (k)(6)(B)(v) (2023 ed. U.S. Code) for pre-Jan. 20, 2025 acquisitions",
+        "url": "https://uscode.house.gov/us/usc/t26/s168",
+        "quote": "shall include an allowance equal to 100 percent of the adjusted basis of the qualified property",
+        "verified": true,
+        "note": "Pre-OBBBA law for property acquired before Jan. 20, 2025 (2023 ed. U.S. Code, https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleA-chap1-subchapB-partVI-sec168.htm): 'in the case of property placed in service after December 31, 2026, and before January 1, 2028, 20 percent.' P.L. 119-21 §70301(c)(1): amendments 'shall apply to property acquired after January 19, 2025'; (c)(4): 'property shall not be treated as acquired after the date on which a written binding contract is entered into'. The pre-OBBBA percentages are quoted from the 2023 edition of the U.S. Code on govinfo.gov because §168(k)(6) was repealed and no longer appears in the current Code."
+      }
+    },
+    "excessBusinessLoss": {
+      "mfj": {
+        "v": 528000,
+        "src": "Rev. Proc. 2026-35 §3.33 (IRC §461(l)(3)(A)(ii)(II))",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "$264,000 ($528,000 for joint returns).",
+        "verified": true,
+        "note": "Indexed from the re-based $250,000 (base year 2024) under §461(l)(3)(C) as amended by OBBBA §70601; §461(l) is now permanent."
+      },
+      "other": {
+        "v": 264000,
+        "src": "Rev. Proc. 2026-35 §3.33 (IRC §461(l)(3)(A)(ii)(II))",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+        "quote": "$264,000 ($528,000 for joint returns).",
+        "verified": true,
+        "note": "Indexed from the re-based $250,000 (base year 2024) under §461(l)(3)(C) as amended by OBBBA §70601; §461(l) is now permanent."
+      }
+    },
+    "qcdLimit": {
+      "v": 114000,
+      "src": "Notice 2026-66 (2027 retirement plan cost-of-living adjustments), IRC §408(d)(8)(A)",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+      "quote": "in gross income under section 408(d)(8)(A) is increased from $111,000 to $114,000.",
+      "verified": true,
+      "note": "Per individual age 70 1/2 or older. Not in Rev. Proc. 2026-35."
+    },
+    "niit": {
+      "rate": {
+        "v": "0.038",
+        "src": "IRC §1411(a)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1411",
+        "quote": "a tax equal to 3.8 percent of the lesser of—",
+        "verified": true,
+        "note": "3.8% of the lesser of net investment income or the excess of MAGI over the threshold amount."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §1411(b)(1)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a taxpayer making a joint return under section 6013 or a surviving spouse (as defined in section 2(a)), $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Also applies to a surviving spouse (qualifying surviving spouse)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §1411(b)(2)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under paragraph (1), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. The 2025 Instructions for Form 1040 (Schedule 2 line 12) state $125,000 for married filing separately."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §1411(b)(3)",
+          "url": "https://uscode.house.gov/us/usc/t26/s1411",
+          "quote": "(3) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation."
+        }
+      }
+    },
+    "addlMedicare": {
+      "rate": {
+        "v": "0.009",
+        "src": "IRC §3101(b)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s3101",
+        "quote": "a tax equal to 0.9 percent of wages which are received with respect to employment",
+        "verified": true,
+        "note": "Also 0.9% on self-employment income above the threshold under IRC §1401(b)(2)."
+      },
+      "threshold": {
+        "single": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfj": {
+          "v": 250000,
+          "src": "IRC §3101(b)(2)(A)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(A) in the case of a joint return, $250,000,",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "mfs": {
+          "v": 125000,
+          "src": "IRC §3101(b)(2)(B)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under subparagraph (A), and",
+          "verified": true,
+          "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+        },
+        "hoh": {
+          "v": 200000,
+          "src": "IRC §3101(b)(2)(C)",
+          "url": "https://uscode.house.gov/us/usc/t26/s3101",
+          "quote": "(C) in any other case, $200,000.",
+          "verified": true,
+          "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages). Unlike the NIIT, a qualifying surviving spouse uses $200,000 here (no surviving-spouse rule in §3101(b)(2))."
+        }
+      }
+    },
+    "capitalLossLimit": {
+      "other": {
+        "v": 3000,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed. Net capital loss deductible against ordinary income per year."
+      },
+      "mfs": {
+        "v": 1500,
+        "src": "IRC §1211(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/t26/s1211",
+        "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+        "verified": true,
+        "note": "Statutory amount, not indexed."
+      }
+    },
+    "estSafeHarbor": {
+      "currentYearPct": {
+        "v": "0.90",
+        "src": "IRC §6654(d)(1)(B)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(i) 90 percent of the tax shown on the return for the taxable year",
+        "verified": true,
+        "note": "66 2/3% instead of 90% for qualifying farmers and fishermen (§6654(i))."
+      },
+      "priorYearPct": {
+        "v": "1.00",
+        "src": "IRC §6654(d)(1)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "(ii) 100 percent of the tax shown on the return of the individual for the preceding taxable year.",
+        "verified": true,
+        "note": "Not available if the preceding tax year was not 12 months or no return was filed for it."
+      },
+      "priorYearPctHighIncome": {
+        "v": "1.10",
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "exceeds $150,000, clause (ii) of subparagraph (B) shall be applied by substituting “110 percent” for “100 percent”.",
+        "verified": true
+      },
+      "highIncomeAgi": {
+        "v": 150000,
+        "src": "IRC §6654(d)(1)(C)(i)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "If the adjusted gross income shown on the return of the individual for the preceding taxable year beginning in any calendar year exceeds $150,000",
+        "verified": true,
+        "note": "Test uses PRIOR-year AGI. Not indexed."
+      },
+      "highIncomeAgiMfs": {
+        "v": 75000,
+        "src": "IRC §6654(d)(1)(C)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s6654",
+        "quote": "clause (i) shall be applied by substituting “$75,000” for “$150,000”.",
+        "verified": true,
+        "note": "Applies to a married individual filing a separate return for the CURRENT year (the year for which the installment is determined). Not indexed."
+      }
+    },
+    "passive": {
+      "specialAllowance": {
+        "v": 25000,
+        "src": "IRC §469(i)(2)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "The aggregate amount to which paragraph (1) applies for any taxable year shall not exceed $25,000.",
+        "verified": true,
+        "note": "Not indexed. Requires active participation. MFS living apart all year: $12,500 with phase-out starting at $50,000 MAGI; MFS who lived with spouse at any time: no allowance (§469(i)(5))."
+      },
+      "phaseoutStart": {
+        "v": 100000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "AGI is modified per §469(i)(3)(E) (without taxable social security, §§85(c)/135/137 exclusions, §§219/221/250 deductions, passive losses). Not indexed."
+      },
+      "phaseoutEnd": {
+        "v": 150000,
+        "src": "IRC §469(i)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s469",
+        "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+        "verified": true,
+        "note": "DERIVED: $25,000 allowance reduced 50 cents per dollar over $100,000 reaches zero at $150,000 modified AGI. (MFS living apart: $50,000 to $75,000.)"
+      }
+    },
+    "nol": {
+      "limitPct": {
+        "v": "0.80",
+        "src": "IRC §172(a)(2)(B)(ii)",
+        "url": "https://uscode.house.gov/us/usc/t26/s172",
+        "quote": "(ii) 80 percent of the excess (if any) of—",
+        "verified": true,
+        "note": "For tax years beginning after 2020: deduction for post-2017 NOLs limited to 80% of taxable income (computed without §§172, 199A, 250 deductions) remaining after pre-2018 NOL carryovers, which are deductible without the 80% limit."
+      }
+    },
+    "ssTaxability": {
+      "base1Single": {
+        "v": 25000,
+        "src": "IRC §86(c)(1)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $25,000,",
+        "verified": true,
+        "note": "Base amount (50% tier). Applies to single, HOH, QSS, and MFS who lived apart from spouse all year. Not indexed. Test amount = MAGI + 1/2 of benefits."
+      },
+      "base1Mfj": {
+        "v": 32000,
+        "src": "IRC §86(c)(1)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $32,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Base amount (50% tier). Not indexed."
+      },
+      "base2Single": {
+        "v": 34000,
+        "src": "IRC §86(c)(2)(A)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(A) except as otherwise provided in this paragraph, $34,000,",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "base2Mfj": {
+        "v": 44000,
+        "src": "IRC §86(c)(2)(B)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(B) $44,000 in the case of a joint return, and",
+        "verified": true,
+        "note": "Adjusted base amount (85% tier). Not indexed."
+      },
+      "mfsLivedTogether": {
+        "v": 0,
+        "src": "IRC §86(c)(1)(C) and (c)(2)(C)",
+        "url": "https://uscode.house.gov/us/usc/t26/s86",
+        "quote": "(C) zero in the case of a taxpayer who—",
+        "verified": true,
+        "note": "Both the base amount and adjusted base amount are zero for a married taxpayer filing separately who did not live apart from the spouse at all times during the year."
+      }
+    }
+  },
+  "_meta": {
+    "researchedOn": "2026-11-23",
+    "notes": [
+      "Every value was read from the cited primary document (IRS PDFs downloaded from irs.gov and text-extracted; U.S. Code sections from uscode.house.gov, 'current through Public Law 119-142 (November 10, 2026)'). Every quote was machine-checked to occur in the extracted source text (ignoring whitespace, hyphenation and quote-mark style). Rate tables were additionally checked by an independent parse and by reconciling the cumulative tax amounts printed in each table. 'verified': true means the value appears verbatim in the cited source, or (where the note begins 'DERIVED') follows by exact arithmetic prescribed by the quoted statutory text.",
+      "Rev. Proc. 2026-35 (2027 amounts): the PDF posted at irs.gov/pub/irs-drop/rp-26-35.pdf (PDF created 2026-11-05) contains an unfilled drafting placeholder in Section 1: 'provisions as in effect on [Release Date, 2026]'. All 2027 figures are as printed in that document; re-confirm against the Internal Revenue Bulletin version when published.",
+      "DERIVED values (not printed verbatim in any source; computed by exact statutory arithmetic and marked verified with a 'DERIVED' note): 2027 SALT cap $40,804, MFS cap $20,402, phase-down threshold $510,050, MFS threshold $255,025 (IRC §164(b)(7): 101% of prior-year amounts; the statute has NO rounding rule, so 2028-2029 amounts contain cents: cap $41,212.04 / $41,624.16; threshold $515,150.50 / $520,302.005); SALT MFS floor $5,000 for 2026-2027; NIIT and Additional Medicare MFS thresholds $125,000 ('1/2 of' $250,000); passive-loss phaseoutEnd $150,000. No IRS form or publication states the 2027 SALT figures yet.",
+      "SOURCE CONFLICT (2026 SALT): the 2026 Form 1040-ES (Feb. 2026) 'Reminders' paragraph says the SALT limit 'has increased to $40,000 ($20,000 if married filing separately)' with a $500,000 MAGI threshold - these are the 2025 figures. IRC §164(b)(7) sets $40,400 and $505,000 for 2026, and the draft 2026 Schedule A (dated 5/12/26) line 5e shows $40,400 ($20,200 MFS) and $505,000 ($252,500 MFS). The statute/draft-form figures are recorded. The 2026 MFS figures are read from a DRAFT form (plus the statutory 'half' rule); the final 2026 Schedule A was not available.",
+      "SALT reversion: for tax years beginning after 2029 the cap is $10,000 ($5,000 MFS) with no MAGI phase-down (IRC §164(b)(7)(A)(iv), (B)(i)).",
+      "SALT MFS mechanics: per the 2025 State and Local Tax Deduction Worksheet, an MFS filer starts with the full cap, subtracts 30% of MAGI over the (halved) threshold, floors at $10,000, and then halves the result.",
+      "AMT 2026+: OBBBA §70107 (tax years beginning after 2025) (a) reset the exemption phase-out thresholds to $500,000 / $1,000,000 (2025: $626,350 / $1,252,700) and (b) doubled the phase-out rate from 25% to 50%. The $1,000,000 amount is indexed only beginning 2027 (2027: $1,031,900 / $515,950). The 50% rate is in IRC §55(d)(4)(A)(ii)(IV); the Rev. Proc. complete-phase-out amounts are consistent with it.",
+      "QBI: for 2026 and 2027 the married-filing-separately threshold differs slightly from 'all other returns' (2026: $201,775 vs $201,750; 2027: $208,325 vs $208,300). The requested schema has only mfj/other; the MFS figure is recorded in the note of qbi.threshold.other. Phase-in range width is $150,000 MFJ / $75,000 other (incl. MFS) from 2026, not indexed.",
+      "QBI minimum deduction (§199A(i)): $400 / $1,000 for 2026 are statutory; $415 / $1,030 for 2027 are from Rev. Proc. 2026-35 §3.28(2). Only QBI from trades or businesses in which the taxpayer materially participates (§469(h)) counts toward the $1,000 test.",
+      "Excess business loss threshold DROPS from $313,000 / $626,000 (2025) to $256,000 / $512,000 (2026) because OBBBA §70601 re-based the inflation adjustment to a 2024 base year; §461(l) is now permanent (the current Code text still shows 'before January 1, 2027' because the OBBBA strike takes effect for tax years beginning after Dec. 31, 2026 - see the amendment note).",
+      "2027 rate tables: the 37% bracket begins at $661,375 for single filers but $661,350 for heads of household (equal in 2025 and 2026), and the 35% bracket begins at $264,550 for both. These are as printed in Rev. Proc. 2026-35 and the table's cumulative-tax amounts reconcile, but a CPA may wish to re-confirm against the IRB version.",
+      "New §68 overall limitation (2026+): statute says 2/37; the 2026 Form 1040-ES describes it as '5.4%'. Use the exact fraction. The draft 2026 Schedule A line 18 uses $384,350 (the MFS 37% threshold) only as a screening question for all filers.",
+      "Senior deduction ($6,000): applies to tax years 2025-2028 only; is per qualified individual (so up to $12,000 on a joint return, each $6,000 separately reduced by 6% of MAGI over the threshold); unavailable to married taxpayers filing separately; thresholds are not indexed.",
+      "Child tax credit: $2,200 for 2025 and 2026 (no inflation increase for 2026), $2,300 for 2027; refundable maximum $1,700 / $1,700 / $1,800. The $400,000 / $200,000 thresholds, $500 other-dependent credit and $2,500 earned-income floor are not indexed.",
+      "Section 179 SUV limit for 2025 ($31,300): Rev. Proc. 2025-32 §3.02 removed all of §2.25 of Rev. Proc. 2024-40 (which contained the SUV figure) without restating it; the final 2025 Form 4562 instructions confirm $31,300.",
+      "Bonus depreciation for property acquired before Jan. 20, 2025: the governing pre-OBBBA phase-down percentages (40% for 2025, 20% for 2026, 0% for 2027; long-production-period property/certain aircraft 60% / 40% / 20%) come from former §168(k)(6), which has been repealed and is quoted from the 2023 edition of the U.S. Code (govinfo.gov). The 2025 leg is confirmed by the 2025 Form 4562 instructions.",
+      "Capital gains 0%/15% breakpoints are separate indexed amounts and no longer coincide exactly with ordinary bracket edges; use the capGains values, not bracket limits.",
+      "Additional Medicare Tax vs NIIT: a qualifying surviving spouse uses $250,000 for NIIT (§1411(b)(1)) but $200,000 for Additional Medicare Tax (§3101(b)(2)(C)). The schema has no QSS key.",
+      "Provisions not in effect for 2025 are recorded with v = null and a 'not in effect' note: qbi.minDeduction, qbi.minQbiForMinDeduction, qbi.minDeductionRule, itemized.charitableFloorPctAgi, itemized.nonItemizerCharitable.*. Their quote/src fields cite the OBBBA effective-date note.",
+      "2025 cash-charity 60% limit: the 2025 Schedule A instructions defer to Pub. 526 and do not state the 60% figure, so the pre-amendment statutory text (quoted in the 2025 amendment note to §170) is cited.",
+      "U.S. Code access: on the research date uscode.house.gov was 'operating in a temporary format'; the usual view.xhtml URLs returned 404 and sections were read at https://uscode.house.gov/us/usc/t26/s{section}. Those are the URLs recorded; they may change when the site returns to normal.",
+      "Statutory items (NIIT, Additional Medicare, capital loss limit, estimated-tax safe harbors, §469(i) allowance, NOL 80% limit, §86 base amounts, medical 7.5% floor, mortgage limit) are not inflation-indexed and are identical for 2025-2027; they were read from the current Code text, which contains no amendment changing them for these years.",
+      "QCD limits come from the annual retirement-plan COLA notices (Notice 2025-67 for 2026, Notice 2026-66 for 2027) and the 2025 Form 1040 instructions for 2025; they are not in the Rev. Procs."
+    ]
+  }
+}

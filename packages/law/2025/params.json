@@ -1,0 +1,3462 @@
+{
+ "year": 2025,
+ "builtFrom": [
+  "research/fed-income.json",
+  "research/fed-payroll-retirement.json"
+ ],
+ "params": {
+  "brackets": {
+   "single": {
+    "v": [
+     [
+      11925,
+      "0.10"
+     ],
+     [
+      48475,
+      "0.12"
+     ],
+     [
+      103350,
+      "0.22"
+     ],
+     [
+      197300,
+      "0.24"
+     ],
+     [
+      250525,
+      "0.32"
+     ],
+     [
+      626350,
+      "0.35"
+     ],
+     [
+      null,
+      "0.37"
+     ]
+    ],
+    "src": "Rev. Proc. 2024-40 §2.01 Table 3 (§1(j)(2)(C), Unmarried Individuals)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "Over $626,350 $187,031.50 plus 37% of the excess over $626,350",
+    "verified": true,
+    "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+   },
+   "mfj": {
+    "v": [
+     [
+      23850,
+      "0.10"
+     ],
+     [
+      96950,
+      "0.12"
+     ],
+     [
+      206700,
+      "0.22"
+     ],
+     [
+      394600,
+      "0.24"
+     ],
+     [
+      501050,
+      "0.32"
+     ],
+     [
+      751600,
+      "0.35"
+     ],
+     [
+      null,
+      "0.37"
+     ]
+    ],
+    "src": "Rev. Proc. 2024-40 §2.01 Table 1 (§1(j)(2)(A), Married Filing Jointly / Surviving Spouses)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "Over $751,600 $202,154.50 plus 37% of the excess over $751,600",
+    "verified": true,
+    "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+   },
+   "mfs": {
+    "v": [
+     [
+      11925,
+      "0.10"
+     ],
+     [
+      48475,
+      "0.12"
+     ],
+     [
+      103350,
+      "0.22"
+     ],
+     [
+      197300,
+      "0.24"
+     ],
+     [
+      250525,
+      "0.32"
+     ],
+     [
+      375800,
+      "0.35"
+     ],
+     [
+      null,
+      "0.37"
+     ]
+    ],
+    "src": "Rev. Proc. 2024-40 §2.01 Table 4 (§1(j)(2)(D), Married Filing Separately)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "Over $375,800 $101,077.25 plus 37% of the excess over $375,800",
+    "verified": true,
+    "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+   },
+   "hoh": {
+    "v": [
+     [
+      17000,
+      "0.10"
+     ],
+     [
+      64850,
+      "0.12"
+     ],
+     [
+      103350,
+      "0.22"
+     ],
+     [
+      197300,
+      "0.24"
+     ],
+     [
+      250500,
+      "0.32"
+     ],
+     [
+      626350,
+      "0.35"
+     ],
+     [
+      null,
+      "0.37"
+     ]
+    ],
+    "src": "Rev. Proc. 2024-40 §2.01 Table 2 (§1(j)(2)(B), Heads of Households)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "Over $626,350 $187,031.50 plus 37% of the excess over $626,350",
+    "verified": true,
+    "note": "Upper limits of the 10/12/22/24/32/35% brackets, then top rate. All 7 rows transcribed from the table and machine-checked: an independent parse of the table text matches, and the cumulative tax amounts printed in the table reconcile to these limits. Quote shows only the top row. OBBBA (P.L. 119-21) did not change the 2025 rate tables; the 22%-37% breakpoints were cross-checked against the 2025 Tax Computation Worksheet in the 2025 Instructions for Form 1040 (p. 80)."
+   }
+  },
+  "stdDeduction": {
+   "single": {
+    "v": 15750,
+    "src": "2025 Instructions for Form 1040, What's New p.6 (IRC §63(c)(7) as amended by P.L. 119-21 §70102; restated in Rev. Proc. 2025-32 §3.01)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+    "quote": "$15,750–Single or Married filing separately.",
+    "verified": true,
+    "note": "Supersedes the $15,000 in Rev. Proc. 2024-40 §2.15(1), which Rev. Proc. 2025-32 §3.01 removed."
+   },
+   "mfj": {
+    "v": 31500,
+    "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+    "quote": "$31,500–Married filing jointly or Qualifying surviving spouse.",
+    "verified": true,
+    "note": "Supersedes the $30,000 in Rev. Proc. 2024-40."
+   },
+   "mfs": {
+    "v": 15750,
+    "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+    "quote": "$15,750–Single or Married filing separately.",
+    "verified": true,
+    "note": "Supersedes the $15,000 in Rev. Proc. 2024-40."
+   },
+   "hoh": {
+    "v": 23625,
+    "src": "2025 Instructions for Form 1040, What's New p.6 (restated in Rev. Proc. 2025-32 §3.01)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+    "quote": "$23,625–Head of household.",
+    "verified": true,
+    "note": "Supersedes the $22,500 in Rev. Proc. 2024-40."
+   }
+  },
+  "stdAdditional": {
+   "married": {
+    "v": 1600,
+    "src": "Rev. Proc. 2024-40 §2.15(3)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "for the aged or the blind is $1,600. The additional standard deduction amount is increased to $2,000 if the individual is also unmarried and not a surviving spouse.",
+    "verified": true,
+    "note": "Per condition (age 65+ and/or blind), per person. Not changed by OBBBA (only §2.15(1) of Rev. Proc. 2024-40 was removed). Confirmed by 2025 Instructions for Form 1040 p.35 worksheet line 4b: 'multiply the number on line 1 by $1,600 ($2,000 if single or head of household)'. Applies to married (joint or separate) and qualifying surviving spouse."
+   },
+   "unmarried": {
+    "v": 2000,
+    "src": "Rev. Proc. 2024-40 §2.15(3)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+    "quote": "for the aged or the blind is $1,600. The additional standard deduction amount is increased to $2,000 if the individual is also unmarried and not a surviving spouse.",
+    "verified": true,
+    "note": "Per condition (age 65+ and/or blind), per person. Not changed by OBBBA (only §2.15(1) of Rev. Proc. 2024-40 was removed). Confirmed by 2025 Instructions for Form 1040 p.35 worksheet line 4b: 'multiply the number on line 1 by $1,600 ($2,000 if single or head of household)'. Applies to single and head of household."
+   }
+  },
+  "stdDependentMin": {
+   "v": 1350,
+   "src": "Rev. Proc. 2024-40 §2.15(2)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+   "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual’s earned income.",
+   "verified": true,
+   "note": "Not changed by OBBBA. Confirmed by 2025 Instructions for Form 1040 p.35 (Standard Deduction Worksheet for Dependents). Result is capped at the regular standard deduction for the filing status."
+  },
+  "stdDependentEarnedAdd": {
+   "v": 450,
+   "src": "Rev. Proc. 2024-40 §2.15(2)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+   "quote": "cannot exceed the greater of (1) $1,350, or (2) the sum of $450 and the individual’s earned income.",
+   "verified": true,
+   "note": "Earned income + $450, if greater than $1,350, up to the regular standard deduction."
+  },
+  "seniorDeduction": {
+   "amount": {
+    "v": 6000,
+    "src": "IRC §151(d)(5)(C)(i) (added by P.L. 119-21 §70103)",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "there shall be allowed a deduction in an amount equal to $6,000 for each qualified individual with respect to the taxpayer",
+    "verified": true,
+    "note": "Per qualified individual (taxpayer age 65+ by year end, and spouse age 65+ on a joint return): up to $12,000 on a joint return. Allowed whether or not the taxpayer itemizes; in addition to the §63(f) additional standard deduction. If married, a joint return is required (no deduction for MFS). SSN of the qualified individual required. 2025 IRS confirmation: 2025 Schedule 1-A Part V lines 31-37 and 2025 Instructions for Form 1040 (What's New; Schedule 1-A Part V)."
+   },
+   "phaseoutStartMfj": {
+    "v": 150000,
+    "src": "IRC §151(d)(5)(C)(iii)(I)",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+    "verified": true,
+    "note": "Not indexed for inflation. MAGI = AGI plus amounts excluded under §§911, 931, 933."
+   },
+   "phaseoutStartOther": {
+    "v": 75000,
+    "src": "IRC §151(d)(5)(C)(iii)(I)",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000 ($150,000 in the case of a joint return)",
+    "verified": true,
+    "note": "Not indexed for inflation. Applies to single, head of household, qualifying surviving spouse."
+   },
+   "phaseoutRate": {
+    "v": "0.06",
+    "src": "IRC §151(d)(5)(C)(iii)(I)",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "the $6,000 amount in clause (i) shall be reduced (but not below zero) by 6 percent of so much of the taxpayer’s modified adjusted gross income as exceeds $75,000",
+    "verified": true,
+    "note": "The reduction applies to EACH $6,000 amount (per qualified individual). On a joint return with two qualified individuals the combined $12,000 is reduced by 12% of excess MAGI; fully phased out at MAGI $175,000 (other) / $250,000 (joint) [derived: 6,000/0.06 = 100,000 above the threshold]. 2025 Schedule 1-A line 34: 'Multiply line 33 by 6% (0.06)', then lines 36a/36b each take the reduced amount."
+   },
+   "firstYear": {
+    "v": 2025,
+    "src": "P.L. 119-21 §70103(c), effective-date note under IRC §151",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "The amendments made by this section [amending this section and section 6213 of this title] shall apply to taxable years beginning after December 31, 2024.”",
+    "verified": true
+   },
+   "lastYear": {
+    "v": 2028,
+    "src": "IRC §151(d)(5)(C)(i)",
+    "url": "https://uscode.house.gov/us/usc/t26/s151",
+    "quote": "In the case of a taxable year beginning before January 1, 2029, there shall be allowed a deduction",
+    "verified": true,
+    "note": "Applies to tax years 2025, 2026, 2027 and 2028; expires for tax years beginning on or after Jan. 1, 2029."
+   }
+  },
+  "capGains": {
+   "zeroRateMax": {
+    "single": {
+     "v": 48350,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "All Other Individuals $48,350 $533,400",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "mfj": {
+     "v": 96700,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Married Individuals Filing Joint Returns and Surviving Spouse $96,700 $600,050",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "mfs": {
+     "v": 48350,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Married Individuals Filing Separate Returns $48,350 $300,000",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "hoh": {
+     "v": 64750,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Heads of Household $64,750 $566,700",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    }
+   },
+   "fifteenRateMax": {
+    "single": {
+     "v": 533400,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "All Other Individuals $48,350 $533,400",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "mfj": {
+     "v": 600050,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Married Individuals Filing Joint Returns and Surviving Spouse $96,700 $600,050",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "mfs": {
+     "v": 300000,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Married Individuals Filing Separate Returns $48,350 $300,000",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    },
+    "hoh": {
+     "v": 566700,
+     "src": "Rev. Proc. 2024-40 §2.03",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Heads of Household $64,750 $566,700",
+     "verified": true,
+     "note": "Not changed by OBBBA. Cross-checked against the 2025 Qualified Dividends and Capital Gain Tax Worksheet (2025 Instructions for Form 1040 p.38)."
+    }
+   }
+  },
+  "amt": {
+   "exemption": {
+    "single": {
+     "v": 88100,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+     "verified": true
+    },
+    "mfj": {
+     "v": 137000,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+     "verified": true
+    },
+    "mfs": {
+     "v": 68500,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 1 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $88,100 if single or head of household; $137,000 if married filing jointly or qualifying surviving spouse; or $68,500 if married filing separately",
+     "verified": true
+    }
+   },
+   "phaseoutStart": {
+    "single": {
+     "v": 626350,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+     "verified": true
+    },
+    "mfj": {
+     "v": 1252700,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+     "verified": true
+    },
+    "mfs": {
+     "v": 626350,
+     "src": "2025 Instructions for Form 6251, Exemption Worksheet line 3 (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "Enter $626,350 if single or head of household; $1,252,700 if married filing jointly or qualifying surviving spouse; or $626,350 if married filing",
+     "verified": true,
+     "note": "MFS filers above the complete phase-out ($900,350) must also add back up to $68,500 (25% of excess) to AMTI per §55(d)(2) flush language / Form 6251 line 4 instructions."
+    }
+   },
+   "phaseoutRate": {
+    "v": "0.25",
+    "src": "2025 Instructions for Form 6251, Exemption Worksheet line 5 (IRC §55(d)(2))",
+    "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+    "quote": "Multiply line 4 by 25% (0.25)",
+    "verified": true,
+    "note": "25% for 2025. OBBBA §70107 raises this to 50% only for tax years beginning after Dec. 31, 2025. Complete phase-out 2025 (Rev. Proc. 2024-40): $978,750 single, $1,800,700 MFJ, $900,350 MFS."
+   },
+   "rate28Threshold": {
+    "other": {
+     "v": 239100,
+     "src": "2025 Instructions for Form 6251, What's New (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "the 26% tax rate applies to the first $239,100 ($119,550 if",
+     "verified": true,
+     "note": "26% applies to AMT taxable excess (AMTI minus exemption) up to this amount; 28% above."
+    },
+    "mfs": {
+     "v": 119550,
+     "src": "2025 Instructions for Form 6251, What's New (also Rev. Proc. 2024-40 §2.11)",
+     "url": "https://www.irs.gov/pub/irs-prior/i6251--2025.pdf",
+     "quote": "the 26% tax rate applies to the first $239,100 ($119,550 if",
+     "verified": true
+    }
+   }
+  },
+  "qbi": {
+   "threshold": {
+    "mfj": {
+     "v": 394600,
+     "src": "Rev. Proc. 2024-40 §2.27 (confirmed by 2025 Form 8995-A line 21)",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "Married Individuals Filing Joint Returns $394,600 $494,600",
+     "verified": true
+    },
+    "other": {
+     "v": 197300,
+     "src": "Rev. Proc. 2024-40 §2.27 (confirmed by 2025 Form 8995-A line 21)",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "quote": "All Other Returns $197,300 $247,300",
+     "verified": true,
+     "note": "For 2025 married filing separately is also $197,300."
+    },
+    "mfs": {
+     "v": 197300,
+     "src": "Rev. Proc. 2024-40 §2.27 (confirmed by 2025 Form 8995-A line 21) (married filing separately amount)",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-24-40.pdf",
+     "verified": true,
+     "note": "For 2025 married filing separately is also $197,300."
+    }
+   },
+   "phaseInRange": {
+    "mfj": {
+     "v": 100000,
+     "src": "2025 Form 8995-A, Part III line 23 (pre-OBBBA IRC §199A(b)(3)(B))",
+     "url": "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+     "quote": "Phase-in range. Enter $50,000 ($100,000 if",
+     "verified": true,
+     "note": "Width of the phase-in range above the threshold: 2025 range ends at $494,600 MFJ."
+    },
+    "other": {
+     "v": 50000,
+     "src": "2025 Form 8995-A, Part III line 23 (pre-OBBBA IRC §199A(b)(3)(B))",
+     "url": "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+     "quote": "Phase-in range. Enter $50,000 ($100,000 if",
+     "verified": true,
+     "note": "Width of the phase-in range above the threshold: 2025 range ends at $247,300."
+    }
+   },
+   "minDeduction": {
+    "v": null,
+    "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+    "url": "https://uscode.house.gov/us/usc/t26/s199A",
+    "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+    "verified": true,
+    "note": "not in effect"
+   },
+   "minQbiForMinDeduction": {
+    "v": null,
+    "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+    "url": "https://uscode.house.gov/us/usc/t26/s199A",
+    "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+    "verified": true,
+    "note": "not in effect"
+   },
+   "minDeductionRule": {
+    "v": null,
+    "src": "P.L. 119-21 §70105(c), effective-date note under IRC §199A",
+    "url": "https://uscode.house.gov/us/usc/t26/s199A",
+    "quote": "The amendments made by this section [amending this section] shall apply to taxable years beginning after December 31, 2025.”",
+    "verified": true,
+    "note": "not in effect for 2025; the §199A(i) minimum deduction first applies to tax years beginning after Dec. 31, 2025."
+   }
+  },
+  "salt": {
+   "cap": {
+    "v": 40000,
+    "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(A)(i) as amended by P.L. 119-21 §70120)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "and property taxes has increased to $40,000 ($20,000 if married filing separately)",
+    "verified": true,
+    "note": "Schedule under IRC §164(b)(7)(A): 2025 $40,000; 2026 $40,400; 2027-2029 each 101% of the prior year's amount; tax years beginning after 2029: $10,000 (reverts in 2030). MFS = half."
+   },
+   "capMfs": {
+    "v": 20000,
+    "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(6)(B))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "and property taxes has increased to $40,000 ($20,000 if married filing separately)",
+    "verified": true,
+    "note": "Half the applicable limitation amount."
+   },
+   "phaseDownMagiStart": {
+    "v": 500000,
+    "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(B)(ii)(I))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+    "verified": true,
+    "note": "MAGI = AGI + amounts excluded under §§911, 931, 933. Threshold schedule: 2025 $500,000; 2026 $505,000; later years 101% of prior year; phase-down ends with tax years beginning before Jan. 1, 2030."
+   },
+   "phaseDownMagiStartMfs": {
+    "v": 250000,
+    "src": "2025 Instructions for Schedule A, What's New (IRC §164(b)(7)(B)(i))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+    "verified": true
+   },
+   "phaseDownRate": {
+    "v": "0.30",
+    "src": "2025 Instructions for Schedule A, State and Local Tax Deduction Worksheet line 7 (IRC §164(b)(7)(B)(i))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "Multiply line 6 by 30% (0.30)",
+    "verified": true,
+    "note": "Cap is reduced by 30% of MAGI over the threshold, not below the floor. MFS mechanics per the IRS worksheet: start from the full $40,000, subtract 30% of MAGI over $250,000, floor at $10,000, THEN halve (worksheet line 10) - so the MFS cap falls 15 cents per dollar from $20,000 to $5,000."
+   },
+   "floor": {
+    "v": 10000,
+    "src": "2025 Instructions for Schedule A, Worksheet line 9 (IRC §164(b)(7)(B)(iii))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "Enter the larger of the amount on line 8 or $10,000",
+    "verified": true,
+    "note": "Fully phased down to $10,000 at MAGI of $600,000 in 2025 [derived: 500,000 + 30,000/0.30]."
+   },
+   "floorMfs": {
+    "v": 5000,
+    "src": "2025 Instructions for Schedule A, What's New",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "adjusted gross income is more than $500,000 ($250,000 if married filing separately) but will not be reduced below $10,000 ($5,000 if married filing separately)",
+    "verified": true,
+    "note": "Half of $10,000; reached at MAGI of $350,000 for MFS in 2025 [derived]."
+   }
+  },
+  "itemized": {
+   "medicalFloorPct": {
+    "v": "0.075",
+    "src": "2025 Schedule A (Form 1040) line 3 (IRC §213(a))",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf",
+    "quote": "Multiply line 2 by 7.5% (0.075)",
+    "verified": true
+   },
+   "charitableFloorPctAgi": {
+    "v": null,
+    "src": "P.L. 119-21 §70425(c), effective-date note under IRC §170",
+    "url": "https://uscode.house.gov/us/usc/t26/s170",
+    "quote": "Pub. L. 119-21, title VII, § 70425(c), July 4, 2025, 139 Stat. 237, provided that:",
+    "verified": true,
+    "note": "not in effect for 2025. The 0.5%-of-contribution-base floor (IRC §170(b)(1)(I)) first applies to tax years beginning after Dec. 31, 2025 (first year 2026)."
+   },
+   "overallLimitRule": {
+    "v": "No overall limitation on itemized deductions applies for 2025. Former §68 (the 'Pease' limitation) did not apply to tax years beginning after 2017 and before 2026; the new §68 (2/37 reduction for taxpayers in the 37% bracket) applies only to tax years beginning after Dec. 31, 2025.",
+    "src": "IRC §68, 2025 amendment note and P.L. 119-21 §70111(c) effective-date note",
+    "url": "https://uscode.house.gov/us/usc/t26/s68",
+    "quote": "this section not applying to any taxable year beginning after Dec. 31, 2017, and before Jan. 1, 2026.",
+    "verified": true
+   },
+   "nonItemizerCharitable": {
+    "mfj": {
+     "v": null,
+     "src": "P.L. 119-21 §70424(b), effective-date note under IRC §170",
+     "url": "https://uscode.house.gov/us/usc/t26/s170",
+     "quote": "Pub. L. 119-21, title VII, § 70424(b), July 4, 2025, 139 Stat. 235, provided that:",
+     "verified": true,
+     "note": "not in effect for 2025 (no charitable deduction for non-itemizers). §170(p) as amended applies to tax years beginning after Dec. 31, 2025; first year 2026."
+    },
+    "other": {
+     "v": null,
+     "src": "P.L. 119-21 §70424(b), effective-date note under IRC §170",
+     "url": "https://uscode.house.gov/us/usc/t26/s170",
+     "quote": "Pub. L. 119-21, title VII, § 70424(b), July 4, 2025, 139 Stat. 235, provided that:",
+     "verified": true,
+     "note": "not in effect for 2025 (no charitable deduction for non-itemizers). First year 2026."
+    }
+   },
+   "cashCharityAgiLimitPct": {
+    "v": "0.60",
+    "src": "IRC §170(b)(1)(G)(i) as in effect for 2025 (pre-amendment text quoted in the 2025 amendment note)",
+    "url": "https://uscode.house.gov/us/usc/t26/s170",
+    "quote": "for any taxable year beginning after December 31, 2017, and before January 1, 2026, shall not exceed 60 percent of the taxpayer’s contribution base for such year.",
+    "verified": true,
+    "note": "60% of contribution base (AGI computed without NOL carryback) for cash gifts to §170(b)(1)(A) organizations (public charities etc.). The 2025 Schedule A instructions do not state the 60% figure directly (they refer to Pub. 526), so the statute is cited."
+   },
+   "mortgageDebtLimit": {
+    "v": 750000,
+    "src": "2025 Instructions for Schedule A, lines 8a-8c 'Limit on loans taken out after December 15, 2017' (IRC §163(h)(3)(F)(i)(II))",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+    "quote": "deduct home mortgage interest on up to $750,000 ($375,000 if you are married filing separately) of that debt",
+    "verified": true,
+    "note": "$375,000 if MFS. Debt incurred on or before Dec. 15, 2017 is grandfathered at $1,000,000 ($500,000 MFS) and reduces the $750,000 limit. Home-equity (non-acquisition) interest not deductible."
+   },
+   "sec68Numerator": {
+    "v": null,
+    "src": "IRC §68, 2025 amendment note and P.L. 119-21 §70111(c) effective-date note (numerator of the statutory fraction)",
+    "url": "https://uscode.house.gov/us/usc/t26/s68",
+    "verified": true
+   },
+   "sec68Denominator": {
+    "v": null,
+    "src": "IRC §68, 2025 amendment note and P.L. 119-21 §70111(c) effective-date note (denominator of the statutory fraction)",
+    "url": "https://uscode.house.gov/us/usc/t26/s68",
+    "verified": true
+   }
+  },
+  "ctc": {
+   "perChild": {
+    "v": 2200,
+    "src": "2025 Instructions for Schedule 8812, What's New (IRC §24(h)(2) as amended by P.L. 119-21 §70104)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040s8--2025.pdf",
+    "quote": "each qualifying child increased to $2,200.",
+    "verified": true,
+    "note": "Supersedes the pre-OBBBA $2,000. Qualifying child under 17 with a work-eligible SSN; at least one taxpayer SSN required."
+   },
+   "otherDependent": {
+    "v": 500,
+    "src": "IRC §24(h)(4)(A)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "shall be increased by $500 for each dependent of the taxpayer (as defined in section 152) other than a qualifying child",
+    "verified": true,
+    "note": "Credit for other dependents; nonrefundable; not indexed."
+   },
+   "refundableMax": {
+    "v": 1700,
+    "src": "2025 Instructions for Schedule 8812, Reminders (also Rev. Proc. 2024-40 §2.05)",
+    "url": "https://www.irs.gov/pub/irs-prior/i1040s8--2025.pdf",
+    "quote": "qualifying child is $1,700.",
+    "verified": true,
+    "note": "Maximum additional child tax credit (refundable portion) per qualifying child."
+   },
+   "phaseoutStartMfj": {
+    "v": 400000,
+    "src": "IRC §24(h)(3)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+    "verified": true,
+    "note": "Not indexed. Confirmed on 2025 Schedule 8812 line 9 ($400,000 MFJ; $200,000 all other filing statuses)."
+   },
+   "phaseoutStartOther": {
+    "v": 200000,
+    "src": "IRC §24(h)(3)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "the threshold amount shall be $400,000 in the case of a joint return ($200,000 in any other case)",
+    "verified": true,
+    "note": "Not indexed. Includes married filing separately."
+   },
+   "phaseoutPer1000": {
+    "v": 50,
+    "src": "IRC §24(b)(1)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "shall be reduced (but not below zero) by $50 for each $1,000 (or fraction thereof) by which the taxpayer’s modified adjusted gross income exceeds the threshold amount",
+    "verified": true,
+    "note": "$50 per $1,000 or fraction thereof (round the excess UP to the next $1,000), i.e. 5%. Applied to the combined CTC + other-dependent credit. 2025 Schedule 8812 lines 10-11: round excess up to next $1,000, multiply by 5%."
+   },
+   "earnedIncomeFloor": {
+    "v": 2500,
+    "src": "IRC §24(h)(6)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "Subsection (d)(1)(B)(i) shall be applied by substituting “$2,500” for “$3,000”.",
+    "verified": true,
+    "note": "Not indexed."
+   },
+   "refundableRate": {
+    "v": "0.15",
+    "src": "IRC §24(d)(1)(B)(i)",
+    "url": "https://uscode.house.gov/us/usc/t26/s24",
+    "quote": "15 percent of so much of the taxpayer’s earned income (within the meaning of section 32) which is taken into account in computing taxable income",
+    "verified": true
+   }
+  },
+  "sec179": {
+   "limit": {
+    "v": 2500000,
+    "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(1) as amended by P.L. 119-21 §70306; Rev. Proc. 2025-32 §3.02)",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "quote": "deduction is $2,500,000. This limit is reduced by the amount",
+    "verified": true,
+    "note": "Supersedes the $1,250,000 in Rev. Proc. 2024-40 §2.25 (removed by Rev. Proc. 2025-32). Applies to property placed in service in tax years beginning after Dec. 31, 2024."
+   },
+   "phaseoutStart": {
+    "v": 4000000,
+    "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(2))",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "quote": "during the tax year exceeds $4,000,000.",
+    "verified": true,
+    "note": "Dollar-for-dollar reduction; supersedes the $3,130,000 in Rev. Proc. 2024-40. Fully phased out at $6,500,000 [derived]."
+   },
+   "suvLimit": {
+    "v": 31300,
+    "src": "2025 Instructions for Form 4562, What's New (IRC §179(b)(5)(A) as indexed)",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "quote": "(SUVs) placed in service in tax years beginning in 2025 is $31,300.",
+    "verified": true,
+    "note": "Originally in Rev. Proc. 2024-40 §2.25, which Rev. Proc. 2025-32 §3.02 removed in full without restating the SUV figure; the final 2025 Form 4562 instructions confirm $31,300."
+   }
+  },
+  "bonus": {
+   "rule": {
+    "v": "Property placed in service in tax year 2025: (1) Qualified property ACQUIRED AFTER Jan. 19, 2025 (acquisition is treated as occurring no later than the date a written binding contract is entered into): 100% bonus depreciation, permanent (IRC §168(k)(1)(A) as amended by P.L. 119-21 §70301). (2) Qualified property acquired BEFORE Jan. 20, 2025 (after Sept. 27, 2017) and placed in service in 2025: 40% (60% for long-production-period property and certain aircraft) under the pre-OBBBA phase-down. (3) Transitional election (§168(k)(10)): for qualified property placed in service during the FIRST tax year ending after Jan. 19, 2025, the taxpayer may elect 40% (60% for long-production-period property/certain aircraft) instead of 100%. Specified plants: 100% if planted/grafted after Jan. 19, 2025; 40% if before Jan. 20, 2025.",
+    "src": "2025 Instructions for Form 4562, What's New (IRC §168(k)(1), (k)(10); P.L. 119-21 §70301(c))",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "quote": "reinstated the 100% special depreciation allowance for certain qualified property acquired and placed in service after January 19, 2025",
+    "verified": true,
+    "note": "Also see 2025 Form 4562 instructions: 'However, you can elect to take a 40% special depreciation allowance (60% for long production period property and certain aircraft) for this property during first tax year ending after January 19, 2025'."
+   },
+   "pctAcquiredAfterJan192025": {
+    "v": "1.00",
+    "src": "2025 Instructions for Form 4562, What's New (IRC §168(k)(1), (k)(10); P.L. 119-21 §70301(c)) (property acquired after January 19, 2025)",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "verified": true,
+    "note": "Also see 2025 Form 4562 instructions: 'However, you can elect to take a 40% special depreciation allowance (60% for long production period property and certain aircraft) for this property during first tax year ending after January 19, 2025'."
+   },
+   "pctAcquiredBefore": {
+    "v": "0.40",
+    "src": "2025 Instructions for Form 4562, What's New (IRC §168(k)(1), (k)(10); P.L. 119-21 §70301(c)) (property acquired on or before January 19, 2025)",
+    "url": "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf",
+    "verified": true,
+    "note": "Also see 2025 Form 4562 instructions: 'However, you can elect to take a 40% special depreciation allowance (60% for long production period property and certain aircraft) for this property during first tax year ending after January 19, 2025'."
+   }
+  },
+  "excessBusinessLoss": {
+   "mfj": {
+    "v": 626000,
+    "src": "2025 Instructions for Form 461, Definitions - Threshold amount (also Rev. Proc. 2024-40 §2.32; 2025 Form 461 line 15)",
+    "url": "https://www.irs.gov/pub/irs-prior/i461--2025.pdf",
+    "quote": "$313,000 ($626,000 for taxpayers filing a joint return)",
+    "verified": true,
+    "note": "Not changed for 2025 by OBBBA."
+   },
+   "other": {
+    "v": 313000,
+    "src": "2025 Instructions for Form 461, Definitions - Threshold amount (also Rev. Proc. 2024-40 §2.32; 2025 Form 461 line 15)",
+    "url": "https://www.irs.gov/pub/irs-prior/i461--2025.pdf",
+    "quote": "$313,000 ($626,000 for taxpayers filing a joint return)",
+    "verified": true,
+    "note": "Not changed for 2025 by OBBBA."
+   }
+  },
+  "qcdLimit": {
+   "v": 108000,
+   "src": "2025 Instructions for Form 1040, lines 4a-4b Exception 3 (p.27) (IRC §408(d)(8)(A) as indexed)",
+   "url": "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+   "quote": "year can’t be more than $108,000.",
+   "verified": true,
+   "note": "Per individual, age 70 1/2 or older; each spouse has a separate limit. Includes up to $54,000 one-time QCD to a split-interest entity."
+  },
+  "niit": {
+   "rate": {
+    "v": "0.038",
+    "src": "IRC §1411(a)(1)",
+    "url": "https://uscode.house.gov/us/usc/t26/s1411",
+    "quote": "a tax equal to 3.8 percent of the lesser of—",
+    "verified": true,
+    "note": "3.8% of the lesser of net investment income or the excess of MAGI over the threshold amount."
+   },
+   "threshold": {
+    "single": {
+     "v": 200000,
+     "src": "IRC §1411(b)(3)",
+     "url": "https://uscode.house.gov/us/usc/t26/s1411",
+     "quote": "(3) in any other case, $200,000.",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation."
+    },
+    "mfj": {
+     "v": 250000,
+     "src": "IRC §1411(b)(1)",
+     "url": "https://uscode.house.gov/us/usc/t26/s1411",
+     "quote": "in the case of a taxpayer making a joint return under section 6013 or a surviving spouse (as defined in section 2(a)), $250,000,",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation. Also applies to a surviving spouse (qualifying surviving spouse)."
+    },
+    "mfs": {
+     "v": 125000,
+     "src": "IRC §1411(b)(2)",
+     "url": "https://uscode.house.gov/us/usc/t26/s1411",
+     "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under paragraph (1), and",
+     "verified": true,
+     "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. The 2025 Instructions for Form 1040 (Schedule 2 line 12) state $125,000 for married filing separately."
+    },
+    "hoh": {
+     "v": 200000,
+     "src": "IRC §1411(b)(3)",
+     "url": "https://uscode.house.gov/us/usc/t26/s1411",
+     "quote": "(3) in any other case, $200,000.",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation."
+    }
+   }
+  },
+  "addlMedicare": {
+   "rate": {
+    "v": "0.009",
+    "src": "IRC §3101(b)(2)",
+    "url": "https://uscode.house.gov/us/usc/t26/s3101",
+    "quote": "a tax equal to 0.9 percent of wages which are received with respect to employment",
+    "verified": true,
+    "note": "Also 0.9% on self-employment income above the threshold under IRC §1401(b)(2)."
+   },
+   "threshold": {
+    "single": {
+     "v": 200000,
+     "src": "IRC §3101(b)(2)(C)",
+     "url": "https://uscode.house.gov/us/usc/t26/s3101",
+     "quote": "(C) in any other case, $200,000.",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+    },
+    "mfj": {
+     "v": 250000,
+     "src": "IRC §3101(b)(2)(A)",
+     "url": "https://uscode.house.gov/us/usc/t26/s3101",
+     "quote": "(A) in the case of a joint return, $250,000,",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+    },
+    "mfs": {
+     "v": 125000,
+     "src": "IRC §3101(b)(2)(B)",
+     "url": "https://uscode.house.gov/us/usc/t26/s3101",
+     "quote": "in the case of a married taxpayer (as defined in section 7703) filing a separate return, ½ of the dollar amount determined under subparagraph (A), and",
+     "verified": true,
+     "note": "DERIVED: ½ of $250,000 = $125,000. Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages)."
+    },
+    "hoh": {
+     "v": 200000,
+     "src": "IRC §3101(b)(2)(C)",
+     "url": "https://uscode.house.gov/us/usc/t26/s3101",
+     "quote": "(C) in any other case, $200,000.",
+     "verified": true,
+     "note": "Statutory amount, not indexed for inflation. Same thresholds apply to self-employment income under IRC §1401(b)(2) (reduced by wages). Unlike the NIIT, a qualifying surviving spouse uses $200,000 here (no surviving-spouse rule in §3101(b)(2))."
+    }
+   }
+  },
+  "capitalLossLimit": {
+   "other": {
+    "v": 3000,
+    "src": "IRC §1211(b)(1)",
+    "url": "https://uscode.house.gov/us/usc/t26/s1211",
+    "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+    "verified": true,
+    "note": "Statutory amount, not indexed. Net capital loss deductible against ordinary income per year."
+   },
+   "mfs": {
+    "v": 1500,
+    "src": "IRC §1211(b)(1)",
+    "url": "https://uscode.house.gov/us/usc/t26/s1211",
+    "quote": "(1) $3,000 ($1,500 in the case of a married individual filing a separate return), or",
+    "verified": true,
+    "note": "Statutory amount, not indexed."
+   }
+  },
+  "estSafeHarbor": {
+   "currentYearPct": {
+    "v": "0.90",
+    "src": "IRC §6654(d)(1)(B)(i)",
+    "url": "https://uscode.house.gov/us/usc/t26/s6654",
+    "quote": "(i) 90 percent of the tax shown on the return for the taxable year",
+    "verified": true,
+    "note": "66 2/3% instead of 90% for qualifying farmers and fishermen (§6654(i))."
+   },
+   "priorYearPct": {
+    "v": "1.00",
+    "src": "IRC §6654(d)(1)(B)(ii)",
+    "url": "https://uscode.house.gov/us/usc/t26/s6654",
+    "quote": "(ii) 100 percent of the tax shown on the return of the individual for the preceding taxable year.",
+    "verified": true,
+    "note": "Not available if the preceding tax year was not 12 months or no return was filed for it."
+   },
+   "priorYearPctHighIncome": {
+    "v": "1.10",
+    "src": "IRC §6654(d)(1)(C)(i)",
+    "url": "https://uscode.house.gov/us/usc/t26/s6654",
+    "quote": "exceeds $150,000, clause (ii) of subparagraph (B) shall be applied by substituting “110 percent” for “100 percent”.",
+    "verified": true
+   },
+   "highIncomeAgi": {
+    "v": 150000,
+    "src": "IRC §6654(d)(1)(C)(i)",
+    "url": "https://uscode.house.gov/us/usc/t26/s6654",
+    "quote": "If the adjusted gross income shown on the return of the individual for the preceding taxable year beginning in any calendar year exceeds $150,000",
+    "verified": true,
+    "note": "Test uses PRIOR-year AGI. Not indexed."
+   },
+   "highIncomeAgiMfs": {
+    "v": 75000,
+    "src": "IRC §6654(d)(1)(C)(ii)",
+    "url": "https://uscode.house.gov/us/usc/t26/s6654",
+    "quote": "clause (i) shall be applied by substituting “$75,000” for “$150,000”.",
+    "verified": true,
+    "note": "Applies to a married individual filing a separate return for the CURRENT year (the year for which the installment is determined). Not indexed."
+   }
+  },
+  "passive": {
+   "specialAllowance": {
+    "v": 25000,
+    "src": "IRC §469(i)(2)",
+    "url": "https://uscode.house.gov/us/usc/t26/s469",
+    "quote": "The aggregate amount to which paragraph (1) applies for any taxable year shall not exceed $25,000.",
+    "verified": true,
+    "note": "Not indexed. Requires active participation. MFS living apart all year: $12,500 with phase-out starting at $50,000 MAGI; MFS who lived with spouse at any time: no allowance (§469(i)(5))."
+   },
+   "phaseoutStart": {
+    "v": 100000,
+    "src": "IRC §469(i)(3)(A)",
+    "url": "https://uscode.house.gov/us/usc/t26/s469",
+    "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+    "verified": true,
+    "note": "AGI is modified per §469(i)(3)(E) (without taxable social security, §§85(c)/135/137 exclusions, §§219/221/250 deductions, passive losses). Not indexed."
+   },
+   "phaseoutEnd": {
+    "v": 150000,
+    "src": "IRC §469(i)(3)(A)",
+    "url": "https://uscode.house.gov/us/usc/t26/s469",
+    "quote": "shall be reduced (but not below zero) by 50 percent of the amount by which the adjusted gross income of the taxpayer for the taxable year exceeds $100,000.",
+    "verified": true,
+    "note": "DERIVED: $25,000 allowance reduced 50 cents per dollar over $100,000 reaches zero at $150,000 modified AGI. (MFS living apart: $50,000 to $75,000.)"
+   }
+  },
+  "nol": {
+   "limitPct": {
+    "v": "0.80",
+    "src": "IRC §172(a)(2)(B)(ii)",
+    "url": "https://uscode.house.gov/us/usc/t26/s172",
+    "quote": "(ii) 80 percent of the excess (if any) of—",
+    "verified": true,
+    "note": "For tax years beginning after 2020: deduction for post-2017 NOLs limited to 80% of taxable income (computed without §§172, 199A, 250 deductions) remaining after pre-2018 NOL carryovers, which are deductible without the 80% limit."
+   }
+  },
+  "ssTaxability": {
+   "base1Single": {
+    "v": 25000,
+    "src": "IRC §86(c)(1)(A)",
+    "url": "https://uscode.house.gov/us/usc/t26/s86",
+    "quote": "(A) except as otherwise provided in this paragraph, $25,000,",
+    "verified": true,
+    "note": "Base amount (50% tier). Applies to single, HOH, QSS, and MFS who lived apart from spouse all year. Not indexed. Test amount = MAGI + 1/2 of benefits. Confirmed by the 2025 Social Security Benefits Worksheet (2025 Instructions for Form 1040 p.32, line 8)."
+   },
+   "base1Mfj": {
+    "v": 32000,
+    "src": "IRC §86(c)(1)(B)",
+    "url": "https://uscode.house.gov/us/usc/t26/s86",
+    "quote": "(B) $32,000 in the case of a joint return, and",
+    "verified": true,
+    "note": "Base amount (50% tier). Not indexed."
+   },
+   "base2Single": {
+    "v": 34000,
+    "src": "IRC §86(c)(2)(A)",
+    "url": "https://uscode.house.gov/us/usc/t26/s86",
+    "quote": "(A) except as otherwise provided in this paragraph, $34,000,",
+    "verified": true,
+    "note": "Adjusted base amount (85% tier). Not indexed."
+   },
+   "base2Mfj": {
+    "v": 44000,
+    "src": "IRC §86(c)(2)(B)",
+    "url": "https://uscode.house.gov/us/usc/t26/s86",
+    "quote": "(B) $44,000 in the case of a joint return, and",
+    "verified": true,
+    "note": "Adjusted base amount (85% tier). Not indexed."
+   },
+   "mfsLivedTogether": {
+    "v": 0,
+    "src": "IRC §86(c)(1)(C) and (c)(2)(C)",
+    "url": "https://uscode.house.gov/us/usc/t26/s86",
+    "quote": "(C) zero in the case of a taxpayer who—",
+    "verified": true,
+    "note": "Both the base amount and adjusted base amount are zero for a married taxpayer filing separately who did not live apart from the spouse at all times during the year."
+   }
+  },
+  "ss": {
+   "wageBase": {
+    "v": 176100,
+    "src": "SSA, Cost-of-Living Increase and Other Determinations for 2025, Federal Register doc. 2024-24871 (Oct. 25, 2024), summary item (1) under national average wage index / 'OASDI Contribution and Benefit Base'",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-24871.pdf",
+    "quote": "contribution and benefit base will be $176,100 for remuneration paid in 2025",
+    "verified": true,
+    "note": "ssa.gov/oact/cola/cbb.html and the SSA COLA fact sheet returned HTTP 403 to automated fetches, so the official Federal Register determination is cited instead. Cross-check: IRS Pub. 15 (Circular E) (2025): \"The social security wage base limit is $176,100.\" (https://www.irs.gov/pub/irs-prior/p15--2025.pdf); Schedule SE (Form 1040) 2025: \"If $176,100 or more, skip lines\" (https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf)"
+   },
+   "employeeRate": {
+    "v": "0.062",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 9, 'Tax rates and the social security wage base limit'",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "For 2025, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+    "verified": true,
+    "note": "Statute: IRC 3101(a)."
+   },
+   "employerRate": {
+    "v": "0.062",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 9, 'Tax rates and the social security wage base limit'",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "For 2025, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+    "verified": true,
+    "note": "Statute: IRC 3111(a)."
+   }
+  },
+  "medicare": {
+   "employeeRate": {
+    "v": "0.0145",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 9",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+    "verified": true,
+    "note": "No wage base limit. Excludes the 0.9% Additional Medicare Tax (employee only). Statute: IRC 3101(b)(1)."
+   },
+   "employerRate": {
+    "v": "0.0145",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 9",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+    "verified": true,
+    "note": "Statute: IRC 3111(b)."
+   },
+   "partBStandardPremium": {
+    "v": 185,
+    "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), 'Medicare Part B Premium and Deductible'",
+    "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+    "quote": "The standard monthly premium for Medicare Part B enrollees will be $185.00 for 2025",
+    "verified": true,
+    "note": "Monthly."
+   },
+   "partBDeductible": {
+    "v": 257,
+    "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), 'Medicare Part B Premium and Deductible'",
+    "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+    "quote": "The annual deductible for all Medicare Part B beneficiaries will be $257 in 2025",
+    "verified": true,
+    "note": "Annual."
+   }
+  },
+  "se": {
+   "ssRate": {
+    "v": "0.124",
+    "src": "Schedule SE (Form 1040) 2025, Part I, line 10",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+    "quote": "Multiply the smaller of line 6 or line 9 by 12.4% (0.124)",
+    "verified": true,
+    "note": "Statute: IRC 1401(a)."
+   },
+   "medicareRate": {
+    "v": "0.029",
+    "src": "Schedule SE (Form 1040) 2025, Part I, line 11",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+    "quote": "Multiply line 6 by 2.9% (0.029)",
+    "verified": true,
+    "note": "Excludes the 0.9% Additional Medicare Tax (Form 8959). Statute: IRC 1401(b)(1)."
+   },
+   "netEarningsFactor": {
+    "v": "0.9235",
+    "src": "Schedule SE (Form 1040) 2025, Part I, line 4a",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+    "quote": "multiply line 3 by 92.35% (0.9235)",
+    "verified": true,
+    "note": "Statute: IRC 1402(a)(12)."
+   }
+  },
+  "futa": {
+   "rate": {
+    "v": "0.006",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "the FUTA tax rate after credit is 0.6%",
+    "verified": true,
+    "note": "Net rate assumes the maximum 5.4% state credit (state taxes paid in full, on time, on the same wages). Employers in credit reduction states owe more; credit reduction states were not researched."
+   },
+   "grossRate": {
+    "v": "0.06",
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "For 2025, the FUTA tax rate is 6.0%.",
+    "verified": true,
+    "note": "Statute: IRC 3301."
+   },
+   "wageBase": {
+    "v": 7000,
+    "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+    "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+    "quote": "The tax applies to the first $7,000 you pay to each employee as wages during the year",
+    "verified": true,
+    "note": "Federal wage base; state wage bases differ. Statute: IRC 3306(b)(1)."
+   }
+  },
+  "retirement": {
+   "deferral401k": {
+    "v": 23500,
+    "src": "IRS Notice 2024-80, sec. 402(g)(1) elective deferral limit",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "Thrift Savings Plan, is increased from $23,000 to $23,500",
+    "verified": true
+   },
+   "catchUp50": {
+    "v": 7500,
+    "src": "IRS Notice 2024-80, sec. 414(v)(2)(B)(i)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "generally applies for individuals aged 50 or over remains $7,500",
+    "verified": true
+   },
+   "catchUp60to63": {
+    "v": 11250,
+    "src": "IRS Notice 2024-80, sentence on sec. 414(v)(2)(E)(i) (individuals who attain age 60, 61, 62, or 63 in 2025), spanning pp. 1-2",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "2025 is $11,250",
+    "verified": true,
+    "note": "Total catch-up limit for individuals who attain age 60, 61, 62, or 63 in 2025 (sec. 414(v)(2)(E)(i)); the notice presents it as the limitation 'that applies' to those individuals in place of the general age-50 amount, so do not add the two together."
+   },
+   "limit415c": {
+    "v": 70000,
+    "src": "IRS Notice 2024-80, sec. 415(c)(1)(A)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "section 415(c)(1)(A) is increased in 2025 from $69,000 to $70,000",
+    "verified": true
+   },
+   "limit415b": {
+    "v": 280000,
+    "src": "IRS Notice 2024-80, sec. 415(b)(1)(A)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "benefit plan under section 415(b)(1)(A) of the Code is increased from $275,000 to $280,000",
+    "verified": true
+   },
+   "compCap": {
+    "v": 350000,
+    "src": "IRS Notice 2024-80, sec. 401(a)(17)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "408(k)(3)(C), and 408(k)(6)(D)(ii) is increased from $345,000 to $350,000",
+    "verified": true
+   },
+   "iraLimit": {
+    "v": 7000,
+    "src": "IRS Notice 2024-80, sec. 219(b)(5)(A)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "deductible qualified retirement contributions for a taxable year remains $7,000",
+    "verified": true
+   },
+   "iraCatchUp": {
+    "v": 1000,
+    "src": "IRS Notice 2024-80, sec. 219(b)(5)(B)(ii)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "individuals who have attained age 50 before the close of the taxable year remains $1,000",
+    "verified": true
+   },
+   "sepMaxPct": {
+    "v": "0.25",
+    "src": "IRS Pub. 560 (2025), ch. 2 (SEPs), 'Contribution Limits'",
+    "url": "https://www.irs.gov/pub/irs-pdf/p560.pdf",
+    "quote": "can't exceed the lesser of 25% of the employee's compensation or $70,000",
+    "verified": true,
+    "note": "Employer SEP contribution cap is the lesser of 25% of compensation or the sec. 415(c) dollar limit. For a self-employed owner the effective rate is 20% of net SE earnings (see allYears.solo401k.selfEmployedRule). Statute: IRC 402(h)(2)."
+   },
+   "sepMinComp": {
+    "v": 750,
+    "src": "IRS Notice 2024-80, sec. 408(k)(2)(C)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "regarding simplified employee pensions remains $750",
+    "verified": true
+   },
+   "simpleDeferral": {
+    "v": 16500,
+    "src": "IRS Notice 2024-80, sec. 408(p)(2)(E)(i)(III)",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "contributions under a SIMPLE 401(k) plan is increased from $16,000 to $16,500",
+    "verified": true,
+    "note": "General SIMPLE limit; a higher limit applies to certain employers under sec. 408(p)(2)(E)(i)(I)/(II) (see the notice)."
+   },
+   "iraDeductionPhaseout": {
+    "activeSingleStart": {
+     "v": 79000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(2)(A)/(3)(B)(ii)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "(as defined in section 219(g)(3)(A)) between $79,000 and $89,000",
+     "verified": true,
+     "note": "Single and head of household, active participant."
+    },
+    "activeSingleEnd": {
+     "v": 89000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(2)(A)/(3)(B)(ii)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "(as defined in section 219(g)(3)(A)) between $79,000 and $89,000",
+     "verified": true
+    },
+    "activeMfjStart": {
+     "v": 126000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(3)(B)(i)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "the income phase-out range is between $126,000 and $146,000",
+     "verified": true,
+     "note": "Married filing jointly, contributing spouse is an active participant."
+    },
+    "activeMfjEnd": {
+     "v": 146000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(3)(B)(i)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "the income phase-out range is between $126,000 and $146,000",
+     "verified": true
+    },
+    "spouseActiveStart": {
+     "v": 236000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(7)(A)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "income is between $236,000 and $246,000",
+     "verified": true,
+     "note": "Contributor is not an active participant but spouse is."
+    },
+    "spouseActiveEnd": {
+     "v": 246000,
+     "src": "IRS Notice 2024-80, sec. 219(g)(7)(A)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "income is between $236,000 and $246,000",
+     "verified": true
+    }
+   },
+   "rothIraPhaseout": {
+    "singleStart": {
+     "v": 150000,
+     "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "the income phase-out range is between $150,000 and $165,000",
+     "verified": true,
+     "note": "Singles and heads of household."
+    },
+    "singleEnd": {
+     "v": 165000,
+     "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "the income phase-out range is between $150,000 and $165,000",
+     "verified": true
+    },
+    "mfjStart": {
+     "v": 236000,
+     "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "is between $236,000 and $246,000 for married couples filing jointly",
+     "verified": true
+    },
+    "mfjEnd": {
+     "v": 246000,
+     "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+     "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+     "quote": "is between $236,000 and $246,000 for married couples filing jointly",
+     "verified": true
+    }
+   },
+   "highEarnerRothCatchUpWageThreshold": {
+    "v": 145000,
+    "src": "IRS Notice 2024-80, sec. 414(v)(7)(A) Roth catch-up wage threshold",
+    "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+    "quote": "for 2025 must be designated Roth contributions, remains $145,000",
+    "verified": true,
+    "note": "This is the 2024 FICA-wage threshold that would govern 2025 catch-ups, BUT the Roth catch-up mandate was not enforced for 2025: IRS Notice 2023-62: \"until taxable years beginning after December 31, 2025, (1) those catch-up contributions will be treated as satisfying the requirements of section 414(v)(7)(A)\" (https://www.irs.gov/pub/irs-drop/n-23-62.pdf)."
+   }
+  },
+  "hsa": {
+   "selfOnly": {
+    "v": 4300,
+    "src": "Rev. Proc. 2024-25, annual contribution limitation, sec. 223(b)(2)(A)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-25.pdf",
+    "quote": "deductible health plan is $4,300",
+    "verified": true
+   },
+   "family": {
+    "v": 8550,
+    "src": "Rev. Proc. 2024-25, annual contribution limitation, sec. 223(b)(2)(B)",
+    "url": "https://www.irs.gov/pub/irs-drop/rp-24-25.pdf",
+    "quote": "deductible health plan is $8,550",
+    "verified": true
+   },
+   "catchUp": {
+    "v": 1000,
+    "src": "26 U.S.C. 223(b)(3) (U.S. Code 2024 ed., govinfo), sec. 223(b)(3)(B) table",
+    "url": "https://www.govinfo.gov/link/uscode/26/223?type=usc&year=mostrecent&link-type=html",
+    "quote": "2009 and thereafter | $1,000.",
+    "verified": true,
+    "note": "Statutory, not indexed; additional contribution for individuals age 55 or older (IRC 223(b)(3)). Corroborated: IRS Pub. 969 (2025): \"contribution limit is increased by $1,000\" (https://www.irs.gov/pub/irs-pdf/p969.pdf)"
+   }
+  },
+  "irmaa": {
+   "v": {
+    "lookbackYears": 2,
+    "tiers": {
+     "single": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 106000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 185,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 106000,
+       "magiOverInclusive": false,
+       "magiUpTo": 133000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 259,
+       "partBIrmaaMonthly": 74,
+       "partDSurchargeMonthly": 13.7
+      },
+      {
+       "magiOver": 133000,
+       "magiOverInclusive": false,
+       "magiUpTo": 167000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 370,
+       "partBIrmaaMonthly": 185,
+       "partDSurchargeMonthly": 35.3
+      },
+      {
+       "magiOver": 167000,
+       "magiOverInclusive": false,
+       "magiUpTo": 200000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 480.9,
+       "partBIrmaaMonthly": 295.9,
+       "partDSurchargeMonthly": 57
+      },
+      {
+       "magiOver": 200000,
+       "magiOverInclusive": false,
+       "magiUpTo": 500000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 591.9,
+       "partBIrmaaMonthly": 406.9,
+       "partDSurchargeMonthly": 78.6
+      },
+      {
+       "magiOver": 500000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 628.9,
+       "partBIrmaaMonthly": 443.9,
+       "partDSurchargeMonthly": 85.8
+      }
+     ],
+     "mfj": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 212000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 185,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 212000,
+       "magiOverInclusive": false,
+       "magiUpTo": 266000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 259,
+       "partBIrmaaMonthly": 74,
+       "partDSurchargeMonthly": 13.7
+      },
+      {
+       "magiOver": 266000,
+       "magiOverInclusive": false,
+       "magiUpTo": 334000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 370,
+       "partBIrmaaMonthly": 185,
+       "partDSurchargeMonthly": 35.3
+      },
+      {
+       "magiOver": 334000,
+       "magiOverInclusive": false,
+       "magiUpTo": 400000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 480.9,
+       "partBIrmaaMonthly": 295.9,
+       "partDSurchargeMonthly": 57
+      },
+      {
+       "magiOver": 400000,
+       "magiOverInclusive": false,
+       "magiUpTo": 750000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 591.9,
+       "partBIrmaaMonthly": 406.9,
+       "partDSurchargeMonthly": 78.6
+      },
+      {
+       "magiOver": 750000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 628.9,
+       "partBIrmaaMonthly": 443.9,
+       "partDSurchargeMonthly": 85.8
+      }
+     ],
+     "mfsLivedTogether": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 106000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 185,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 106000,
+       "magiOverInclusive": false,
+       "magiUpTo": 394000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 591.9,
+       "partBIrmaaMonthly": 406.9,
+       "partDSurchargeMonthly": 78.6
+      },
+      {
+       "magiOver": 394000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 628.9,
+       "partBIrmaaMonthly": 443.9,
+       "partDSurchargeMonthly": 85.8
+      }
+     ]
+    }
+   },
+   "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), tables 'Full Part B Coverage' and 'Medicare Part D Income-Related Monthly Adjustment Amounts'",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+   "quote": "Greater than $106,000 and less than or equal to $133,000 | Greater than $212,000 and less than or equal to $266,000 | 74.00 | 259.00",
+   "verified": true,
+   "note": "Tier amounts are for 2025 premiums; SSA generally uses MAGI from the tax return 2 years earlier (2023) - see allYears.irmaa.lookbackRule. partBMonthly = TOTAL monthly Part B premium (standard + IRMAA); partBIrmaaMonthly = the adjustment alone; partDSurchargeMonthly = Part D IRMAA paid in addition to the plan premium. Boundary flags reproduce CMS wording exactly: 'less than or equal to' -> magiUpToInclusive true; the second-highest tier is 'less than' its ceiling and the top tier is 'greater than or equal to'. mfsLivedTogether = married, lived with spouse at any time in the year, filing separately. Part D quote: \"Greater than $106,000 and less than or equal to $133,000 | Greater than $212,000 and less than or equal to $266,000 | 13.70\"."
+  },
+  "rmd": {
+   "startAge": {
+    "v": 73,
+    "src": "26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01), para. (b)(2)(iv) and (vi) (born 1951–1959)",
+    "url": "https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2",
+    "verified": true,
+    "note": "Age 75 rule: 26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01): \"In the case of an employee born on or after January 1, 1960, the applicable age is age 75.\" (https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2). Statute: 26 U.S.C. 401(a)(9)(C)(v) (U.S. Code 2024 ed., govinfo): \"In the case of an individual who attains age 74 after December 31, 2032, the applicable age is 75.\" (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapD-partI-subpartA-sec401.htm). Pub. 590-B (2025) states only the age-73 rule: IRS Pub. 590-B (2025): \"you must begin receiving required minimum distributions by April 1 of the year following the year you reach the age 73\" (https://www.irs.gov/pub/irs-pdf/p590b.pdf)."
+   },
+   "startAgeBorn1960Plus": {
+    "v": 75,
+    "src": "26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01), para. (b)(2)(iv) and (vi) (born 1960 or later)",
+    "url": "https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2",
+    "verified": true,
+    "note": "Age 75 rule: 26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01): \"In the case of an employee born on or after January 1, 1960, the applicable age is age 75.\" (https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2). Statute: 26 U.S.C. 401(a)(9)(C)(v) (U.S. Code 2024 ed., govinfo): \"In the case of an individual who attains age 74 after December 31, 2032, the applicable age is 75.\" (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapD-partI-subpartA-sec401.htm). Pub. 590-B (2025) states only the age-73 rule: IRS Pub. 590-B (2025): \"you must begin receiving required minimum distributions by April 1 of the year following the year you reach the age 73\" (https://www.irs.gov/pub/irs-pdf/p590b.pdf)."
+   },
+   "uniformLifetimeTable": {
+    "v": {
+     "72": 27.4,
+     "73": 26.5,
+     "74": 25.5,
+     "75": 24.6,
+     "76": 23.7,
+     "77": 22.9,
+     "78": 22,
+     "79": 21.1,
+     "80": 20.2,
+     "81": 19.4,
+     "82": 18.5,
+     "83": 17.7,
+     "84": 16.8,
+     "85": 16,
+     "86": 15.2,
+     "87": 14.4,
+     "88": 13.7,
+     "89": 12.9,
+     "90": 12.2,
+     "91": 11.5,
+     "92": 10.8,
+     "93": 10.1,
+     "94": 9.5,
+     "95": 8.9,
+     "96": 8.4,
+     "97": 7.8,
+     "98": 7.3,
+     "99": 6.8,
+     "100": 6.4,
+     "101": 6,
+     "102": 5.6,
+     "103": 5.2,
+     "104": 4.9,
+     "105": 4.6,
+     "106": 4.3,
+     "107": 4.1,
+     "108": 3.9,
+     "109": 3.7,
+     "110": 3.5,
+     "111": 3.4,
+     "112": 3.3,
+     "113": 3.1,
+     "114": 3,
+     "115": 2.9,
+     "116": 2.8,
+     "117": 2.7,
+     "118": 2.5,
+     "119": 2.3,
+     "120": 2
+    },
+    "src": "IRS Pub. 590-B (2025), Appendix B, Table III (Uniform Lifetime)",
+    "url": "https://www.irs.gov/pub/irs-pdf/p590b.pdf",
+    "quote": "Age Applicable Denominator Age Applicable Denominator 72 27.4 97 7.8 73 26.5 98 7.3",
+    "verified": true,
+    "note": "Key = age attained on birthday in the distribution year; value = applicable denominator (distribution period). Key '120' is the table's '120 and over' row. RMD = prior Dec. 31 balance / denominator."
+   }
+  },
+  "irmaaLookahead": {
+   "tiers": {
+    "v": {
+     "single": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 112000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 209.4,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 112000,
+       "magiOverInclusive": false,
+       "magiUpTo": 141000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 293.1,
+       "partBIrmaaMonthly": 83.7,
+       "partDSurchargeMonthly": 15.4
+      },
+      {
+       "magiOver": 141000,
+       "magiOverInclusive": false,
+       "magiUpTo": 177000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 418.8,
+       "partBIrmaaMonthly": 209.4,
+       "partDSurchargeMonthly": 39.7
+      },
+      {
+       "magiOver": 177000,
+       "magiOverInclusive": false,
+       "magiUpTo": 212000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 544.4,
+       "partBIrmaaMonthly": 335,
+       "partDSurchargeMonthly": 64
+      },
+      {
+       "magiOver": 212000,
+       "magiOverInclusive": false,
+       "magiUpTo": 500000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 670,
+       "partBIrmaaMonthly": 460.6,
+       "partDSurchargeMonthly": 88.3
+      },
+      {
+       "magiOver": 500000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 711.8,
+       "partBIrmaaMonthly": 502.4,
+       "partDSurchargeMonthly": 96.4
+      }
+     ],
+     "mfj": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 224000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 209.4,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 224000,
+       "magiOverInclusive": false,
+       "magiUpTo": 282000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 293.1,
+       "partBIrmaaMonthly": 83.7,
+       "partDSurchargeMonthly": 15.4
+      },
+      {
+       "magiOver": 282000,
+       "magiOverInclusive": false,
+       "magiUpTo": 354000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 418.8,
+       "partBIrmaaMonthly": 209.4,
+       "partDSurchargeMonthly": 39.7
+      },
+      {
+       "magiOver": 354000,
+       "magiOverInclusive": false,
+       "magiUpTo": 424000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 544.4,
+       "partBIrmaaMonthly": 335,
+       "partDSurchargeMonthly": 64
+      },
+      {
+       "magiOver": 424000,
+       "magiOverInclusive": false,
+       "magiUpTo": 750000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 670,
+       "partBIrmaaMonthly": 460.6,
+       "partDSurchargeMonthly": 88.3
+      },
+      {
+       "magiOver": 750000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 711.8,
+       "partBIrmaaMonthly": 502.4,
+       "partDSurchargeMonthly": 96.4
+      }
+     ],
+     "mfsLivedTogether": [
+      {
+       "magiOver": 0,
+       "magiOverInclusive": true,
+       "magiUpTo": 112000,
+       "magiUpToInclusive": true,
+       "partBMonthly": 209.4,
+       "partBIrmaaMonthly": 0,
+       "partDSurchargeMonthly": 0
+      },
+      {
+       "magiOver": 112000,
+       "magiOverInclusive": false,
+       "magiUpTo": 388000,
+       "magiUpToInclusive": false,
+       "partBMonthly": 670,
+       "partBIrmaaMonthly": 460.6,
+       "partDSurchargeMonthly": 88.3
+      },
+      {
+       "magiOver": 388000,
+       "magiOverInclusive": true,
+       "magiUpTo": null,
+       "magiUpToInclusive": false,
+       "partBMonthly": 711.8,
+       "partBIrmaaMonthly": 502.4,
+       "partDSurchargeMonthly": 96.4
+      }
+     ]
+    },
+    "src": "CMS Fact Sheet, 2027 Medicare Parts A & B Premiums and Deductibles (Nov. 17, 2026), tables 'Full Part B Coverage' and 'Medicare Part D Income-Related Monthly Adjustment Amounts'",
+    "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+    "verified": true
+   }
+  },
+  "macrs": {
+   "halfYear": {
+    "v": {
+     "3": [
+      "0.3333",
+      "0.4445",
+      "0.1481",
+      "0.0741"
+     ],
+     "5": [
+      "0.2000",
+      "0.3200",
+      "0.1920",
+      "0.1152",
+      "0.1152",
+      "0.0576"
+     ],
+     "7": [
+      "0.1429",
+      "0.2449",
+      "0.1749",
+      "0.1249",
+      "0.0893",
+      "0.0892",
+      "0.0893",
+      "0.0446"
+     ],
+     "10": [
+      "0.1000",
+      "0.1800",
+      "0.1440",
+      "0.1152",
+      "0.0922",
+      "0.0737",
+      "0.0655",
+      "0.0655",
+      "0.0656",
+      "0.0655",
+      "0.0328"
+     ],
+     "15": [
+      "0.0500",
+      "0.0950",
+      "0.0855",
+      "0.0770",
+      "0.0693",
+      "0.0623",
+      "0.0590",
+      "0.0590",
+      "0.0591",
+      "0.0590",
+      "0.0591",
+      "0.0590",
+      "0.0591",
+      "0.0590",
+      "0.0591",
+      "0.0295"
+     ],
+     "20": [
+      "0.03750",
+      "0.07219",
+      "0.06677",
+      "0.06177",
+      "0.05713",
+      "0.05285",
+      "0.04888",
+      "0.04522",
+      "0.04462",
+      "0.04461",
+      "0.04462",
+      "0.04461",
+      "0.04462",
+      "0.04461",
+      "0.04462",
+      "0.04461",
+      "0.04462",
+      "0.04461",
+      "0.04462",
+      "0.04461",
+      "0.02231"
+     ]
+    },
+    "src": "IRS Pub. 946 (2025), Appendix A, Tables A-1, A-6, A-7a",
+    "url": "https://www.irs.gov/pub/irs-pdf/p946.pdf",
+    "verified": true
+   },
+   "residential27_5": {
+    "v": {
+     "1": [
+      "0.03485",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.01970",
+      "0.00000"
+     ],
+     "2": [
+      "0.03182",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.02273",
+      "0.00000"
+     ],
+     "3": [
+      "0.02879",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.02576",
+      "0.00000"
+     ],
+     "4": [
+      "0.02576",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.02879",
+      "0.00000"
+     ],
+     "5": [
+      "0.02273",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03182",
+      "0.00000"
+     ],
+     "6": [
+      "0.01970",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03485",
+      "0.00000"
+     ],
+     "7": [
+      "0.01667",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.00152"
+     ],
+     "8": [
+      "0.01364",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.00455"
+     ],
+     "9": [
+      "0.01061",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.00758"
+     ],
+     "10": [
+      "0.00758",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.01061"
+     ],
+     "11": [
+      "0.00455",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.01364"
+     ],
+     "12": [
+      "0.00152",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.03637",
+      "0.03636",
+      "0.01667"
+     ]
+    },
+    "src": "IRS Pub. 946 (2025), Appendix A, Tables A-1, A-6, A-7a",
+    "url": "https://www.irs.gov/pub/irs-pdf/p946.pdf",
+    "verified": true
+   },
+   "nonresidential39": {
+    "v": {
+     "1": [
+      "0.02461",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.00107"
+     ],
+     "2": [
+      "0.02247",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.00321"
+     ],
+     "3": [
+      "0.02033",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.00535"
+     ],
+     "4": [
+      "0.01819",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.00749"
+     ],
+     "5": [
+      "0.01605",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.00963"
+     ],
+     "6": [
+      "0.01391",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.01177"
+     ],
+     "7": [
+      "0.01177",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.01391"
+     ],
+     "8": [
+      "0.00963",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.01605"
+     ],
+     "9": [
+      "0.00749",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.01819"
+     ],
+     "10": [
+      "0.00535",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02033"
+     ],
+     "11": [
+      "0.00321",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02247"
+     ],
+     "12": [
+      "0.00107",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02564",
+      "0.02461"
+     ]
+    },
+    "src": "IRS Pub. 946 (2025), Appendix A, Tables A-1, A-6, A-7a",
+    "url": "https://www.irs.gov/pub/irs-pdf/p946.pdf",
+    "verified": true
+   }
+  },
+  "states": {
+   "KS": {
+    "startingPoint": {
+     "v": "federal AGI",
+     "src": "K.S.A. 79-32,117(a); Form K-40 line 1 (federal AGI), line 2 (Schedule S Part A modifications), line 3 (Kansas AGI)",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0117.html",
+     "quote": "The Kansas adjusted gross income of an individual means such individual's federal adjusted gross income for the taxable year, with the modifications specified in this section.",
+     "verified": true
+    },
+    "brackets": {
+     "single": {
+      "v": [
+       [
+        23000,
+        "0.052"
+       ],
+       [
+        null,
+        "0.0558"
+       ]
+      ],
+      "src": "K.S.A. 79-32,110(a)(1)(B) [married filing joint] and (a)(2)(B) [all other individuals]; 2025 Individual Income Tax booklet (IP-25) p.34 Tax Computation Worksheet",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "quote": "$1,196 plus 5.58% of excess over $23,000",
+      "verified": true,
+      "note": "Statute text: Single/HOH/MFS use the 'all other individuals' schedule; MFJ 'Not over $46,000: 5.2%'; 'Over $46,000: $2,392 plus 5.58% of excess over $46,000'. Applies 'For tax year 2024, and all tax years thereafter' unless modified under K.S.A. 79-32,110c (no modification for 2025)."
+     },
+     "mfj": {
+      "v": [
+       [
+        46000,
+        "0.052"
+       ],
+       [
+        null,
+        "0.0558"
+       ]
+      ],
+      "src": "K.S.A. 79-32,110(a)(1)(B) [married filing joint] and (a)(2)(B) [all other individuals]; 2025 Individual Income Tax booklet (IP-25) p.34 Tax Computation Worksheet",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "quote": "$2,392 plus 5.58% of excess over $46,000",
+      "verified": true,
+      "note": "Statute text: MFJ 'Not over $46,000: 5.2%'; 'Over $46,000: $2,392 plus 5.58% of excess over $46,000'. Applies 'For tax year 2024, and all tax years thereafter' unless modified under K.S.A. 79-32,110c (no modification for 2025)."
+     },
+     "mfs": {
+      "v": [
+       [
+        23000,
+        "0.052"
+       ],
+       [
+        null,
+        "0.0558"
+       ]
+      ],
+      "src": "K.S.A. 79-32,110(a)(1)(B) [married filing joint] and (a)(2)(B) [all other individuals]; 2025 Individual Income Tax booklet (IP-25) p.34 Tax Computation Worksheet",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "quote": "$1,196 plus 5.58% of excess over $23,000",
+      "verified": true,
+      "note": "MFS uses the 'all other individuals' schedule (same as single). Statute text: MFJ 'Not over $46,000: 5.2%'; 'Over $46,000: $2,392 plus 5.58% of excess over $46,000'. Applies 'For tax year 2024, and all tax years thereafter' unless modified under K.S.A. 79-32,110c (no modification for 2025)."
+     },
+     "hoh": {
+      "v": [
+       [
+        23000,
+        "0.052"
+       ],
+       [
+        null,
+        "0.0558"
+       ]
+      ],
+      "src": "K.S.A. 79-32,110(a)(1)(B) [married filing joint] and (a)(2)(B) [all other individuals]; 2025 Individual Income Tax booklet (IP-25) p.34 Tax Computation Worksheet",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "quote": "$1,196 plus 5.58% of excess over $23,000",
+      "verified": true,
+      "note": "HOH uses the 'all other individuals' schedule (same as single) but gets an extra $2,320 exemption. Statute text: MFJ 'Not over $46,000: 5.2%'; 'Over $46,000: $2,392 plus 5.58% of excess over $46,000'. Applies 'For tax year 2024, and all tax years thereafter' unless modified under K.S.A. 79-32,110c (no modification for 2025)."
+     },
+     "computation": {
+      "v": "No zero bracket for 2024+ (the old rule of zero tax at taxable income <= $2,500 / $5,000 MFJ applied only to tax years 2018-2023). If K-40 line 7 taxable income is $100,000 or less the taxpayer must use the printed Tax Table ($50 income bands; table values match the statutory formula applied at the band midpoint, rounded to whole dollars - e.g. band 92,401-92,450 shows $5,070 single / $4,983 MFJ). Over $100,000 use the Tax Computation Worksheet: MFJ tax = 5.58% x line 7 minus $175; all others tax = 5.58% x line 7 minus $87 (these subtraction amounts are the statutory constants $174.80 / $87.40 rounded). Form amounts are entered in whole dollars. Nonresidents then multiply line 8 by the Schedule S line B23 percentage (4 decimals).",
+      "src": "2025 IP-25 booklet, K-40 instructions LINE 8 (p.7) and Tax Table/Tax Computation Worksheet (pp.27-34); K.S.A. 79-32,110(e)",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "If line 7 is $100,000 or less, use the Tax Tables beginning on page 27 to find the amount of your tax. If line 7 is more than $100,000 , you will need to use the Tax Computation Worksheet on page 34 to compute your tax.",
+      "verified": true,
+      "note": "Midpoint construction of the table is an inference from comparing table values with the formula (not stated in the booklet). Worksheet constants ($87, $175) read from the p.34 worksheet whose text extraction was jumbled; they agree with 23,000 x (5.58%-5.2%) = 87.40 and 46,000 x 0.38% = 174.80."
+     }
+    },
+    "stdDeduction": {
+     "single": {
+      "v": 3605,
+      "src": "K.S.A. 79-32,119(c)(2); 2025 IP-25 booklet p.2 'Kansas Standard Deduction' and K-40 LINE 4",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0119.html",
+      "quote": "Single individual filing status, $3,605; married filing status, $8,240; and head of household filing status, $6,180.",
+      "verified": true
+     },
+     "mfj": {
+      "v": 8240,
+      "src": "K.S.A. 79-32,119(c)(2); 2025 IP-25 booklet p.2 'Kansas Standard Deduction' and K-40 LINE 4",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0119.html",
+      "quote": "Single individual filing status, $3,605; married filing status, $8,240; and head of household filing status, $6,180.",
+      "verified": true
+     },
+     "mfs": {
+      "v": 4120,
+      "src": "2025 IP-25 booklet p.2 and K-40 LINE 4 instructions (statute states only the 'married filing status' amount of $8,240; the booklet gives MFS = half)",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "Married Filing Separate ............... $4,120",
+      "verified": true
+     },
+     "hoh": {
+      "v": 6180,
+      "src": "K.S.A. 79-32,119(c)(2); 2025 IP-25 booklet p.2 'Kansas Standard Deduction' and K-40 LINE 4",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0119.html",
+      "quote": "Single individual filing status, $3,605; married filing status, $8,240; and head of household filing status, $6,180.",
+      "verified": true
+     }
+    },
+    "stdAdditionalAgedBlind": {
+     "v": {
+      "single": 850,
+      "hoh": 850,
+      "mfj": 700,
+      "mfs": 700
+     },
+     "src": "K.S.A. 79-32,119(b); 2025 IP-25 booklet worksheet 'Standard Deduction for People 65 or Older and/or Blind' (e.g. single 1 box = $4,455; MFJ 1 box = $8,940; MFS 1 box = $4,820; HOH 1 box = $7,030)",
+     "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0119.html",
+     "quote": "the additional standard deduction amount shall be as follows: Single individual and head of household filing status, $850; and married filing status, $700.",
+     "verified": true,
+     "note": "Per condition (age 65+ and blindness each count), per person. On an MFJ return count boxes for both spouses (max 4); the booklet's MFS worksheet also allows up to 4 boxes (spouse's conditions counted in the cases federal law allows). A person claimed as a dependent uses a separate worksheet not captured here."
+    },
+    "exemption": {
+     "perFiler": {
+      "v": {
+       "single": 9160,
+       "mfj": 18320,
+       "mfs": 9160,
+       "hoh": 9160
+      },
+      "src": "K.S.A. 79-32,121(a)(1)-(3), (b); 2025 IP-25 booklet 'Exemptions and Dependents' (pp.2, 6)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0121.html",
+      "quote": "In the case of married individuals filing a joint return, a personal exemption of $18,320;",
+      "verified": true,
+      "note": "MFJ $18,320 total for the couple (not per spouse). Single/HOH/MFS $9,160. HOH also gets the additional $2,320 (see otherRules). 2024 special-session SB 1 replaced the old flat $2,250-per-exemption system; amounts were first effective for tax year 2024 and are restated 'for tax year 2025, and all tax years thereafter'."
+     },
+     "perDependent": {
+      "v": 2320,
+      "src": "K.S.A. 79-32,121(a)(1)-(3), (b); 2025 IP-25 booklet 'Exemptions and Dependents' (pp.2, 6)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0121.html",
+      "quote": "a personal exemption of $2,320 for each dependent for which such taxpayer is entitled to a deduction for the taxable year for federal income tax purposes",
+      "verified": true,
+      "note": "Booklet: 'Enter the number of dependents claimed on your federal return. Multiply that number by $2,320'. A taxpayer who is claimed as a dependent by another taxpayer enters 0 dependents."
+     },
+     "otherRules": {
+      "v": "Additional exemptions, each $2,320: (1) head of household filing status - one additional exemption; (2) each dependent child born during the tax year (so a newborn yields $2,320 + $2,320) - statutory 'unborn child' exemption for live births; (3) each stillbirth with a certificate of stillbirth, in the year of the certificate; (4) each individual who is a 100% permanently disabled honorably discharged veteran (tax year 2025 and after). Exemptions are not prorated for nonresidents/part-year residents (the full-year tax is prorated instead).",
+      "src": "K.S.A. 79-32,121(a)(1)-(3), (b); 2025 IP-25 booklet 'Exemptions and Dependents' (pp.2, 6)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0121.html",
+      "quote": "shall be allowed an additional Kansas exemption of $2,320 for tax year 2024 and all tax years thereafter",
+      "verified": true,
+      "note": "Quote is the head-of-household provision, K.S.A. 79-32,121(b)(1)."
+     }
+    },
+    "itemized": {
+     "rule": {
+      "v": "A taxpayer may itemize on the Kansas return whether or not they itemized federally (since tax year 2021), choosing the larger of Kansas itemized deductions (Kansas Schedule A) or the Kansas standard deduction; MFS spouses must both use the same method. Kansas itemized deductions = 100% of federal-definition medical expenses (above 7.5% of federal AGI) + 100% of real estate and personal property taxes (the federal SALT dollar cap does NOT apply) + 100% of qualified residence interest + 100% of charitable contributions. State and local INCOME taxes are not deductible (statute requires federal itemized deductions to be reduced by income taxes; Kansas Schedule A has no line for them). No other federal itemized deductions (e.g. gambling losses, casualty losses, investment interest) appear on Kansas Schedule A.",
+      "src": "K.S.A. 79-32,120(a)(1)(B), (a)(5), (b); 2025 IP-25 booklet K-40 LINE 4 and Kansas Schedule A instructions (pp.6-7, 14-15)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0120.html",
+      "quote": "an individual may elect to deduct the Kansas itemized deduction in lieu of the Kansas standard deduction, regardless of whether or not such individual's federal taxable income is determined by itemizing deductions",
+      "verified": true,
+      "note": "2025 booklet: 'The $40,000 ($20,000 if married filing separate) federal cap on the itemized deduction for state and local taxes ... does not apply for Kansas purposes.' Charitable contributions used for certain Kansas credits must be removed/added back."
+     }
+    },
+    "socialSecurity": {
+     "rule": {
+      "v": "Social Security benefits are fully exempt from Kansas income tax for tax years beginning after Dec. 31, 2023, with no income limit: the amount included in federal AGI is subtracted on Schedule S line A10.",
+      "src": "K.S.A. 79-32,117(c)(xviii)(B); 2025 IP-25 booklet Schedule S LINE A10",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0117.html",
+      "quote": "For all taxable years beginning after December 31, 2023, amounts received as benefits under the federal social security act that are included in federal adjusted gross income of a taxpayer.",
+      "verified": true
+     }
+    },
+    "retirementIncome": {
+     "rule": {
+      "v": "No general exclusion for private pensions, IRA, 401(k)/403(b) distributions: they are taxable to the extent included in federal AGI (residents). Fully exempt (subtracted on Schedule S line A14): federal civil service retirement/disability, all federal-government and U.S. military retirement pay including Thrift Savings Plan, Railroad Retirement Board benefits, KPERS, Kansas Police & Firemen's, Kansas teachers', Highway Patrol, Justices and Judges, Board of Public Utilities, Board of Regents annuity contracts, Washburn University plan, certain first-class-city pensions, Overland Park police/fire plans. No dollar or income thresholds. For NONRESIDENTS, retirement benefits/pensions/IRA/401(k) amounts are never Kansas-source income.",
+      "src": "2025 IP-25 booklet, Schedule S LINE A14 and Part B instructions (pp.12-13); K.S.A. 79-32,117(c)(vii) and following paragraphs",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "KPERS retirement benefits are subject to federal income tax, but exempt from Kansas income tax.",
+      "verified": true,
+      "note": "The taxability of ordinary private pension/IRA distributions is established by absence of any subtraction line (Kansas AGI = federal AGI plus/minus listed modifications)."
+     }
+    },
+    "federalTaxDeduction": {
+     "v": null,
+     "src": "2025 Form K-40 lines 4-7 / IP-25 instructions - Kansas allows no deduction for federal income tax paid",
+     "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+     "quote": "LINE 6 (Total deductions): Add lines 4 and 5 and enter result.",
+     "verified": true,
+     "note": "Concept does not exist in Kansas (Missouri only). Verified by absence: the only deductions from Kansas AGI are the standard/itemized deduction and the exemption allowance."
+    },
+    "capitalGains": {
+     "rule": {
+      "v": "No general capital gain exclusion or preferential rate: capital gains in federal AGI are taxed at ordinary Kansas rates. Only narrow subtractions exist (gain on Kansas Turnpike bonds and electrical generation revenue bonds). Nonresidents: gains on intangibles (stocks, bonds) are not Kansas-source unless earned by a business carried on in Kansas; gains from real/tangible property located in Kansas are Kansas-source.",
+      "src": "2025 IP-25 booklet Schedule S LINE A25 list and Part B instructions (p.13)",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "Sale of Kansas Turnpike Bonds. Gain from the sale of Kansas",
+      "verified": true,
+      "note": "Verified by absence of any capital-gain subtraction line on Schedule S Part A."
+     }
+    },
+    "businessIncomeDeduction": {
+     "rule": {
+      "v": null,
+      "src": "2025 Schedule S Part A (lines A10-A25) has no business-income subtraction; the former Kansas non-wage business income exemption applied only to tax years 2013-2016",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0117.html",
+      "quote": "For taxable years beginning after December 31, 2012, and ending before January 1, 2017, the amount of any deduction for self-employment taxes under section 164(f)",
+      "verified": true,
+      "note": "Concept (percentage deduction of pass-through business income) does not exist in Kansas for 2025/2026. Quote shows the sunset window of the related 2013-2016 pass-through regime. Kansas does have an elective expensing deduction (Schedule K-120EX, Schedule S line A22) for C corporations and (per K.S.A. 79-32,143a) other taxpayers - not researched in detail."
+     }
+    },
+    "nonresident": {
+     "method": {
+      "v": "Compute Kansas tax as if a full-year resident on ALL income (K-40 lines 1-8, full standard/itemized deduction and full exemptions), then multiply by the nonresident allocation percentage = modified Kansas source income (Schedule S line B21) / Kansas AGI (line B22 = K-40 line 3), rounded to 4 decimals and capped at 100.0000 (line B23 -> K-40 lines 9-10). Kansas-source income: wages for services performed in Kansas; income from real/tangible property in Kansas; income from a business, trade, profession or occupation operating in Kansas INCLUDING partnership and S corporation income (apportioned under UDITPA if carried on partly in Kansas; per K-120S instructions the owner's Schedule S line B9 Kansas amount = owner % x K-120S line 18 if all-Kansas, or x (line 22 + line 23) if multistate); Kansas lottery/gambling winnings; Kansas unemployment compensation. NOT Kansas-source: interest, dividends, annuities, gains on intangibles (unless earned by a Kansas business), pensions/IRA/401(k) distributions. Federal adjustments are allowed only as they relate to Kansas income. Nonresidents cannot claim the Kansas child-care credit or EITC.",
+      "src": "K.S.A. 79-32,110(b); K.S.A. 79-32,109(h); 2025 IP-25 booklet K-40 LINES 9-10 and Schedule S Part B instructions (pp.7, 13-14); 2025 K-120S booklet p.9 (nonresident partner/shareholder computation)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0110.html",
+      "quote": "which tax shall be an amount equal to the tax computed under subsection (a) as if the nonresident were a resident multiplied by the ratio of modified Kansas source income to Kansas adjusted gross income.",
+      "verified": true,
+      "note": "AMBIGUITY: K.S.A. 79-32,109(h)(2)(B) still says a nonresident's share of S corporation income is NOT modified Kansas source income 'unless an agreement is filed as provided in K.S.A. 79-32,139', but current 79-32,139 contains no agreement mechanism and the KDOR booklet treats S corporation income from a Kansas business as Kansas-source. Model follows the booklet. If a joint federal return is filed and one spouse is a nonresident, the couple must file a joint Kansas return as nonresidents."
+     }
+    },
+    "partYear": {
+     "method": {
+      "v": "Part-year residents use the same mechanics as nonresidents (full-year tax on total income x Schedule S Part B percentage). In the Kansas-source column they include ALL income received while a Kansas resident (wherever earned) plus Kansas-source income received while a nonresident. They enter residency dates on the K-40. A part-year resident filing as a nonresident may also claim the credit for tax paid to another state on income earned there while a Kansas resident, using the separate 10-line part-year worksheet (lesser of prorated other-state tax or prorated Kansas tax).",
+      "src": "2025 IP-25 booklet p.3 'PART-YEAR RESIDENTS', Schedule S Part B instructions p.13, and 'Worksheet for Part-Year Residents filing as Nonresidents' p.8",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "A part-year resident electing to file as a nonresident must include as income subject to Kansas income tax, unemployment compensation derived from sources in Kansas, any items of income, gain or loss, or deduction received while a Kansas resident",
+      "verified": true
+     }
+    },
+    "otherStateCredit": {
+     "rule": {
+      "v": "Resident credit (K-40 line 13, nonrefundable, no carryforward stated) for income tax actually paid to another state INCLUDING its political subdivisions (e.g. city earnings tax) on income derived there and included in Kansas AGI. Per-state worksheet: credit = lesser of (1) tax actually paid to the other state (the liability on that state's return, not withholding) or (2) Kansas total income tax (K-40 line 12) x [income derived from the other state included in KAGI / KAGI (line 3)]. Compute per state and sum. Entity-level taxes COUNT: under K.S.A. 79-32,111(c) income tax paid to another state by an S corporation or partnership is treated as paid by the resident owner (so the owner's share of Missouri SALT Parity/PTE tax qualifies). Must attach the other state's return. No credit for states with no income tax.",
+      "src": "K.S.A. 79-32,111(a), (c); 2025 IP-25 booklet K-40 LINE 13 and 'Worksheet for Residents' (p.7)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0111.html",
+      "quote": "the amount of income tax paid to another state by an S corporation or partnership that is included in Kansas adjusted gross income of a resident individual, resident estate or resident trust who is a member, shareholder or partner",
+      "verified": true,
+      "note": "AMBIGUITY: (1) 79-32,111(c) is worded 'income tax paid ... that is included in Kansas adjusted gross income' - reads as requiring the entity-paid tax (or the related income) to be in KAGI, i.e. after the 79-32,117(b)(ii) addback; KDOR has not published a worksheet line or documentation rule for the entity-paid amount (the booklet only repeats the statute). (2) When the owner also files a Missouri individual return and uses the Missouri PTE credit there, 'tax actually paid' to Missouri should be the entity-level tax share plus any remaining individual Missouri liability - avoid double counting. CPA review recommended."
+     }
+    },
+    "ptet": {
+     "rate": {
+      "v": "0.0558",
+      "src": "2025 Form K-120S line 32; K.S.A. 79-32,287(a) (highest individual rate under 79-32,110(a))",
+      "url": "https://www.ksrevenue.gov/pdf/k-120s25.pdf",
+      "quote": "Electing pass-through entity income tax due (5.58% of line 31)",
+      "verified": true
+     },
+     "base": {
+      "v": "Tax = top individual rate x the sum of (1) each NONRESIDENT electing owner's share of entity income attributable to Kansas (apportioned/allocated under UDITPA) and (2) each RESIDENT electing owner's share computed, at the entity's choice, as EITHER (A) all income (Kansas-attributable plus non-Kansas income - K-120S box O / line 30 'Remaining Kansas resident income taxed at 100%') OR (B) Kansas-attributable income only; the same method must be used for all resident owners. Base starts from federal Schedule K ordinary income plus other income less deductions (guaranteed payments included), adjusted by Kansas modifications (incl. addback of state income taxes deducted) and the Kansas expensing deduction, which are claimed on the entity return. Only individuals (and trusts filing K-40/K-41) are covered: C corporation partners are excluded by statute and, per KDOR FAQ, partnership/S-corp owners are 'not eligible members' (their share goes on K-120S line 27 and is not taxed at entity level). No standard deduction, exemptions or graduated brackets at entity level.",
+      "src": "K.S.A. 79-32,287(a), (d); K.S.A. 79-32,285(d)-(f); KDOR SALT Parity FAQ; 2025 K-120S lines 26-32 and booklet p.8 worksheet",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0287.html",
+      "quote": "income calculated as either: (A) The sum of income attributable to the state and income not attributable to the state; or (B) income attributable to the state.",
+      "verified": true,
+      "note": "FAQ: 'The pass-through entity can pay tax on 100% of the income from both Kansas and non-Kansas sources for resident individual partners, resident individual shareholders, and resident trusts.'"
+     },
+     "ownerCredit": {
+      "v": "100% of the owner's direct share of the entity-level tax is a credit against the owner's Kansas individual income tax; REFUNDABLE (excess after all other credits is refunded); no carryforward needed. Claimed on K-40 line 25 ('Credit for tax paid on the K-120S') using Form K-9 Part C ('Kansas Tax @ 5.58%'); K-9s must be enclosed with the K-40. Credit cannot exceed the direct share reported by the entity. Owner's basis is determined as if no election were made. Trust-level credit (K-41) cannot be passed to beneficiaries (FAQ).",
+      "src": "K.S.A. 79-32,288(a), (b); 2025 IP-25 booklet K-40 LINE 25; Form K-9",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0288.html",
+      "quote": "Subsequent to the application of all other credits allowed, if any excess credit exists, such amount shall be refundable to the electing pass-through entity owner.",
+      "verified": true
+     },
+     "election": {
+      "v": "Annual election by the S corporation or partnership, made on the K-120S return filed for that year (box N = elect entity-level tax; box O = additionally tax 100% of resident owners' income). No owner consent/signature required: 'The filing of such return shall be binding on all electing pass-through entity owners.' Per KDOR FAQ the election, once made, is irrevocable and cannot be changed by amended return. Available for tax years beginning on or after Jan. 1, 2022. A single-member LLC can elect only if taxed as an S corporation.",
+      "src": "K.S.A. 79-32,286; KDOR SALT Parity FAQ; 2025 K-120S booklet p.6 (header boxes N and O)",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0286.html",
+      "quote": "The S corporation or partnership shall make the election on the return filed by such S corporation or partnership under K.S.A. 79-3220 and 79-3221, and amendments thereto.",
+      "verified": true,
+      "note": "Statute does not say whether the return making the election must be timely filed. No owner-level opt-out exists in the Kansas statute (unlike Missouri)."
+     },
+     "estimates": {
+      "v": "Yes - required. An electing entity is treated as a corporation for estimated tax: estimates required if the liability can reasonably be expected to exceed $500; four installments due the 15th day of the 4th, 6th, 9th and 12th months of the entity's tax year on Form K-120ES; underpayment penalty computed on Schedule K-220S. (Not required only for the first year the Act applied, 2022.)",
+      "src": "K.S.A. 79-32,287(b); K.S.A. 79-32,101(a)(2); KDOR SALT Parity FAQ; 2026 Form K-120ES ('For K-120 and K-120S')",
+      "url": "https://www.ksrevenue.gov/faqs-SALT.html",
+      "quote": "While estimated tax payments were not required for the first taxable period for which the act was applicable (2022), they are required for subsequent tax periods (2023 and beyond).",
+      "verified": true,
+      "note": "K-120ES also says a corporation 'is not required to file a declaration of estimated tax in its first year of existence in Kansas'; whether that applies to a pass-through entity's first ELECTION year is not addressed - CPA review."
+     },
+     "ownerAddback": {
+      "v": "The owner does NOT subtract entity-taxed income: the K-1 income stays in Kansas AGI and the entity tax is recovered through the refundable credit. Separately, state/local income taxes (including the Kansas PTE tax itself and any other state's PTE tax) deducted in computing federal ordinary income must be ADDED BACK (K.S.A. 79-32,117(b)(ii)): the entity reports them on K-120S line 5, which flows into 'Total Kansas income' (line 18) and to each owner as the K-120S Part II column 8 modification (column 7 minus column 6), entered by the owner in Schedule S Part A as a partnership/S-corporation adjustment (2025 Schedule S line A8 additions / line A25 subtractions).",
+      "src": "K.S.A. 79-32,117(b)(ii); KDOR SALT Parity FAQ; 2025 K-120S booklet LINE 5 and Part II COLUMN 8 instructions (pp.6-7, 9); 2025 IP-25 Schedule S LINE A8",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0117.html",
+      "quote": "Taxes on or measured by income or fees or payments in lieu of income taxes imposed by this state or any other taxing jurisdiction to the extent deductible in determining federal adjusted gross income and not credited against federal income tax.",
+      "verified": true,
+      "note": "DISCREPANCY: the 2025 K-120S booklet says to enter the column 8 modification 'on line A7 of Schedule S' (addition) or 'line A23' (subtraction), but on the 2025 Schedule S those lines are adoption-account items; the partnership/S-corp adjustment lines are A8 and A25. Also unclear: if the entity has no Kansas filing requirement (e.g. a Missouri-only LLC with a Kansas-resident owner) no K-120S computes the addback - the owner must add back their share of the other state's PTE tax directly on Schedule S line A8. CPA review."
+     },
+     "forms": {
+      "v": "Entity: Form K-120S (header box N election, box O 100%-resident-income option; lines 27-32; Part III owner schedule), K-120S AS (apportionment) / K-121S (combined), K-120ES (estimates), K-220S (underpayment penalty), K-120V (payment voucher), Form K-9 to each electing owner. Owner: Form K-40 line 25 (enclose K-9), Schedule S Part A (line A8/A25 adjustment); trusts claim the credit on Form K-41.",
+      "src": "2025 K-120S booklet pp.6-10, 13-16; 2025 IP-25 K-40 LINE 25",
+      "url": "https://www.ksrevenue.gov/pdf/k-120s25booklet.pdf",
+      "quote": "Complete K-9 for each electing partner or shareholder. Use the information from Part III to complete Form K-9, Statement of Partnership or S Corporation Tax Paid.",
+      "verified": true
+     },
+     "otherStatePtetCredit": {
+      "v": "A Kansas resident owner's share of income tax paid to another state by the S corporation or partnership itself (e.g. Missouri SALT Parity Act tax) is treated as income tax paid to that state by the resident, so it enters the K-40 line 13 other-state credit worksheet (lesser of tax paid or Kansas tax x other-state income / KAGI). Nonrefundable.",
+      "src": "K.S.A. 79-32,111(c) (added 2022); 2025 IP-25 booklet K-40 LINE 13",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0111.html",
+      "quote": "shall be considered income tax paid to another state by such resident individual, resident estate or resident trust.",
+      "verified": true,
+      "note": "See otherStateCredit.rule note for the wording ambiguity ('that is included in Kansas adjusted gross income')."
+     },
+     "nonresidentOwners": {
+      "v": "Nonresident electing owners are taxed at entity level only on their share of income attributable to Kansas and receive the same refundable K-40 line 25 credit. The Kansas statute contains no provision excusing a nonresident owner from filing a Kansas return; a nonresident with Kansas-source income must file regardless of amount.",
+      "src": "K.S.A. 79-32,287(a)(1); K.S.A. 79-32,288(a); 2025 IP-25 booklet p.3 'NONRESIDENTS'",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch79/079_032_0287.html",
+      "quote": "Each nonresident electing pass-through entity owner's pro rata or distributive share of the electing pass-through entity's income attributable to the state",
+      "verified": true
+     }
+    },
+    "localTaxes": {
+     "note": {
+      "v": "Kansas has no local wage/earnings tax modeled here; Kansas City, Missouri and St. Louis, Missouri levy city earnings taxes (not to be modeled), and Kansas counts tax paid to another state's political subdivisions in the resident credit worksheet.",
+      "src": "2025 IP-25 booklet K-40 LINE 13 ('Taxes Paid to Other States by Kansas Residents'); 2025 MO-1040 instructions, Form MO-A Part 2 LINE 10 (earnings taxes)",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "The amount of income tax paid to another state includes tax paid to that state and to any local political subdivision.",
+      "verified": true,
+      "note": "Whether Kansas localities impose other income-type taxes (e.g. local intangibles tax) was not researched."
+     }
+    },
+    "estimatedTax": {
+     "safeHarbor": {
+      "v": "Estimated payments (Form K-40ES) are required if Kansas tax after withholding and credits is $500 or more AND withholding/credits are less than the smaller of 90% of current-year tax or 100% of prior-year tax. No penalty if timely payments total at least 90% of current-year tax (66 2/3% for farmers/fishers), or 100% of the prior-year tax (12-month prior year with a liability; no higher-income 110% rule), or 90% of annualized-income tax. Due dates for tax year 2025: April 15, 2025; June 15, 2025; September 15, 2025; January 15, 2026 (4th payment excused if the return is filed and tax paid by Jan. 31). Penalty computed on Schedule K-210. Nonresidents consider only Kansas-source income.",
+      "src": "2025 IP-25 booklet p.4 'Estimated Tax' and K-40 LINE 31; 2025 Form K-40ES; K.S.A. 79-32,101(a)(1)",
+      "url": "https://www.ksrevenue.gov/pdf/ip25.pdf",
+      "quote": "your withholding and prepaid credits for the current tax year are less than 90% of the tax on your current year’s return, or 100% of the tax on your prior year’s return.",
+      "verified": true
+     }
+    }
+   },
+   "MO": {
+    "startingPoint": {
+     "v": "federal AGI",
+     "src": "2025 MO-1040 instructions p.6 (Line 1); RSMo 143.121.1",
+     "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+     "quote": "You must begin your Missouri return with your total federal adjusted gross income, even if you have income from a state other than Missouri.",
+     "verified": true,
+     "note": "Negative federal AGI is treated as $0 (12 CSR 10-2.710). On a married-filing-combined return federal AGI must be split between spouses (columns Y and S) and tax is computed separately for each spouse."
+    },
+    "brackets": {
+     "single": {
+      "v": [
+       [
+        1313,
+        "0"
+       ],
+       [
+        2626,
+        "0.02"
+       ],
+       [
+        3939,
+        "0.025"
+       ],
+       [
+        5252,
+        "0.03"
+       ],
+       [
+        6565,
+        "0.035"
+       ],
+       [
+        7878,
+        "0.04"
+       ],
+       [
+        9191,
+        "0.045"
+       ],
+       [
+        null,
+        "0.047"
+       ]
+      ],
+      "src": "2025 MO-1040 instructions p.21, '2025 Tax Chart' Section A; RSMo 143.011 (top rate reductions and inflation-indexed brackets)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "$256 plus 4.7% of the excess over $9,191",
+      "verified": true,
+      "note": "Missouri uses ONE rate schedule for every filing status. 2025 chart: $0-$1,313: $0; then 2.0%, 2.5%, 3.0%, 3.5%, 4.0%, 4.5% in $1,313 steps; over $9,191: $256 plus 4.7% of excess. Top rate for 2025 is 4.7% (DOR: 'The individual income tax rate for tax year 2025 is 4.7%')."
+     },
+     "mfj": {
+      "v": [
+       [
+        1313,
+        "0"
+       ],
+       [
+        2626,
+        "0.02"
+       ],
+       [
+        3939,
+        "0.025"
+       ],
+       [
+        5252,
+        "0.03"
+       ],
+       [
+        6565,
+        "0.035"
+       ],
+       [
+        7878,
+        "0.04"
+       ],
+       [
+        9191,
+        "0.045"
+       ],
+       [
+        null,
+        "0.047"
+       ]
+      ],
+      "src": "2025 MO-1040 instructions p.21, '2025 Tax Chart' Section A; RSMo 143.011 (top rate reductions and inflation-indexed brackets)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "$256 plus 4.7% of the excess over $9,191",
+      "verified": true,
+      "note": "Missouri uses ONE rate schedule for every filing status. On a married-filing-combined return each spouse computes tax separately on his/her share of combined taxable income (MO-1040 line 27Y/27S = line 26 x income percentages from line 7), so a couple effectively uses the low brackets twice. 2025 chart: $0-$1,313: $0; then 2.0%, 2.5%, 3.0%, 3.5%, 4.0%, 4.5% in $1,313 steps; over $9,191: $256 plus 4.7% of excess. Top rate for 2025 is 4.7% (DOR: 'The individual income tax rate for tax year 2025 is 4.7%')."
+     },
+     "mfs": {
+      "v": [
+       [
+        1313,
+        "0"
+       ],
+       [
+        2626,
+        "0.02"
+       ],
+       [
+        3939,
+        "0.025"
+       ],
+       [
+        5252,
+        "0.03"
+       ],
+       [
+        6565,
+        "0.035"
+       ],
+       [
+        7878,
+        "0.04"
+       ],
+       [
+        9191,
+        "0.045"
+       ],
+       [
+        null,
+        "0.047"
+       ]
+      ],
+      "src": "2025 MO-1040 instructions p.21, '2025 Tax Chart' Section A; RSMo 143.011 (top rate reductions and inflation-indexed brackets)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "$256 plus 4.7% of the excess over $9,191",
+      "verified": true,
+      "note": "Missouri uses ONE rate schedule for every filing status. 2025 chart: $0-$1,313: $0; then 2.0%, 2.5%, 3.0%, 3.5%, 4.0%, 4.5% in $1,313 steps; over $9,191: $256 plus 4.7% of excess. Top rate for 2025 is 4.7% (DOR: 'The individual income tax rate for tax year 2025 is 4.7%')."
+     },
+     "hoh": {
+      "v": [
+       [
+        1313,
+        "0"
+       ],
+       [
+        2626,
+        "0.02"
+       ],
+       [
+        3939,
+        "0.025"
+       ],
+       [
+        5252,
+        "0.03"
+       ],
+       [
+        6565,
+        "0.035"
+       ],
+       [
+        7878,
+        "0.04"
+       ],
+       [
+        9191,
+        "0.045"
+       ],
+       [
+        null,
+        "0.047"
+       ]
+      ],
+      "src": "2025 MO-1040 instructions p.21, '2025 Tax Chart' Section A; RSMo 143.011 (top rate reductions and inflation-indexed brackets)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "$256 plus 4.7% of the excess over $9,191",
+      "verified": true,
+      "note": "Missouri uses ONE rate schedule for every filing status. 2025 chart: $0-$1,313: $0; then 2.0%, 2.5%, 3.0%, 3.5%, 4.0%, 4.5% in $1,313 steps; over $9,191: $256 plus 4.7% of excess. Top rate for 2025 is 4.7% (DOR: 'The individual income tax rate for tax year 2025 is 4.7%')."
+     },
+     "computation": {
+      "v": "Zero bracket: no tax on the first $1,313 (2025) / $1,348 (2026) of Missouri taxable income. Tax is computed by FORMULA from the Tax Rate Chart (Tax Calculation Worksheet: (taxable income - bracket floor) x bracket rate + base tax), not a lookup table, and rounded to the nearest whole dollar (1-49 cents down, 50-99 cents up); all return amounts are whole dollars. Married filing combined: split Missouri AGI between spouses, compute income percentages (line 7, rounded to whole percent, must total 100%), allocate combined taxable income by those percentages and compute a separate tax for each spouse (lines 27-30 Y/S). Nonresidents multiply line 30 by the MO-NRI percentage on line 32. IMPORTANT for exact form matching: the chart's cumulative base-tax amounts are pre-rounded to whole dollars - 2025: $26 (at $2,626), $59, $98, $144, $197, $256 (at $9,191) - so a pure marginal-rate computation (e.g. $256.04 at $9,191; $196.95 vs chart $197 at $7,878) can differ from the form by up to about 50 cents before final rounding.",
+      "src": "2025 MO-1040 instructions p.21 (Tax Chart Sections A and B), p.4 'Dollars and Cents', p.7 Line 7",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Round to the nearest whole dollar and enter on Form MO-1040, Line 30Y and 30S.",
+      "verified": true
+     }
+    },
+    "stdDeduction": {
+     "single": {
+      "v": 15750,
+      "src": "2025 Form MO-1040 line 14; RSMo 143.131.2 (Missouri standard deduction = allowable federal standard deduction)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Single or Married Filing Separate-$15,750",
+      "verified": true
+     },
+     "mfj": {
+      "v": 31500,
+      "src": "2025 Form MO-1040 line 14; RSMo 143.131.2 (Missouri standard deduction = allowable federal standard deduction)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Married Filing Combined or Qualifying Widow(er)-$31,500",
+      "verified": true
+     },
+     "mfs": {
+      "v": 15750,
+      "src": "2025 Form MO-1040 line 14; RSMo 143.131.2 (Missouri standard deduction = allowable federal standard deduction)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Single or Married Filing Separate-$15,750",
+      "verified": true
+     },
+     "hoh": {
+      "v": 23625,
+      "src": "2025 Form MO-1040 line 14; RSMo 143.131.2 (Missouri standard deduction = allowable federal standard deduction)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Head of Household-$23,625",
+      "verified": true
+     }
+    },
+    "stdAdditionalAgedBlind": {
+     "v": {
+      "single": 2000,
+      "hoh": 2000,
+      "mfj": 1600,
+      "mfs": 1600
+     },
+     "src": "2025 MO-1040 instructions p.8 (Line 14); DOR 'Standard and Additional Standard Deduction for Individual Income Tax' chart",
+     "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+     "quote": "For single or head of household filers, you can claim $2,000 for each qualifying condition. For married filing combined, married filing separately, or qualifying widow(er) filers, you can claim an additional $1,600 for each qualifying condition.",
+     "verified": true,
+     "note": "Per qualifying condition (65 or older; blind) per person. Standard deduction may be used only if the taxpayer took the standard deduction federally (or itemized federally but elects the Missouri standard deduction; see itemized.rule). Whether the federal OBBBA $6,000 'senior deduction' flows to Missouri was NOT researched (it is not a standard deduction amount on the 2025 MO-1040)."
+    },
+    "exemption": {
+     "perFiler": {
+      "v": 0,
+      "src": "RSMo 143.151 (personal exemption allowed only when the federal exemption amount under 26 U.S.C. 151 is not zero); 2025 Form MO-1040 has no personal exemption line",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.151",
+      "quote": "provided that the exemption amount as defined under 26 U.S.C. Section 151 is not zero",
+      "verified": true,
+      "note": "Statutory $2,100 personal exemption is suspended while the federal exemption amount is zero. The premise that the federal exemption amount is zero for 2025/2026 is federal law (not re-verified here); the 2025 MO-1040 confirms by having no exemption line."
+     },
+     "perDependent": {
+      "v": 0,
+      "src": "RSMo 143.161.1 (dependency deduction of $1,200 allowed only when the federal exemption amount is not zero); 2025 Form MO-1040 has no dependent deduction line",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.161",
+      "quote": "for each dependent for whom such resident is entitled to a dependency exemption deduction for federal income tax purposes, provided that the exemption amount as defined under 26 U.S.C. Section 151 is not zero",
+      "verified": true,
+      "note": "AMBIGUITY: 143.161.1 also has an additional $1,000 deduction for a dependent age 65+ whose sentence does not repeat the 'not zero' proviso; the 2025 MO-1040 has no line for it, so it is modeled as unavailable."
+     },
+     "otherRules": {
+      "v": "Additional exemption of $1,400 for head of household or qualifying widow(er)/surviving spouse filing status (MO-1040 line 15). No other personal or dependent exemptions in 2025/2026.",
+      "src": "RSMo 143.161.2; 2025 MO-1040 instructions p.8 (Line 15)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.161",
+      "quote": "a resident who qualifies as an unmarried head of household or as a surviving spouse for federal income tax purposes may deduct an additional one thousand four hundred dollars",
+      "verified": true
+     }
+    },
+    "itemized": {
+     "rule": {
+      "v": "Missouri itemized deductions are allowed ONLY if the taxpayer itemized on the federal return; a taxpayer who itemized federally may choose the larger of Missouri itemized deductions or the Missouri standard deduction, but one REQUIRED to itemize federally must itemize for Missouri. Missouri itemized deductions (Form MO-A Part 2) = total federal itemized deductions (Form 1040 line 12e) PLUS employee Social Security tax (capped; $10,918 per person for 2025), railroad retirement tax, Medicare tax (incl. additional Medicare tax), and self-employment tax net of the federal SE-tax deduction, MINUS state and local INCOME taxes included in federal itemized deductions (federal Schedule A line 5a less Kansas City/St. Louis earnings taxes, which remain deductible). If federal SALT exceeds the federal cap ($40,000 / $20,000 MFS for 2025) or federal AGI exceeds $500,000 ($250,000 MFS), the income-tax subtraction is prorated: (net state income taxes / total SALT on line 5d) x capped line 5e.",
+      "src": "2025 MO-1040 instructions p.8 (Line 14) and p.16 (Form MO-A Part 2); 2025 Form MO-A Part 2 lines 1-12 and worksheet; RSMo 143.141",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "You cannot itemize your Missouri deductions if you took the standard deduction on your federal return.",
+      "verified": true
+     },
+     "socialSecurityTaxCap": {
+      "v": 10918,
+      "src": "2025 MO-1040 instructions p.16, Form MO-A Part 2 Lines 2 and 3",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Include the amount of the social security tax withheld from your Form(s) W-2. This amount cannot exceed $10,918.",
+      "verified": true
+     }
+    },
+    "socialSecurity": {
+     "rule": {
+      "v": "100% of federally taxable Social Security benefits are exempt for a taxpayer age 62 or older by Dec. 31 (and Social Security disability benefits at any age), with NO income limit for tax years beginning on or after Jan. 1, 2024 (Form MO-A Part 3 Section C -> MO-1040 line 8). Taxable benefits of a recipient under 62 who is not on SSDI remain taxable. The exemption is a deduction from Missouri AGI (line 8), not a subtraction in arriving at Missouri AGI.",
+      "src": "RSMo 143.125.1-2; 2025 Form MO-A Part 3 Section C and MO-1040 instructions p.17",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.125",
+      "quote": "For all tax years beginning on or after January 1, 2024, a taxpayer shall be entitled to the maximum exemption provided by this subsection regardless of the taxpayer's filing status or the amount of the taxpayer's Missouri adjusted gross income.",
+      "verified": true,
+      "note": "Because the exemption is taken on line 8 (after Missouri AGI), taxable Social Security still counts in Missouri AGI for the federal-tax-deduction percentage tiers and for the MO-NRI/MO-CR ratios."
+     }
+    },
+    "retirementIncome": {
+     "rule": {
+      "v": "PUBLIC pensions (federal, state, local government): exempt up to the lesser of the taxable public pension or the 'maximum Social Security benefit' ($47,633 per taxpayer for 2025; indexed annually), REDUCED by the taxpayer's Social Security/SSDI exemption; no income limit since 2024. Military retirement benefits: 100% subtracted separately (MO-A Part 1 line 10). Railroad retirement: 100% subtracted (MO-A line 11). PRIVATE pensions, annuities, IRAs (not Roth), 401(k) and other privately funded plans: exemption up to $6,000 per taxpayer, but only at full value if Missouri AGI less taxable Social Security does not exceed $25,000 (single/HOH/qualifying widow(er)), $32,000 (married filing combined) or $16,000 (MFS); above those levels the private exemption is reduced dollar-for-dollar by the excess (so it disappears $6,000 / $12,000 above the threshold). Total exemption goes to MO-1040 line 8.",
+      "src": "2025 Form MO-A Part 3 Sections A-D and MO-1040 instructions p.17; RSMo 143.124.3-7",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Amount from Line 1 or $47,633 (maximum social security benefit),",
+      "verified": true,
+      "note": "The 2024 removal of income limits (RSMo 143.124.5) applies only to the public-pension subsection; the private-pension subsection 3 keeps the $25,000/$32,000/$16,000 limits. "
+     },
+     "publicPensionMax": {
+      "v": 47633,
+      "src": "2025 Form MO-A Part 3 Section A line 2",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Amount from Line 1 or $47,633 (maximum social security benefit),",
+      "verified": true
+     }
+    },
+    "federalTaxDeduction": {
+     "v": {
+      "maxSingle": 5000,
+      "maxMfj": 10000,
+      "phaseout": [
+       {
+        "agiUpTo": 25000,
+        "pct": "0.35"
+       },
+       {
+        "agiUpTo": 50000,
+        "pct": "0.25"
+       },
+       {
+        "agiUpTo": 100000,
+        "pct": "0.15"
+       },
+       {
+        "agiUpTo": 125000,
+        "pct": "0.05"
+       },
+       {
+        "agiUpTo": null,
+        "pct": "0"
+       }
+      ]
+     },
+     "src": "2025 Form MO-1040 lines 9-13 and instructions pp.7-8; RSMo 143.171.2(1)",
+     "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+     "quote": "If you selected any filing status other than married filing combined on the MO-1040, your federal tax deduction may not exceed $5,000.",
+     "verified": true,
+     "note": "Deduction = (federal income tax liability, MO-1040 line 11) x percentage, capped at $5,000 ($10,000 married filing combined). The percentage tier is chosen by TOTAL Missouri AGI on line 6 (combined for both spouses): $25,000 or less 35%; $25,001-$50,000 25%; $50,001-$100,000 15%; $100,001-$125,000 5%; $125,001 or more 0%. Line 9 'tax from federal return' = Form 1040 line 22 minus line 27a, line 29, Schedule 2 Part 1 line 3 and Schedule 3 Part 2 line 9 (as listed in the 2025 booklet chart); line 10 adds other federal tax (Schedule 2 Part 1 line 3; Part 2 lines 8, 14, 15; recapture taxes in line 21; Schedule 3 Part 1 line 1); withholding, self-employment tax and FICA are not included. Statute words the tiers by 'Missouri gross income' but the form uses Missouri AGI. The 2025 booklet notes the IRS had not finalized 2025 line references when it was printed."
+    },
+    "capitalGains": {
+     "rule": {
+      "v": "First effective for tax year 2025. An individual subtracts from federal AGI 100% of 'all income reported as a capital gain for federal income tax purposes' (HB 594 & 508, 2025). On the 2025 return this is the net capital gain on federal Form 1040 line 7a, entered on Form MO-A Part 1 line 18 (if line 7a is negative enter $0; capital losses give no extra Missouri benefit). Short-term and long-term gains both qualify because the form uses net line 7a. Not available to trusts/estates (except through a grantor trust), to corporations (until the top individual rate is 4.5% or less), or to a pass-through entity computing Missouri PTE tax - so capital gains taxed inside an electing PTE lose the exemption. On a combined return the gain is reported by the spouse who has it.",
+      "src": "RSMo 143.121.3(14)(a); 2025 MO-1040 instructions p.16 (Form MO-A Line 18); DOR 2025 Tax Legislative Changes; DOR Capital Gains Subtraction FAQ",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.121",
+      "quote": "For all tax years beginning on or after January 1, 2025, one hundred percent of all income reported as a capital gain for federal income tax purposes by an individual subject to tax pursuant to section 143.011",
+      "verified": true,
+      "note": "AMBIGUITIES: (1) The DOR Capital Gains FAQ page contains one answer saying the subtraction 'applies to tax years beginning on or after January 1, 2026', contradicting the statute, the 2025 Form MO-A line 18, the 2025 instructions and DOR's own 2025 legislative summary ('effective for individuals starting January 1, 2025') - treated as an FAQ error. (2) Scope is line 7a only: Form 4797 ordinary gains, depreciation recapture taxed as ordinary income, and qualified dividends are not on line 7a; whether section 1231 gains/capital gain distributions that flow into line 7a all qualify follows from the 'line 7a' instruction. (3) 143.011 is the RESIDENT tax; nonresidents are taxed under 143.041 by reference to the resident computation, and the MO-A/MO-NRI forms allow the subtraction to nonresidents (MO-NRI line T), but the statute's wording is resident-specific - CPA review."
+     }
+    },
+    "businessIncomeDeduction": {
+     "rule": {
+      "v": "In effect at 20% (the statutory maximum). Individuals subtract 20% of positive MISSOURI-SOURCE business income: net profit from federal Schedule C, partnership and S corporation income/loss from Schedule E Part II included in federal AGI, Schedule F and Form 4835 farm profit (less agricultural disaster relief payments already subtracted). Claimed on Form MO-A Part 1 line 17 via the 'Worksheet for Missouri Source Business Deduction'. Applies to residents and nonresidents alike but only to Missouri-source income; W-2 wages (including S-corp shareholder wages) and Schedule E Part I rental income are outside the statutory list of qualifying forms/schedules. An amount may not be subtracted twice. At the entity level, an electing PTE subtracts the deduction 'that would be allowable to the owners' (Schedule PTE-BD) in computing PTE tax.",
+      "src": "2025 MO-1040 instructions p.16 (Form MO-A Line 17 worksheet); RSMo 143.022.1-4",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "The State of Missouri allows a subtraction from federal adjusted gross income in the amount of 20 percent for Missouri-source business income, including total combined profit by farmers.",
+      "verified": true,
+      "note": "Worksheet line 5 is the sum of lines 1-3 less line 4; statute defines business income as 'income greater than zero', so a net loss gives no deduction."
+     },
+     "pct": {
+      "v": "0.20",
+      "src": "2025 MO-1040 instructions p.16 (Form MO-A Line 17 worksheet); RSMo 143.022.1-4 (deduction percentage)",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "verified": true,
+      "note": "Worksheet line 5 is the sum of lines 1-3 less line 4; statute defines business income as 'income greater than zero', so a net loss gives no deduction."
+     }
+    },
+    "nonresident": {
+     "method": {
+      "v": "File Form MO-1040 with Form MO-NRI. Lines 1-30 are computed as if a full-year resident on ALL income (full standard/itemized deduction, federal tax deduction, etc.); the resulting tax (line 30) is multiplied by the Missouri income percentage (line 32) = Missouri-source income (MO-NRI Part B line U: Missouri-source federal items less Missouri-source adjustments, plus/minus Missouri-source modifications) / total Missouri AGI (MO-1040 line 5), rounded to a whole percent (exact percentage if under 0.5%), max 100%. Missouri-source income: wages for services performed in Missouri (remote work performed outside Missouri for a Missouri employer is NOT Missouri-source); income from real/tangible property in Missouri; income from a business, trade, profession or occupation carried on in Missouri, including a nonresident's distributive share of partnership income and pro rata share of S corporation income to the extent derived from Missouri sources (for multistate S corporations, sourced consistently with RSMo 143.455 and 143.461 per 143.471.4; partnerships under RSMo 143.421, not separately read); Missouri lottery/gambling winnings. Intangible income (interest, dividends, gains on intangibles, annuities) is Missouri-source only if from property employed in a Missouri business. A return is required if Missouri-source income (MO-NRI Part C line 1) is more than $600. S corporations/partnerships must withhold on nonresident owners (Forms MO-1NR/MO-2NR, credited on MO-1040 line 39) unless a MO-3NR agreement or composite return applies. On a combined return each spouse computes his/her own percentage.",
+      "src": "RSMo 143.041.1; RSMo 143.181; RSMo 143.471.3-4; 2025 MO-1040 instructions pp.5, 9 (Line 32) and Form MO-NRI with instructions (pp.39-41)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.041",
+      "quote": "The tax shall be that amount which bears the same ratio to the tax applicable to the individual if he would have been a resident as (A) his Missouri nonresident adjusted gross income as determined under section 143.181",
+      "verified": true,
+      "note": "MO-NRI Part C line 1 is labeled 'Missouri Income - Enter wages, salaries, etc. from Missouri' but takes Part B line U (all Missouri-source income). The $600 filing threshold is from the form; the $1,200 figure in 143.471 is the S-corp withholding exception."
+     }
+    },
+    "partYear": {
+     "method": {
+      "v": "A part-year resident may choose either method, whichever gives less tax: (1) Form MO-NRI - treated as a nonresident: full-year tax on all income x Missouri income percentage, where Missouri income = all income received while a Missouri resident (from any source) + Missouri-source income received while a nonresident; or (2) file as a resident for the entire year and claim the credit for taxes paid to other states on Form MO-CR. The same taxpayer cannot use both MO-NRI and MO-CR (spouses on a combined return may each choose differently).",
+      "src": "RSMo 143.051; 2025 MO-1040 instructions p.5 'Part-Year Resident' and p.9 Lines 31-32",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.051",
+      "quote": "An individual who is a resident for only part of his taxable period shall be treated as a nonresident for purposes of sections 143.011 to 143.996.",
+      "verified": true
+     }
+    },
+    "otherStateCredit": {
+     "rule": {
+      "v": "Resident credit (Form MO-CR -> MO-1040 line 31; nonrefundable; computed per spouse and per state; total cannot exceed Missouri tax) for income tax imposed by another state, D.C. or their political subdivisions on income sourced there that Missouri also taxes. Credit = lesser of (a) the other state's income tax LIABILITY (not withholding), generally net of that state's credits, or (b) Missouri tax (line 30) x [Missouri AGI derived from the other state (federal AGI from that state + related Missouri additions - related Missouri subtractions) / Missouri AGI (line 5)], percentage rounded to a whole percent. Entity-level taxes: YES - MO-CR line 10 also includes the resident's pro rata share of pass-through-entity-level income tax actually paid to another state under an elective program 'substantially similar' to Missouri's SALT Parity Act (RSMo 143.436.9; e.g. intended to cover Kansas's elective SALT Parity tax), subject to the same ratio limit; that credit is not refundable and cannot be carried forward. Also: an S-corp shareholder's share of net income tax paid by the S corporation to a state that does not tax shareholders on S-corp income, and a special credit (MO-CR Schedule 1) for S-corp income sourced to a state that does not tax it.",
+      "src": "RSMo 143.081.1-3; RSMo 143.436.9; 2025 Form MO-CR and instructions (MO-1040 instructions pp.35-38)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.081",
+      "quote": "shall not exceed an amount which bears the same ratio to the tax otherwise due pursuant to sections 143.005 to 143.998 as the amount of the taxpayer's Missouri adjusted gross income derived from sources in the other jurisdiction",
+      "verified": true,
+      "note": "DOR tests 'substantially similar' with four criteria (elective; tax imposed on the entity's income; owner gets an individual credit for all or part of it; not mere withholding/composite). No DOR list of approved states was found; Kansas's Act appears to meet all four but this is a judgment. Because Missouri now subtracts 100% of capital gains and 20% of business income, MO-CR line 6 reduces the other-state income ratio accordingly."
+     }
+    },
+    "ptet": {
+     "rate": {
+      "v": "0.047",
+      "src": "2025 Form MO-PTE line 10; RSMo 143.436.3(1) and .4(1) (highest individual rate under 143.011)",
+      "url": "https://dor.mo.gov/forms/MO-PTE_2025.pdf",
+      "quote": "Pass-through entity income tax - Multiply Line 9 by 4.7%",
+      "verified": true
+     },
+     "base": {
+      "v": "MISSOURI-SOURCE income only, for ALL members (resident and nonresident alike - unlike Kansas there is no option to tax a resident's non-Missouri income): the entity's sum of separately and nonseparately computed income and deduction items (IRC 702(a)/1366; Form 1120-S Schedule K line 18 or Form 1065 Analysis of Net Income line 1), plus/minus Missouri modifications (incl. ADDING BACK state and local income taxes deducted federally, other than Kansas City/St. Louis earnings taxes), apportioned/allocated to Missouri (Form MO-MS PTE, RSMo 143.455), LESS the Missouri business income deduction that would be allowable to the owners (20%, Schedule PTE-BD), less income from lower-tier affected business entities, less Missouri net loss carryforwards from prior election years. Result (if positive) x 4.7%. Items allocable to members who filed an opt-out election are excluded. No capital-gain subtraction, standard deduction, federal tax deduction or graduated brackets at entity level. Publicly traded partnerships cannot elect.",
+      "src": "RSMo 143.436.3-5; 2025 Form MO-PTE lines 1-10 and instructions pp.3, 6; DOR Capital Gains Subtraction FAQ ('Can a pass-through entity claim the subtraction? No.')",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.436",
+      "quote": "to the extent derived from or connected with sources within this state, as determined pursuant to section 143.455, shall be decreased by the percentage deduction that would be allowable to the owners under section 143.022",
+      "verified": true,
+      "note": "Pre-Aug. 28, 2024 law subtracted a pro forma federal section 199A deduction instead of the Missouri business income deduction (HB 1912, 2024). Guaranteed payments are inside Form 1065 Analysis of Net Income line 1, so they appear to be in the base (not separately confirmed)."
+     },
+     "ownerCredit": {
+      "v": "Credit = 100% of the member's direct and indirect pro rata share of the PTE tax actually PAID by the entity (share of MO-PTE line 12 liability to the extent paid; entity-level miscellaneous credits reduce it). NONREFUNDABLE; unused credit carries forward indefinitely. Claimed on Form MO-TC (credit code SPA 'SALT Parity', supported by the entity's report or Form 5889/federal K-1) -> MO-1040 line 42. Available against tax under RSMo 143.011 (residents) or 143.041 (nonresidents); corporate/fiduciary members get an equivalent carryforward credit. Members who opted out get no credit.",
+      "src": "RSMo 143.436.8; 2025 MO-PTE instructions p.7 (Part B column 6); DOR PTE FAQ; 2025 Form MO-TC",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.436",
+      "quote": "Such credit shall be in an amount equal to such member's direct and indirect pro rata share of the tax paid pursuant to this section by any affected business entity of which such member is directly or indirectly a member.",
+      "verified": true,
+      "note": "Statute: 'the excess amount shall not be refunded but may be carried forward to each succeeding tax year until such credit is fully taken.' Because the entity pays at the flat top rate while the owner's own Missouri tax on the same income can be lower (zero bracket, deductions, capital-gain subtraction, MO-NRI proration), a permanent excess credit can build up - model the carryforward."
+     },
+     "election": {
+      "v": "Made separately for EACH tax year by checking the election box on a timely filed Form MO-PTE (due the 15th day of the 4th month after year end, e.g. April 15, 2026 for calendar 2025; automatically extended with the federal extension, max 6 months - the extension also extends time to pay without the 5% addition, but interest runs). Irrevocable for that year. Must be signed by (a) every member, or (b) an authorized officer/manager/member attesting under penalty of perjury, or (c) the designated Affected Business Entity Representative; the entity must designate a natural-person Representative (Form 2827) or the election is ineffective. Unanimous owner consent is NOT required, but any member may individually OPT OUT (resident: Form MO-PTE Opt-Out; nonresident: Form MO-PTENR, agreeing to file and to Missouri jurisdiction) by the earlier of the MO-PTE original due date or its actual filing date; an opt-out stays in effect for later years until revoked. The entity still files MO-1065 / MO-1120S.",
+      "src": "RSMo 143.436.5(2)-(4), .11, .13; 2025 MO-PTE instructions pp.2, 5; DOR PTE FAQ",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.436",
+      "quote": "A partnership or an S corporation may elect to become an affected business entity that is required to pay the tax pursuant to this section. A separate election shall be made for each tax year.",
+      "verified": true
+     },
+     "estimates": {
+      "v": "Not required. The entity may voluntarily prepay with Form MO-PTEAP ('anticipated' payments); balance is due with Form MO-PTE. Payments/returns are by paper or email, not e-file (per FAQ). DOR cautions that for Missouri purposes the PTE tax liability is not fixed until a valid election is made and the tax year has closed (relevant to the timing of the federal deduction - a federal question).",
+      "src": "DOR FAQs - Pass-Through Entity Tax; 2025 Form MO-PTE line 14",
+      "url": "https://dor.mo.gov/faq/taxation/business/entity-tax.html",
+      "quote": "No. A pass-through entity is not required to make estimated tax payments of the pass-through entity tax.",
+      "verified": true
+     },
+     "ownerAddback": {
+      "v": "The owner does NOT subtract the entity-taxed income: the K-1 income remains in federal/Missouri AGI and the owner computes individual tax normally, then applies the SALT Parity credit. In addition, the owner must ADD BACK his/her share of state and local income taxes deducted on the federal Form 1065/1120-S - expressly including elective PTE taxes of Missouri and of other states (but not Kansas City/St. Louis earnings taxes) - reported by the entity on MO-1065 / MO-1120S line 1a and entered by the owner on Form MO-A Part 1 line 2 (Partnership / S corporation additions) -> MO-1040 line 2.",
+      "src": "DOR FAQs - Pass-Through Entity Tax; 2025 MO-1120S instructions p.3 (Line 1a) and MO-PTE instructions p.6 (Part A line 1a); 2025 MO-1040 instructions p.13 (Form MO-A Line 2)",
+      "url": "https://dor.mo.gov/faq/taxation/business/entity-tax.html",
+      "quote": "making his, her, or its applicable partnership or S corporation adjustments, including any applicable addition modification due to state and local income taxes deducted on federal Form 1065 or Form 1120S",
+      "verified": true,
+      "note": "MO-1120S instructions: 'Include on Line 1a the income taxes (however named) of all states ... This may include, but not be limited to, a state's elective pass-through entity income tax.' For a nonresident owner only the Missouri-source portion of the addback enters MO-NRI Part B line S."
+     },
+     "nonresidentOwners": {
+      "v": "A nonresident individual member need not file a Missouri individual return for the year if his/her (and spouse's, if joint) ONLY Missouri-source income is from one or more affected business entities that file and pay the PTE tax. If the nonresident has other Missouri-source income (e.g. Missouri wages) a MO-1040/MO-NRI is still required and the PTE credit is claimed there. A nonresident who opts out must file Form MO-PTENR agreeing to file and pay.",
+      "src": "RSMo 143.436.6; DOR PTE FAQ",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.436",
+      "quote": "A nonresident individual who is a member shall not be required to file an income tax return pursuant to this chapter for a tax year if, for such tax year, the only source of income derived from or connected with sources within the state",
+      "verified": true
+     },
+     "otherStatePtetCredit": {
+      "v": "A Missouri resident (or part-year resident) member gets a credit for his/her direct and indirect pro rata share of entity-level tax paid to another state or D.C. under a tax the Director determines is 'substantially similar' to Missouri's, limited by the RSMo 143.081.2 ratio; excess is neither refundable nor carried forward. Claimed on Form MO-CR line 10.",
+      "src": "RSMo 143.436.9; 2025 Form MO-CR instructions (Line 10); DOR PTE FAQ",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=143.436",
+      "quote": "If the amount of the credit authorized by this subsection exceeds such member's tax liability for the tax imposed pursuant to section 143.011, the excess amount shall not be refunded and shall not be carried forward.",
+      "verified": true
+     },
+     "forms": {
+      "v": "Entity: Form MO-PTE (election box; Part A adjustments; Part B member schedule), Schedule PTE-BD (business income deduction), Form MO-MS PTE (apportionment), Form MO-PTEAP (optional anticipated payments), MO-PTEV (payment voucher), Form 2827 (designate Affected Business Entity Representative), Form 5889 or other report to each member; plus the regular MO-1065 / MO-1120S. Members: Form MO-TC (code SPA) with MO-1040 line 42; MO-A Part 1 line 2 addback; opt-out Forms MO-PTE Opt-Out (resident) / MO-PTENR (nonresident). Resident credit for another state's PTE tax: Form MO-CR.",
+      "src": "DOR FAQs - Pass-Through Entity Tax; 2025 Form MO-PTE and instructions",
+      "url": "https://dor.mo.gov/faq/taxation/business/entity-tax.html",
+      "quote": "The member will attach Form MO-TC to their Missouri return.",
+      "verified": true
+     }
+    },
+    "localTaxes": {
+     "note": {
+      "v": "Kansas City, Missouri and St. Louis, Missouri each levy a city earnings tax on wages/net profits of residents and of nonresidents working in the city - not to be modeled (they are added back out of the Missouri itemized-deduction income-tax subtraction and of the PTE/partnership state-tax addback, and Kansas counts them as tax paid to a political subdivision).",
+      "src": "2025 MO-1040 instructions p.16 (Form MO-A Part 2 Line 10 - Earnings Taxes); City of St. Louis Collector of Revenue 'About Earnings Tax'; RSMo 92.111",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "If you entered an amount on Line 9 and you live or work in the Kansas City or St. Louis area, you may have included earnings taxes.",
+      "verified": true
+     },
+     "stLouisRate": {
+      "v": "0.01",
+      "src": "City of St. Louis, Collector of Revenue - Earnings Tax page ('About Earnings Tax')",
+      "url": "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/index.cfm",
+      "quote": "The one percent earnings tax is collected from:",
+      "verified": true
+     },
+     "kansasCityRate": {
+      "v": "0.01",
+      "src": "City of Kansas City, Missouri earnings tax page (could not be read)",
+      "url": "https://www.kcmo.gov/city-hall/departments/finance/earnings-tax",
+      "quote": "",
+      "verified": false,
+      "note": "kcmo.gov returned HTTP 403 to automated requests, so the 1% Kansas City rate could not be read from a primary source. Existence of the Kansas City earnings tax is verified by the Missouri instructions."
+     }
+    },
+    "estimatedTax": {
+     "safeHarbor": {
+      "v": "Declaration/estimated payments (Form MO-1040ES) required if Missouri estimated tax (tax less credits and withholding) is expected to be at least $100. Four equal installments: April 15, June 15, September 15 (2025) and January 15 (2026); January payment excused if the return is filed and tax paid by January 31. No underpayment addition if payments + withholding reach the 'required annual payment' = the SMALLER of 90% of current-year tax after credits (66 2/3% for farmers) or 100% of the tax shown on the prior-year return (prior year must be a 12-month year showing a liability; no 110% high-income rule). Form MO-2210 also exempts taxpayers whose tax after credits less withholding is under $500; annualized-income exceptions exist in RSMo 143.761.4.",
+      "src": "2025 MO-1040 instructions p.5 'Declaration of Estimated Tax', p.12 (Line 55), Form MO-2210 Part I (p.45); RSMo 143.521.1; RSMo 143.761.4",
+      "url": "https://dor.mo.gov/forms/MO-1040%20Instructions_2025.pdf",
+      "quote": "Residents and nonresidents are required to make a declaration of estimated tax if their Missouri estimated tax is expected to be at least $100.",
+      "verified": true,
+      "note": "The $500 de minimis appears on Form MO-2210 line 4 ('If less than $500, stop here'), not in 143.761. Nonresident's estimated tax is the prorated (Missouri-percentage) tax."
+     }
+    }
+   }
+  }
+ }
+}

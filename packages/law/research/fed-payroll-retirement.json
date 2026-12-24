@@ -1,0 +1,1539 @@
+{
+  "2025": {
+    "ss": {
+      "wageBase": {
+        "v": 176100,
+        "src": "SSA, Cost-of-Living Increase and Other Determinations for 2025, Federal Register doc. 2024-24871 (Oct. 25, 2024), summary item (1) under national average wage index / 'OASDI Contribution and Benefit Base'",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-25/pdf/2024-24871.pdf",
+        "quote": "contribution and benefit base will be $176,100 for remuneration paid in 2025",
+        "verified": true,
+        "note": "ssa.gov/oact/cola/cbb.html and the SSA COLA fact sheet returned HTTP 403 to automated fetches, so the official Federal Register determination is cited instead. Cross-check: IRS Pub. 15 (Circular E) (2025): \"The social security wage base limit is $176,100.\" (https://www.irs.gov/pub/irs-prior/p15--2025.pdf); Schedule SE (Form 1040) 2025: \"If $176,100 or more, skip lines\" (https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf)"
+      },
+      "employeeRate": {
+        "v": "0.062",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 9, 'Tax rates and the social security wage base limit'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "For 2025, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+        "verified": true,
+        "note": "Statute: IRC 3101(a)."
+      },
+      "employerRate": {
+        "v": "0.062",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 9, 'Tax rates and the social security wage base limit'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "For 2025, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+        "verified": true,
+        "note": "Statute: IRC 3111(a)."
+      }
+    },
+    "medicare": {
+      "employeeRate": {
+        "v": "0.0145",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 9",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+        "verified": true,
+        "note": "No wage base limit. Excludes the 0.9% Additional Medicare Tax (employee only). Statute: IRC 3101(b)(1)."
+      },
+      "employerRate": {
+        "v": "0.0145",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 9",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+        "verified": true,
+        "note": "Statute: IRC 3111(b)."
+      },
+      "partBStandardPremium": {
+        "v": 185.0,
+        "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+        "quote": "The standard monthly premium for Medicare Part B enrollees will be $185.00 for 2025",
+        "verified": true,
+        "note": "Monthly."
+      },
+      "partBDeductible": {
+        "v": 257,
+        "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+        "quote": "The annual deductible for all Medicare Part B beneficiaries will be $257 in 2025",
+        "verified": true,
+        "note": "Annual."
+      }
+    },
+    "se": {
+      "ssRate": {
+        "v": "0.124",
+        "src": "Schedule SE (Form 1040) 2025, Part I, line 10",
+        "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+        "quote": "Multiply the smaller of line 6 or line 9 by 12.4% (0.124)",
+        "verified": true,
+        "note": "Statute: IRC 1401(a)."
+      },
+      "medicareRate": {
+        "v": "0.029",
+        "src": "Schedule SE (Form 1040) 2025, Part I, line 11",
+        "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+        "quote": "Multiply line 6 by 2.9% (0.029)",
+        "verified": true,
+        "note": "Excludes the 0.9% Additional Medicare Tax (Form 8959). Statute: IRC 1401(b)(1)."
+      },
+      "netEarningsFactor": {
+        "v": "0.9235",
+        "src": "Schedule SE (Form 1040) 2025, Part I, line 4a",
+        "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+        "quote": "multiply line 3 by 92.35% (0.9235)",
+        "verified": true,
+        "note": "Statute: IRC 1402(a)(12)."
+      }
+    },
+    "futa": {
+      "rate": {
+        "v": "0.006",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "the FUTA tax rate after credit is 0.6%",
+        "verified": true,
+        "note": "Net rate assumes the maximum 5.4% state credit (state taxes paid in full, on time, on the same wages). Employers in credit reduction states owe more; credit reduction states were not researched."
+      },
+      "grossRate": {
+        "v": "0.06",
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "For 2025, the FUTA tax rate is 6.0%.",
+        "verified": true,
+        "note": "Statute: IRC 3301."
+      },
+      "wageBase": {
+        "v": 7000,
+        "src": "IRS Pub. 15 (Circular E) (2025), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2025.pdf",
+        "quote": "The tax applies to the first $7,000 you pay to each employee as wages during the year",
+        "verified": true,
+        "note": "Federal wage base; state wage bases differ. Statute: IRC 3306(b)(1)."
+      }
+    },
+    "retirement": {
+      "deferral401k": {
+        "v": 23500,
+        "src": "IRS Notice 2024-80, sec. 402(g)(1) elective deferral limit",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "Thrift Savings Plan, is increased from $23,000 to $23,500",
+        "verified": true
+      },
+      "catchUp50": {
+        "v": 7500,
+        "src": "IRS Notice 2024-80, sec. 414(v)(2)(B)(i)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "generally applies for individuals aged 50 or over remains $7,500",
+        "verified": true
+      },
+      "catchUp60to63": {
+        "v": 11250,
+        "src": "IRS Notice 2024-80, sentence on sec. 414(v)(2)(E)(i) (individuals who attain age 60, 61, 62, or 63 in 2025), spanning pp. 1-2",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "2025 is $11,250",
+        "verified": true,
+        "note": "Total catch-up limit for individuals who attain age 60, 61, 62, or 63 in 2025 (sec. 414(v)(2)(E)(i)); the notice presents it as the limitation 'that applies' to those individuals in place of the general age-50 amount, so do not add the two together."
+      },
+      "limit415c": {
+        "v": 70000,
+        "src": "IRS Notice 2024-80, sec. 415(c)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "section 415(c)(1)(A) is increased in 2025 from $69,000 to $70,000",
+        "verified": true
+      },
+      "limit415b": {
+        "v": 280000,
+        "src": "IRS Notice 2024-80, sec. 415(b)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "benefit plan under section 415(b)(1)(A) of the Code is increased from $275,000 to $280,000",
+        "verified": true
+      },
+      "compCap": {
+        "v": 350000,
+        "src": "IRS Notice 2024-80, sec. 401(a)(17)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "408(k)(3)(C), and 408(k)(6)(D)(ii) is increased from $345,000 to $350,000",
+        "verified": true
+      },
+      "iraLimit": {
+        "v": 7000,
+        "src": "IRS Notice 2024-80, sec. 219(b)(5)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "deductible qualified retirement contributions for a taxable year remains $7,000",
+        "verified": true
+      },
+      "iraCatchUp": {
+        "v": 1000,
+        "src": "IRS Notice 2024-80, sec. 219(b)(5)(B)(ii)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "individuals who have attained age 50 before the close of the taxable year remains $1,000",
+        "verified": true
+      },
+      "sepMaxPct": {
+        "v": "0.25",
+        "src": "IRS Pub. 560 (2025), ch. 2 (SEPs), 'Contribution Limits'",
+        "url": "https://www.irs.gov/pub/irs-pdf/p560.pdf",
+        "quote": "can't exceed the lesser of 25% of the employee's compensation or $70,000",
+        "verified": true,
+        "note": "Employer SEP contribution cap is the lesser of 25% of compensation or the sec. 415(c) dollar limit. For a self-employed owner the effective rate is 20% of net SE earnings (see allYears.solo401k.selfEmployedRule). Statute: IRC 402(h)(2)."
+      },
+      "sepMinComp": {
+        "v": 750,
+        "src": "IRS Notice 2024-80, sec. 408(k)(2)(C)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "regarding simplified employee pensions remains $750",
+        "verified": true
+      },
+      "simpleDeferral": {
+        "v": 16500,
+        "src": "IRS Notice 2024-80, sec. 408(p)(2)(E)(i)(III)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "contributions under a SIMPLE 401(k) plan is increased from $16,000 to $16,500",
+        "verified": true,
+        "note": "General SIMPLE limit; a higher limit applies to certain employers under sec. 408(p)(2)(E)(i)(I)/(II) (see the notice)."
+      },
+      "iraDeductionPhaseout": {
+        "activeSingleStart": {
+          "v": 79000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $79,000 and $89,000",
+          "verified": true,
+          "note": "Single and head of household, active participant."
+        },
+        "activeSingleEnd": {
+          "v": 89000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $79,000 and $89,000",
+          "verified": true
+        },
+        "activeMfjStart": {
+          "v": 126000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "the income phase-out range is between $126,000 and $146,000",
+          "verified": true,
+          "note": "Married filing jointly, contributing spouse is an active participant."
+        },
+        "activeMfjEnd": {
+          "v": 146000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "the income phase-out range is between $126,000 and $146,000",
+          "verified": true
+        },
+        "spouseActiveStart": {
+          "v": 236000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "income is between $236,000 and $246,000",
+          "verified": true,
+          "note": "Contributor is not an active participant but spouse is."
+        },
+        "spouseActiveEnd": {
+          "v": 246000,
+          "src": "IRS Notice 2024-80, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "income is between $236,000 and $246,000",
+          "verified": true
+        }
+      },
+      "rothIraPhaseout": {
+        "singleStart": {
+          "v": 150000,
+          "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "the income phase-out range is between $150,000 and $165,000",
+          "verified": true,
+          "note": "Singles and heads of household."
+        },
+        "singleEnd": {
+          "v": 165000,
+          "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "the income phase-out range is between $150,000 and $165,000",
+          "verified": true
+        },
+        "mfjStart": {
+          "v": 236000,
+          "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "is between $236,000 and $246,000 for married couples filing jointly",
+          "verified": true
+        },
+        "mfjEnd": {
+          "v": 246000,
+          "src": "IRS Notice 2024-80, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+          "quote": "is between $236,000 and $246,000 for married couples filing jointly",
+          "verified": true
+        }
+      },
+      "highEarnerRothCatchUpWageThreshold": {
+        "v": 145000,
+        "src": "IRS Notice 2024-80, sec. 414(v)(7)(A) Roth catch-up wage threshold",
+        "url": "https://www.irs.gov/pub/irs-drop/n-24-80.pdf",
+        "quote": "for 2025 must be designated Roth contributions, remains $145,000",
+        "verified": true,
+        "note": "This is the 2024 FICA-wage threshold that would govern 2025 catch-ups, BUT the Roth catch-up mandate was not enforced for 2025: IRS Notice 2023-62: \"until taxable years beginning after December 31, 2025, (1) those catch-up contributions will be treated as satisfying the requirements of section 414(v)(7)(A)\" (https://www.irs.gov/pub/irs-drop/n-23-62.pdf)."
+      }
+    },
+    "hsa": {
+      "selfOnly": {
+        "v": 4300,
+        "src": "Rev. Proc. 2024-25, annual contribution limitation, sec. 223(b)(2)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-25.pdf",
+        "quote": "deductible health plan is $4,300",
+        "verified": true
+      },
+      "family": {
+        "v": 8550,
+        "src": "Rev. Proc. 2024-25, annual contribution limitation, sec. 223(b)(2)(B)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-24-25.pdf",
+        "quote": "deductible health plan is $8,550",
+        "verified": true
+      },
+      "catchUp": {
+        "v": 1000,
+        "src": "26 U.S.C. 223(b)(3) (U.S. Code 2024 ed., govinfo), sec. 223(b)(3)(B) table",
+        "url": "https://www.govinfo.gov/link/uscode/26/223?type=usc&year=mostrecent&link-type=html",
+        "quote": "2009 and thereafter | $1,000.",
+        "verified": true,
+        "note": "Statutory, not indexed; additional contribution for individuals age 55 or older (IRC 223(b)(3)). Corroborated: IRS Pub. 969 (2025): \"contribution limit is increased by $1,000\" (https://www.irs.gov/pub/irs-pdf/p969.pdf)"
+      }
+    },
+    "irmaa": {
+      "v": {
+        "lookbackYears": 2,
+        "tiers": {
+          "single": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 106000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 185.0,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 106000,
+              "magiOverInclusive": false,
+              "magiUpTo": 133000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 259.0,
+              "partBIrmaaMonthly": 74.0,
+              "partDSurchargeMonthly": 13.7
+            },
+            {
+              "magiOver": 133000,
+              "magiOverInclusive": false,
+              "magiUpTo": 167000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 370.0,
+              "partBIrmaaMonthly": 185.0,
+              "partDSurchargeMonthly": 35.3
+            },
+            {
+              "magiOver": 167000,
+              "magiOverInclusive": false,
+              "magiUpTo": 200000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 480.9,
+              "partBIrmaaMonthly": 295.9,
+              "partDSurchargeMonthly": 57.0
+            },
+            {
+              "magiOver": 200000,
+              "magiOverInclusive": false,
+              "magiUpTo": 500000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 591.9,
+              "partBIrmaaMonthly": 406.9,
+              "partDSurchargeMonthly": 78.6
+            },
+            {
+              "magiOver": 500000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 628.9,
+              "partBIrmaaMonthly": 443.9,
+              "partDSurchargeMonthly": 85.8
+            }
+          ],
+          "mfj": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 212000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 185.0,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 212000,
+              "magiOverInclusive": false,
+              "magiUpTo": 266000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 259.0,
+              "partBIrmaaMonthly": 74.0,
+              "partDSurchargeMonthly": 13.7
+            },
+            {
+              "magiOver": 266000,
+              "magiOverInclusive": false,
+              "magiUpTo": 334000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 370.0,
+              "partBIrmaaMonthly": 185.0,
+              "partDSurchargeMonthly": 35.3
+            },
+            {
+              "magiOver": 334000,
+              "magiOverInclusive": false,
+              "magiUpTo": 400000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 480.9,
+              "partBIrmaaMonthly": 295.9,
+              "partDSurchargeMonthly": 57.0
+            },
+            {
+              "magiOver": 400000,
+              "magiOverInclusive": false,
+              "magiUpTo": 750000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 591.9,
+              "partBIrmaaMonthly": 406.9,
+              "partDSurchargeMonthly": 78.6
+            },
+            {
+              "magiOver": 750000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 628.9,
+              "partBIrmaaMonthly": 443.9,
+              "partDSurchargeMonthly": 85.8
+            }
+          ],
+          "mfsLivedTogether": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 106000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 185.0,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 106000,
+              "magiOverInclusive": false,
+              "magiUpTo": 394000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 591.9,
+              "partBIrmaaMonthly": 406.9,
+              "partDSurchargeMonthly": 78.6
+            },
+            {
+              "magiOver": 394000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 628.9,
+              "partBIrmaaMonthly": 443.9,
+              "partDSurchargeMonthly": 85.8
+            }
+          ]
+        }
+      },
+      "src": "CMS Fact Sheet, 2025 Medicare Parts A & B Premiums and Deductibles (Nov. 8, 2024), tables 'Full Part B Coverage' and 'Medicare Part D Income-Related Monthly Adjustment Amounts'",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2025-medicare-parts-b-premiums-and-deductibles",
+      "quote": "Greater than $106,000 and less than or equal to $133,000 | Greater than $212,000 and less than or equal to $266,000 | 74.00 | 259.00",
+      "verified": true,
+      "note": "Tier amounts are for 2025 premiums; SSA generally uses MAGI from the tax return 2 years earlier (2023) - see allYears.irmaa.lookbackRule. partBMonthly = TOTAL monthly Part B premium (standard + IRMAA); partBIrmaaMonthly = the adjustment alone; partDSurchargeMonthly = Part D IRMAA paid in addition to the plan premium. Boundary flags reproduce CMS wording exactly: 'less than or equal to' -> magiUpToInclusive true; the second-highest tier is 'less than' its ceiling and the top tier is 'greater than or equal to'. mfsLivedTogether = married, lived with spouse at any time in the year, filing separately. Part D quote: \"Greater than $106,000 and less than or equal to $133,000 | Greater than $212,000 and less than or equal to $266,000 | 13.70\"."
+    }
+  },
+  "2026": {
+    "ss": {
+      "wageBase": {
+        "v": 184500,
+        "src": "SSA, Cost-of-Living Increase and Other Determinations for 2026, Federal Register doc. 2025-19763 (Nov. 3, 2025), summary item (1) under national average wage index / 'OASDI Contribution and Benefit Base'",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-03/pdf/2025-19763.pdf",
+        "quote": "contribution and benefit base will be $184,500 for remuneration paid in 2026",
+        "verified": true,
+        "note": "ssa.gov/oact/cola/cbb.html and the SSA COLA fact sheet returned HTTP 403 to automated fetches, so the official Federal Register determination is cited instead. Cross-check: IRS Pub. 15 (Circular E) (2026): \"The social security wage base limit is $184,500.\" (https://www.irs.gov/pub/irs-prior/p15--2026.pdf); Schedule SE (Form 1040) 2026: \"If $184,500 or more, skip lines\" (https://www.irs.gov/pub/irs-pdf/f1040sse.pdf)"
+      },
+      "employeeRate": {
+        "v": "0.062",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 9, 'Tax rates and the social security wage base limit'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "For 2026, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+        "verified": true,
+        "note": "Statute: IRC 3101(a)."
+      },
+      "employerRate": {
+        "v": "0.062",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 9, 'Tax rates and the social security wage base limit'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "For 2026, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).",
+        "verified": true,
+        "note": "Statute: IRC 3111(a)."
+      }
+    },
+    "medicare": {
+      "employeeRate": {
+        "v": "0.0145",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 9",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+        "verified": true,
+        "note": "No wage base limit. Excludes the 0.9% Additional Medicare Tax (employee only). Statute: IRC 3101(b)(1)."
+      },
+      "employerRate": {
+        "v": "0.0145",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 9",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)",
+        "verified": true,
+        "note": "Statute: IRC 3111(b)."
+      },
+      "partBStandardPremium": {
+        "v": 202.9,
+        "src": "CMS Fact Sheet, 2026 Medicare Parts A & B Premiums and Deductibles (Nov. 14, 2025), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+        "quote": "The standard monthly premium for Medicare Part B enrollees will be $202.90 for 2026",
+        "verified": true,
+        "note": "Monthly."
+      },
+      "partBDeductible": {
+        "v": 283,
+        "src": "CMS Fact Sheet, 2026 Medicare Parts A & B Premiums and Deductibles (Nov. 14, 2025), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+        "quote": "The annual deductible for all Medicare Part B beneficiaries will be $283 in 2026",
+        "verified": true,
+        "note": "Annual."
+      }
+    },
+    "se": {
+      "ssRate": {
+        "v": "0.124",
+        "src": "Schedule SE (Form 1040) 2026, Part I, line 10",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+        "quote": "Multiply the smaller of line 6 or line 9 by 12.4% (0.124)",
+        "verified": true,
+        "note": "Statute: IRC 1401(a)."
+      },
+      "medicareRate": {
+        "v": "0.029",
+        "src": "Schedule SE (Form 1040) 2026, Part I, line 11",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+        "quote": "Multiply line 6 by 2.9% (0.029)",
+        "verified": true,
+        "note": "Excludes the 0.9% Additional Medicare Tax (Form 8959). Statute: IRC 1401(b)(1)."
+      },
+      "netEarningsFactor": {
+        "v": "0.9235",
+        "src": "Schedule SE (Form 1040) 2026, Part I, line 4a",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+        "quote": "multiply line 3 by 92.35% (0.9235)",
+        "verified": true,
+        "note": "Statute: IRC 1402(a)(12)."
+      }
+    },
+    "futa": {
+      "rate": {
+        "v": "0.006",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "the FUTA tax rate after credit is 0.6%",
+        "verified": true,
+        "note": "Net rate assumes the maximum 5.4% state credit (state taxes paid in full, on time, on the same wages). Employers in credit reduction states owe more; credit reduction states were not researched."
+      },
+      "grossRate": {
+        "v": "0.06",
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "For 2026, the FUTA tax rate is 6.0%.",
+        "verified": true,
+        "note": "Statute: IRC 3301."
+      },
+      "wageBase": {
+        "v": 7000,
+        "src": "IRS Pub. 15 (Circular E) (2026), sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "quote": "The tax applies to the first $7,000 you pay to each employee as wages during the year",
+        "verified": true,
+        "note": "Federal wage base; state wage bases differ. Statute: IRC 3306(b)(1)."
+      }
+    },
+    "retirement": {
+      "deferral401k": {
+        "v": 24500,
+        "src": "IRS Notice 2025-67, sec. 402(g)(1) elective deferral limit",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "Thrift Savings Plan, is increased from $23,500 to $24,500",
+        "verified": true
+      },
+      "catchUp50": {
+        "v": 8000,
+        "src": "IRS Notice 2025-67, sec. 414(v)(2)(B)(i)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "generally applies for individuals aged 50 or over is increased from $7,500 to $8,000",
+        "verified": true
+      },
+      "catchUp60to63": {
+        "v": 11250,
+        "src": "IRS Notice 2025-67, sentence on sec. 414(v)(2)(E)(i), pp. 1-2",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "age 60, 61, 62, or 63 in 2026 remains $11,250",
+        "verified": true,
+        "note": "Total catch-up limit for individuals who attain age 60, 61, 62, or 63 in 2026 (sec. 414(v)(2)(E)(i)); the notice presents it as the limitation 'that applies' to those individuals in place of the general age-50 amount, so do not add the two together."
+      },
+      "limit415c": {
+        "v": 72000,
+        "src": "IRS Notice 2025-67, sec. 415(c)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "section 415(c)(1)(A) is increased in 2026 from $70,000 to $72,000",
+        "verified": true
+      },
+      "limit415b": {
+        "v": 290000,
+        "src": "IRS Notice 2025-67, sec. 415(b)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "benefit plan under section 415(b)(1)(A) of the Code is increased from $280,000 to $290,000",
+        "verified": true
+      },
+      "compCap": {
+        "v": 360000,
+        "src": "IRS Notice 2025-67, sec. 401(a)(17)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "408(k)(3)(C), and 408(k)(6)(D)(ii) is increased from $350,000 to $360,000",
+        "verified": true
+      },
+      "iraLimit": {
+        "v": 7500,
+        "src": "IRS Notice 2025-67, sec. 219(b)(5)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "deductible qualified retirement contributions for a taxable year is increased from $7,000 to $7,500",
+        "verified": true
+      },
+      "iraCatchUp": {
+        "v": 1100,
+        "src": "IRS Notice 2025-67, sec. 219(b)(5)(B)(ii)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "of the taxable year is increased from $1,000 to $1,100",
+        "verified": true
+      },
+      "sepMaxPct": {
+        "v": "0.25",
+        "src": "26 U.S.C. 402(h)(2) (U.S. Code 2024 ed., govinfo), sec. 402(h)(2)(A)",
+        "url": "https://www.govinfo.gov/link/uscode/26/402?type=usc&year=mostrecent&link-type=html",
+        "quote": "25 percent of the compensation (within the meaning of section 414(s)) from such employer includible in the employee's gross income",
+        "verified": true,
+        "note": "Statutory percentage, not indexed; no Pub. 560 for 2026 exists yet, so the statute is cited. Lesser of 25% of compensation or the sec. 415(c) dollar limit for 2026. Self-employed owners: effective 20% of net SE earnings."
+      },
+      "sepMinComp": {
+        "v": 800,
+        "src": "IRS Notice 2025-67, sec. 408(k)(2)(C)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "employee pensions is increased from $750 to $800",
+        "verified": true
+      },
+      "simpleDeferral": {
+        "v": 17000,
+        "src": "IRS Notice 2025-67, sec. 408(p)(2)(E)(i)(III)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "contributions under a SIMPLE 401(k) plan is increased from $16,500 to $17,000",
+        "verified": true,
+        "note": "General SIMPLE limit; a higher limit applies to certain employers under sec. 408(p)(2)(E)(i)(I)/(II) (see the notice)."
+      },
+      "iraDeductionPhaseout": {
+        "activeSingleStart": {
+          "v": 81000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $81,000 and $91,000",
+          "verified": true,
+          "note": "Single and head of household, active participant."
+        },
+        "activeSingleEnd": {
+          "v": 91000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $81,000 and $91,000",
+          "verified": true
+        },
+        "activeMfjStart": {
+          "v": 129000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "the income phase-out range is between $129,000 and $149,000",
+          "verified": true,
+          "note": "Married filing jointly, contributing spouse is an active participant."
+        },
+        "activeMfjEnd": {
+          "v": 149000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "the income phase-out range is between $129,000 and $149,000",
+          "verified": true
+        },
+        "spouseActiveStart": {
+          "v": 242000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "income is between $242,000 and $252,000",
+          "verified": true,
+          "note": "Contributor is not an active participant but spouse is."
+        },
+        "spouseActiveEnd": {
+          "v": 252000,
+          "src": "IRS Notice 2025-67, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "income is between $242,000 and $252,000",
+          "verified": true
+        }
+      },
+      "rothIraPhaseout": {
+        "singleStart": {
+          "v": 153000,
+          "src": "IRS Notice 2025-67, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "the income phase-out range is between $153,000 and $168,000",
+          "verified": true,
+          "note": "Singles and heads of household."
+        },
+        "singleEnd": {
+          "v": 168000,
+          "src": "IRS Notice 2025-67, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "the income phase-out range is between $153,000 and $168,000",
+          "verified": true
+        },
+        "mfjStart": {
+          "v": 242000,
+          "src": "IRS Notice 2025-67, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "is between $242,000 and $252,000 for married couples filing jointly",
+          "verified": true
+        },
+        "mfjEnd": {
+          "v": 252000,
+          "src": "IRS Notice 2025-67, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+          "quote": "is between $242,000 and $252,000 for married couples filing jointly",
+          "verified": true
+        }
+      },
+      "highEarnerRothCatchUpWageThreshold": {
+        "v": 150000,
+        "src": "IRS Notice 2025-67, sec. 414(v)(7)(A) Roth catch-up wage threshold",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf",
+        "quote": "designated as Roth contributions, is increased from $145,000 to $150,000",
+        "verified": true,
+        "note": "Threshold is applied to PRIOR-year (2025) FICA wages from the employer sponsoring the plan to decide whether 2026 catch-up contributions must be Roth. First year the mandate applies after the Notice 2023-62 transition period."
+      }
+    },
+    "hsa": {
+      "selfOnly": {
+        "v": 4400,
+        "src": "Rev. Proc. 2025-19, annual contribution limitation, sec. 223(b)(2)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
+        "quote": "deductible health plan is $4,400",
+        "verified": true
+      },
+      "family": {
+        "v": 8750,
+        "src": "Rev. Proc. 2025-19, annual contribution limitation, sec. 223(b)(2)(B)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
+        "quote": "deductible health plan is $8,750",
+        "verified": true
+      },
+      "catchUp": {
+        "v": 1000,
+        "src": "26 U.S.C. 223(b)(3) (U.S. Code 2024 ed., govinfo), sec. 223(b)(3)(B) table",
+        "url": "https://www.govinfo.gov/link/uscode/26/223?type=usc&year=mostrecent&link-type=html",
+        "quote": "2009 and thereafter | $1,000.",
+        "verified": true,
+        "note": "Statutory, not indexed; additional contribution for individuals age 55 or older (IRC 223(b)(3))."
+      }
+    },
+    "irmaa": {
+      "v": {
+        "lookbackYears": 2,
+        "tiers": {
+          "single": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 109000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 202.9,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 109000,
+              "magiOverInclusive": false,
+              "magiUpTo": 137000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 284.1,
+              "partBIrmaaMonthly": 81.2,
+              "partDSurchargeMonthly": 14.5
+            },
+            {
+              "magiOver": 137000,
+              "magiOverInclusive": false,
+              "magiUpTo": 171000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 405.8,
+              "partBIrmaaMonthly": 202.9,
+              "partDSurchargeMonthly": 37.5
+            },
+            {
+              "magiOver": 171000,
+              "magiOverInclusive": false,
+              "magiUpTo": 205000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 527.5,
+              "partBIrmaaMonthly": 324.6,
+              "partDSurchargeMonthly": 60.4
+            },
+            {
+              "magiOver": 205000,
+              "magiOverInclusive": false,
+              "magiUpTo": 500000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 649.2,
+              "partBIrmaaMonthly": 446.3,
+              "partDSurchargeMonthly": 83.3
+            },
+            {
+              "magiOver": 500000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 689.9,
+              "partBIrmaaMonthly": 487.0,
+              "partDSurchargeMonthly": 91.0
+            }
+          ],
+          "mfj": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 218000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 202.9,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 218000,
+              "magiOverInclusive": false,
+              "magiUpTo": 274000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 284.1,
+              "partBIrmaaMonthly": 81.2,
+              "partDSurchargeMonthly": 14.5
+            },
+            {
+              "magiOver": 274000,
+              "magiOverInclusive": false,
+              "magiUpTo": 342000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 405.8,
+              "partBIrmaaMonthly": 202.9,
+              "partDSurchargeMonthly": 37.5
+            },
+            {
+              "magiOver": 342000,
+              "magiOverInclusive": false,
+              "magiUpTo": 410000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 527.5,
+              "partBIrmaaMonthly": 324.6,
+              "partDSurchargeMonthly": 60.4
+            },
+            {
+              "magiOver": 410000,
+              "magiOverInclusive": false,
+              "magiUpTo": 750000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 649.2,
+              "partBIrmaaMonthly": 446.3,
+              "partDSurchargeMonthly": 83.3
+            },
+            {
+              "magiOver": 750000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 689.9,
+              "partBIrmaaMonthly": 487.0,
+              "partDSurchargeMonthly": 91.0
+            }
+          ],
+          "mfsLivedTogether": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 109000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 202.9,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 109000,
+              "magiOverInclusive": false,
+              "magiUpTo": 391000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 649.2,
+              "partBIrmaaMonthly": 446.3,
+              "partDSurchargeMonthly": 83.3
+            },
+            {
+              "magiOver": 391000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 689.9,
+              "partBIrmaaMonthly": 487.0,
+              "partDSurchargeMonthly": 91.0
+            }
+          ]
+        }
+      },
+      "src": "CMS Fact Sheet, 2026 Medicare Parts A & B Premiums and Deductibles (Nov. 14, 2025), tables 'Full Part B Coverage' and 'Medicare Part D Income-Related Monthly Adjustment Amounts'",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+      "quote": "Greater than $109,000 and less than or equal to $137,000 | Greater than $218,000 and less than or equal to $274,000 | $81.20 | $284.10",
+      "verified": true,
+      "note": "Tier amounts are for 2026 premiums; SSA generally uses MAGI from the tax return 2 years earlier (2024) - see allYears.irmaa.lookbackRule. partBMonthly = TOTAL monthly Part B premium (standard + IRMAA); partBIrmaaMonthly = the adjustment alone; partDSurchargeMonthly = Part D IRMAA paid in addition to the plan premium. Boundary flags reproduce CMS wording exactly: 'less than or equal to' -> magiUpToInclusive true; the second-highest tier is 'less than' its ceiling and the top tier is 'greater than or equal to'. mfsLivedTogether = married, lived with spouse at any time in the year, filing separately. Part D quote: \"Greater than $109,000 and less than or equal to $137,000 | Greater than $218,000 and less than or equal to $274,000 | $14.50\"."
+    }
+  },
+  "2027": {
+    "ss": {
+      "wageBase": {
+        "v": 192300,
+        "src": "SSA, Cost-of-Living Increase and Other Determinations for 2027, Federal Register doc. 2026-21796 (Oct. 26, 2026), summary item (1) under national average wage index / 'OASDI Contribution and Benefit Base'",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/pdf/2026-21796.pdf",
+        "quote": "contribution and benefit base will be $192,300 for remuneration paid in 2027",
+        "verified": true,
+        "note": "ssa.gov/oact/cola/cbb.html and the SSA COLA fact sheet returned HTTP 403 to automated fetches, so the official Federal Register determination is cited instead. Cross-check: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"The social security wage base limit is $192,300.\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      },
+      "employeeRate": {
+        "v": "0.062",
+        "src": "26 U.S.C. 3101 (U.S. Code 2024 ed., govinfo), sec. 3101(a)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap21-subchapA-sec3101.htm",
+        "quote": "a tax equal to 6.2 percent of the wages (as defined in section 3121(a)) received by the individual",
+        "verified": true,
+        "note": "Statutory rate, not year-indexed. Corroborated for 2027 by early-release draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"For 2027, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      },
+      "employerRate": {
+        "v": "0.062",
+        "src": "26 U.S.C. 3111 (U.S. Code 2024 ed., govinfo), sec. 3111(a)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap21-subchapB-sec3111.htm",
+        "quote": "equal to 6.2 percent of the wages (as defined in section 3121(a)) paid by the employer",
+        "verified": true,
+        "note": "Statutory rate, not year-indexed. Corroborated for 2027 by early-release draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"For 2027, the social security tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total).\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      }
+    },
+    "medicare": {
+      "employeeRate": {
+        "v": "0.0145",
+        "src": "26 U.S.C. 3101 (U.S. Code 2024 ed., govinfo), sec. 3101(b)(1)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap21-subchapA-sec3101.htm",
+        "quote": "a tax equal to 1.45 percent of the wages (as defined in section 3121(a)) received by him",
+        "verified": true,
+        "note": "Statutory rate. Excludes the 0.9% Additional Medicare Tax of sec. 3101(b)(2). Corroborated for 2027 by early-release draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      },
+      "employerRate": {
+        "v": "0.0145",
+        "src": "26 U.S.C. 3111 (U.S. Code 2024 ed., govinfo), sec. 3111(b)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap21-subchapB-sec3111.htm",
+        "quote": "equal to 1.45 percent of the wages (as defined in section 3121(a)) paid by the employer",
+        "verified": true,
+        "note": "Statutory rate. Corroborated for 2027 by early-release draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      },
+      "partBStandardPremium": {
+        "v": 209.4,
+        "src": "CMS Fact Sheet, 2027 Medicare Parts A & B Premiums and Deductibles (Nov. 17, 2026), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "quote": "The standard monthly premium for Medicare Part B enrollees will be $209.40 for 2027",
+        "verified": true,
+        "note": "Monthly."
+      },
+      "partBDeductible": {
+        "v": 292,
+        "src": "CMS Fact Sheet, 2027 Medicare Parts A & B Premiums and Deductibles (Nov. 17, 2026), 'Medicare Part B Premium and Deductible'",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+        "quote": "The annual deductible for all Medicare Part B beneficiaries will be $292 in 2027",
+        "verified": true,
+        "note": "Annual."
+      }
+    },
+    "se": {
+      "ssRate": {
+        "v": "0.124",
+        "src": "26 U.S.C. 1401 (U.S. Code 2024 ed., govinfo), sec. 1401(a)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap2-sec1401.htm",
+        "quote": "a tax equal to 12.4 percent of the amount of the self-employment income for such taxable year",
+        "verified": true,
+        "note": "Statutory rate. No 2027 Schedule SE has been issued yet (as of 2026-11-23)."
+      },
+      "medicareRate": {
+        "v": "0.029",
+        "src": "26 U.S.C. 1401 (U.S. Code 2024 ed., govinfo), sec. 1401(b)(1)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap2-sec1401.htm",
+        "quote": "a tax equal to 2.9 percent of the amount of the self-employment income for such taxable year",
+        "verified": true,
+        "note": "Statutory rate; excludes the 0.9% Additional Medicare Tax of sec. 1401(b)(2). No 2027 Schedule SE issued yet."
+      },
+      "netEarningsFactor": {
+        "v": "0.9235",
+        "src": "26 U.S.C. 1402(a)(12) (U.S. Code 2024 ed., govinfo), sec. 1402(a)(12)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap2-sec1402.htm",
+        "quote": "one-half of the sum of the rates imposed by subsections (a) and (b) of section 1401 for such year",
+        "verified": true,
+        "note": "DERIVED from statute: 1 - (12.4% + 2.9%)/2 = 1 - 0.0765 = 0.9235. The figure 0.9235 itself is printed on the 2026 form (Schedule SE (Form 1040) 2026: \"multiply line 3 by 92.35% (0.9235)\" (https://www.irs.gov/pub/irs-pdf/f1040sse.pdf)); no 2027 Schedule SE issued yet."
+      }
+    },
+    "futa": {
+      "rate": {
+        "v": "0.006",
+        "src": "IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT, sec. 14, 'Figuring FUTA tax'",
+        "url": "https://www.irs.gov/pub/irs-dft/p15--dft.pdf",
+        "quote": "the FUTA tax rate after credit is 0.6%",
+        "verified": true,
+        "note": "Net rate assumes the maximum 5.4% state credit (state taxes paid in full, on time, on the same wages). Employers in credit reduction states owe more; credit reduction states were not researched. Read from the early-release DRAFT of Pub. 15 (2027)."
+      },
+      "grossRate": {
+        "v": "0.06",
+        "src": "26 U.S.C. 3301 (U.S. Code 2024 ed., govinfo), sec. 3301",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap23-sec3301.htm",
+        "quote": "equal to 6 percent of the total wages (as defined in section 3306(b))",
+        "verified": true,
+        "note": "Statutory. Corroborated by draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"For 2027, the FUTA tax rate is 6.0%.\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      },
+      "wageBase": {
+        "v": 7000,
+        "src": "26 U.S.C. 3306(b)(1) (U.S. Code 2024 ed., govinfo), sec. 3306(b)(1)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleC-chap23-sec3306.htm",
+        "quote": "equal to $7,000 with respect to employment has been paid to an individual by an employer during any calendar year",
+        "verified": true,
+        "note": "Statutory federal wage base (state wage bases differ). Corroborated by draft: IRS Pub. 15 (Circular E) (2027) EARLY-RELEASE DRAFT: \"single FUTA tax wage base limit ($7,000 for 2027)\" (https://www.irs.gov/pub/irs-dft/p15--dft.pdf)"
+      }
+    },
+    "retirement": {
+      "deferral401k": {
+        "v": 25500,
+        "src": "IRS Notice 2026-66, sec. 402(g)(1) elective deferral limit",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "Thrift Savings Plan, is increased from $24,500 to $25,500",
+        "verified": true
+      },
+      "catchUp50": {
+        "v": 8500,
+        "src": "IRS Notice 2026-66, sec. 414(v)(2)(B)(i)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "generally applies for individuals aged 50 or over is increased from $8,000 to $8,500",
+        "verified": true
+      },
+      "catchUp60to63": {
+        "v": 11750,
+        "src": "IRS Notice 2026-66, sentence on sec. 414(v)(2)(E)(i), pp. 1-2",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "age 60, 61, 62, or 63 in 2027 increases from $11,250 to $11,750",
+        "verified": true,
+        "note": "Total catch-up limit for individuals who attain age 60, 61, 62, or 63 in 2027 (sec. 414(v)(2)(E)(i)); the notice presents it as the limitation 'that applies' to those individuals in place of the general age-50 amount, so do not add the two together."
+      },
+      "limit415c": {
+        "v": 75000,
+        "src": "IRS Notice 2026-66, sec. 415(c)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "section 415(c)(1)(A) is increased in 2027 from $72,000 to $75,000",
+        "verified": true
+      },
+      "limit415b": {
+        "v": 300000,
+        "src": "IRS Notice 2026-66, sec. 415(b)(1)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "benefit plan under section 415(b)(1)(A) of the Code is increased from $290,000 to $300,000",
+        "verified": true
+      },
+      "compCap": {
+        "v": 375000,
+        "src": "IRS Notice 2026-66, sec. 401(a)(17)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "408(k)(3)(C), and 408(k)(6)(D)(ii) is increased from $360,000 to $375,000",
+        "verified": true
+      },
+      "iraLimit": {
+        "v": 7500,
+        "src": "IRS Notice 2026-66, sec. 219(b)(5)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "deductible qualified retirement contributions for a taxable year remains $7,500",
+        "verified": true
+      },
+      "iraCatchUp": {
+        "v": 1100,
+        "src": "IRS Notice 2026-66, sec. 219(b)(5)(B)(ii)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "individuals who have attained age 50 before the close of the taxable year remains $1,100",
+        "verified": true
+      },
+      "sepMaxPct": {
+        "v": "0.25",
+        "src": "26 U.S.C. 402(h)(2) (U.S. Code 2024 ed., govinfo), sec. 402(h)(2)(A)",
+        "url": "https://www.govinfo.gov/link/uscode/26/402?type=usc&year=mostrecent&link-type=html",
+        "quote": "25 percent of the compensation (within the meaning of section 414(s)) from such employer includible in the employee's gross income",
+        "verified": true,
+        "note": "Statutory percentage, not indexed; no Pub. 560 for 2027 exists yet, so the statute is cited. Lesser of 25% of compensation or the sec. 415(c) dollar limit for 2027. Self-employed owners: effective 20% of net SE earnings."
+      },
+      "sepMinComp": {
+        "v": 800,
+        "src": "IRS Notice 2026-66, sec. 408(k)(2)(C)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "employee pensions remains $800",
+        "verified": true
+      },
+      "simpleDeferral": {
+        "v": 17500,
+        "src": "IRS Notice 2026-66, sec. 408(p)(2)(E)(i)(III)",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "contributions under a SIMPLE 401(k) plan is increased from $17,000 to $17,500",
+        "verified": true,
+        "note": "General SIMPLE limit; a higher limit applies to certain employers under sec. 408(p)(2)(E)(i)(I)/(II) (see the notice)."
+      },
+      "iraDeductionPhaseout": {
+        "activeSingleStart": {
+          "v": 83000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $83,000 and $93,000",
+          "verified": true,
+          "note": "Single and head of household, active participant."
+        },
+        "activeSingleEnd": {
+          "v": 93000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(2)(A)/(3)(B)(ii)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "(as defined in section 219(g)(3)(A)) between $83,000 and $93,000",
+          "verified": true
+        },
+        "activeMfjStart": {
+          "v": 133000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "the income phase-out range is between $133,000 and $153,000",
+          "verified": true,
+          "note": "Married filing jointly, contributing spouse is an active participant."
+        },
+        "activeMfjEnd": {
+          "v": 153000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(3)(B)(i)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "the income phase-out range is between $133,000 and $153,000",
+          "verified": true
+        },
+        "spouseActiveStart": {
+          "v": 250000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "income is between $250,000 and $260,000",
+          "verified": true,
+          "note": "Contributor is not an active participant but spouse is."
+        },
+        "spouseActiveEnd": {
+          "v": 260000,
+          "src": "IRS Notice 2026-66, sec. 219(g)(7)(A)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "income is between $250,000 and $260,000",
+          "verified": true
+        }
+      },
+      "rothIraPhaseout": {
+        "singleStart": {
+          "v": 158000,
+          "src": "IRS Notice 2026-66, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "the income phase-out range is between $158,000 and $173,000",
+          "verified": true,
+          "note": "Singles and heads of household."
+        },
+        "singleEnd": {
+          "v": 173000,
+          "src": "IRS Notice 2026-66, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "the income phase-out range is between $158,000 and $173,000",
+          "verified": true
+        },
+        "mfjStart": {
+          "v": 250000,
+          "src": "IRS Notice 2026-66, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "is between $250,000 and $260,000 for married couples filing jointly",
+          "verified": true
+        },
+        "mfjEnd": {
+          "v": 260000,
+          "src": "IRS Notice 2026-66, sec. 408A(c)(3)",
+          "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+          "quote": "is between $250,000 and $260,000 for married couples filing jointly",
+          "verified": true
+        }
+      },
+      "highEarnerRothCatchUpWageThreshold": {
+        "v": 155000,
+        "src": "IRS Notice 2026-66, sec. 414(v)(7)(A) Roth catch-up wage threshold",
+        "url": "https://www.irs.gov/pub/irs-drop/n-26-66.pdf",
+        "quote": "designated as Roth contributions, is increased from $150,000 to $155,000",
+        "verified": true,
+        "note": "Threshold is applied to PRIOR-year (2026) FICA wages from the employer sponsoring the plan to decide whether 2027 catch-up contributions must be Roth."
+      }
+    },
+    "hsa": {
+      "selfOnly": {
+        "v": 4500,
+        "src": "Rev. Proc. 2026-24, annual contribution limitation, sec. 223(b)(2)(A)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+        "quote": "deductible health plan is $4,500",
+        "verified": true
+      },
+      "family": {
+        "v": 9000,
+        "src": "Rev. Proc. 2026-24, annual contribution limitation, sec. 223(b)(2)(B)",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+        "quote": "deductible health plan is $9,000",
+        "verified": true
+      },
+      "catchUp": {
+        "v": 1000,
+        "src": "26 U.S.C. 223(b)(3) (U.S. Code 2024 ed., govinfo), sec. 223(b)(3)(B) table",
+        "url": "https://www.govinfo.gov/link/uscode/26/223?type=usc&year=mostrecent&link-type=html",
+        "quote": "2009 and thereafter | $1,000.",
+        "verified": true,
+        "note": "Statutory, not indexed; additional contribution for individuals age 55 or older (IRC 223(b)(3))."
+      }
+    },
+    "irmaa": {
+      "v": {
+        "lookbackYears": 2,
+        "tiers": {
+          "single": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 112000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 209.4,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 112000,
+              "magiOverInclusive": false,
+              "magiUpTo": 141000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 293.1,
+              "partBIrmaaMonthly": 83.7,
+              "partDSurchargeMonthly": 15.4
+            },
+            {
+              "magiOver": 141000,
+              "magiOverInclusive": false,
+              "magiUpTo": 177000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 418.8,
+              "partBIrmaaMonthly": 209.4,
+              "partDSurchargeMonthly": 39.7
+            },
+            {
+              "magiOver": 177000,
+              "magiOverInclusive": false,
+              "magiUpTo": 212000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 544.4,
+              "partBIrmaaMonthly": 335.0,
+              "partDSurchargeMonthly": 64.0
+            },
+            {
+              "magiOver": 212000,
+              "magiOverInclusive": false,
+              "magiUpTo": 500000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 670.0,
+              "partBIrmaaMonthly": 460.6,
+              "partDSurchargeMonthly": 88.3
+            },
+            {
+              "magiOver": 500000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 711.8,
+              "partBIrmaaMonthly": 502.4,
+              "partDSurchargeMonthly": 96.4
+            }
+          ],
+          "mfj": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 224000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 209.4,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 224000,
+              "magiOverInclusive": false,
+              "magiUpTo": 282000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 293.1,
+              "partBIrmaaMonthly": 83.7,
+              "partDSurchargeMonthly": 15.4
+            },
+            {
+              "magiOver": 282000,
+              "magiOverInclusive": false,
+              "magiUpTo": 354000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 418.8,
+              "partBIrmaaMonthly": 209.4,
+              "partDSurchargeMonthly": 39.7
+            },
+            {
+              "magiOver": 354000,
+              "magiOverInclusive": false,
+              "magiUpTo": 424000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 544.4,
+              "partBIrmaaMonthly": 335.0,
+              "partDSurchargeMonthly": 64.0
+            },
+            {
+              "magiOver": 424000,
+              "magiOverInclusive": false,
+              "magiUpTo": 750000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 670.0,
+              "partBIrmaaMonthly": 460.6,
+              "partDSurchargeMonthly": 88.3
+            },
+            {
+              "magiOver": 750000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 711.8,
+              "partBIrmaaMonthly": 502.4,
+              "partDSurchargeMonthly": 96.4
+            }
+          ],
+          "mfsLivedTogether": [
+            {
+              "magiOver": 0,
+              "magiOverInclusive": true,
+              "magiUpTo": 112000,
+              "magiUpToInclusive": true,
+              "partBMonthly": 209.4,
+              "partBIrmaaMonthly": 0.0,
+              "partDSurchargeMonthly": 0.0
+            },
+            {
+              "magiOver": 112000,
+              "magiOverInclusive": false,
+              "magiUpTo": 388000,
+              "magiUpToInclusive": false,
+              "partBMonthly": 670.0,
+              "partBIrmaaMonthly": 460.6,
+              "partDSurchargeMonthly": 88.3
+            },
+            {
+              "magiOver": 388000,
+              "magiOverInclusive": true,
+              "magiUpTo": null,
+              "magiUpToInclusive": false,
+              "partBMonthly": 711.8,
+              "partBIrmaaMonthly": 502.4,
+              "partDSurchargeMonthly": 96.4
+            }
+          ]
+        }
+      },
+      "src": "CMS Fact Sheet, 2027 Medicare Parts A & B Premiums and Deductibles (Nov. 17, 2026), tables 'Full Part B Coverage' and 'Medicare Part D Income-Related Monthly Adjustment Amounts'",
+      "url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
+      "quote": "Greater than $112,000 and less than or equal to $141,000 | Greater than $224,000 and less than or equal to $282,000 | $83.70 | $293.10",
+      "verified": true,
+      "note": "Tier amounts are for 2027 premiums; SSA generally uses MAGI from the tax return 2 years earlier (2025) - see allYears.irmaa.lookbackRule. partBMonthly = TOTAL monthly Part B premium (standard + IRMAA); partBIrmaaMonthly = the adjustment alone; partDSurchargeMonthly = Part D IRMAA paid in addition to the plan premium. Boundary flags reproduce CMS wording exactly: 'less than or equal to' -> magiUpToInclusive true; the second-highest tier is 'less than' its ceiling and the top tier is 'greater than or equal to'. mfsLivedTogether = married, lived with spouse at any time in the year, filing separately. Part D quote: \"Greater than $112,000 and less than or equal to $141,000 | Greater than $224,000 and less than or equal to $282,000 | $15.40\". Part B rows cross-checked against the Federal Register notice: CMS-8094-N, Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027, Federal Register doc. 2026-23601 (Nov. 19, 2026): \"Greater than $112,000 and less than or equal to $141,000 Greater than $224,000 and less than or equal to $282,000 $83.70 $293.10\" (https://www.federalregister.gov/d/2026-23601)"
+    }
+  },
+  "allYears": {
+    "rmd": {
+      "startAge": {
+        "v": {
+          "bornBeforeJuly1949": 70.5,
+          "bornJuly1949Through1950": 72,
+          "born1951Through1958": 73,
+          "born1959": "see rmd.startAgeBorn1959",
+          "born1960OrLater": 75,
+          "requiredBeginningDate": "April 1 of the calendar year following the later of (I) the calendar year the individual attains the applicable age or (II) the calendar year the employee retires; the retirement alternative (II) does not apply to IRAs or to 5-percent owners (IRC 401(a)(9)(C)(i)-(ii))"
+        },
+        "src": "26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01), para. (b)(2)(iv) and (vi)",
+        "url": "https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2",
+        "quote": "born on or after January 1, 1951, but before January 1, 1959, the applicable age is age 73",
+        "verified": true,
+        "note": "Age 75 rule: 26 CFR 1.401(a)(9)-2(b)(2) (eCFR as of 2026-10-01): \"In the case of an employee born on or after January 1, 1960, the applicable age is age 75.\" (https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-2). Statute: 26 U.S.C. 401(a)(9)(C)(v) (U.S. Code 2024 ed., govinfo): \"In the case of an individual who attains age 74 after December 31, 2032, the applicable age is 75.\" (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapD-partI-subpartA-sec401.htm). Pub. 590-B (2025) states only the age-73 rule: IRS Pub. 590-B (2025): \"you must begin receiving required minimum distributions by April 1 of the year following the year you reach the age 73\" (https://www.irs.gov/pub/irs-pdf/p590b.pdf)."
+      },
+      "startAgeBorn1959": {
+        "v": 73,
+        "src": "Proposed regulations REG-103529-23, Required Minimum Distributions, Federal Register doc. 2024-14543 (July 19, 2024), prop. 26 CFR 1.401(a)(9)-2(b)(2)(v), prop. reg. para. (b)(2)(v)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-07-19/pdf/2024-14543.pdf",
+        "quote": "case of an employee born in 1959, the applicable age is age 73",
+        "verified": false,
+        "note": "NOT FINAL LAW. The statute describes people born in 1959 under both the age-73 clause and the age-75 clause (sec. 401(a)(9)(C)(v)(I) and (II)); the final regulation reserves the paragraph (eCFR as of 2026-10-01 shows '(v) [Reserved]'); only the July 2024 PROPOSED regulation says 73. Treat 73 as the working assumption and re-check for a final rule. Does not bite until 2032."
+      },
+      "uniformLifetimeTable": {
+        "v": {
+          "72": 27.4,
+          "73": 26.5,
+          "74": 25.5,
+          "75": 24.6,
+          "76": 23.7,
+          "77": 22.9,
+          "78": 22.0,
+          "79": 21.1,
+          "80": 20.2,
+          "81": 19.4,
+          "82": 18.5,
+          "83": 17.7,
+          "84": 16.8,
+          "85": 16.0,
+          "86": 15.2,
+          "87": 14.4,
+          "88": 13.7,
+          "89": 12.9,
+          "90": 12.2,
+          "91": 11.5,
+          "92": 10.8,
+          "93": 10.1,
+          "94": 9.5,
+          "95": 8.9,
+          "96": 8.4,
+          "97": 7.8,
+          "98": 7.3,
+          "99": 6.8,
+          "100": 6.4,
+          "101": 6.0,
+          "102": 5.6,
+          "103": 5.2,
+          "104": 4.9,
+          "105": 4.6,
+          "106": 4.3,
+          "107": 4.1,
+          "108": 3.9,
+          "109": 3.7,
+          "110": 3.5,
+          "111": 3.4,
+          "112": 3.3,
+          "113": 3.1,
+          "114": 3.0,
+          "115": 2.9,
+          "116": 2.8,
+          "117": 2.7,
+          "118": 2.5,
+          "119": 2.3,
+          "120": 2.0
+        },
+        "src": "IRS Pub. 590-B (2025), Appendix B, Table III (Uniform Lifetime)",
+        "url": "https://www.irs.gov/pub/irs-pdf/p590b.pdf",
+        "quote": "Age Applicable Denominator Age Applicable Denominator 72 27.4 97 7.8 73 26.5 98 7.3",
+        "verified": true,
+        "note": "Key = age attained on birthday in the distribution year; value = applicable denominator (distribution period). Key '120' is the table's '120 and over' row. RMD = prior Dec. 31 balance / denominator."
+      },
+      "jointTableNote": {
+        "v": "Use the Joint and Last Survivor table (Pub. 590-B Appendix B, Table II) instead of the Uniform Lifetime table only when the owner's spouse is the sole designated beneficiary of the account and is more than 10 years younger than the owner; in every other lifetime-distribution case use Table III.",
+        "src": "IRS Pub. 590-B (2025), ch. 1, 'Which Table Do You Use To Determine Your Required Minimum Distribution?'",
+        "url": "https://www.irs.gov/pub/irs-pdf/p590b.pdf",
+        "quote": "Use Table II if you are the IRA owner and your spouse is both your sole designated beneficiary and more than 10 years younger than you.",
+        "verified": true
+      }
+    },
+    "se": {
+      "deductionRule": {
+        "v": "Deductible part of SE tax = 50% of Schedule SE line 12 (line 12 = line 10 social security portion [12.4% x the smaller of line 6 net SE earnings or the remaining wage base] + line 11 Medicare portion [2.9% x line 6]). It is an above-the-line deduction on Schedule 1 (Form 1040), line 15. The 0.9% Additional Medicare Tax is not part of line 12 and is not deductible. Net SE earnings (line 4a) = net profit x 0.9235.",
+        "src": "Schedule SE (Form 1040) 2026, Part I, line 13",
+        "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf",
+        "quote": "Multiply line 12 by 50% (0.50). Enter here and on Schedule 1 (Form 1040),",
+        "verified": true,
+        "note": "Statute: 26 U.S.C. 164(f) (U.S. Code 2024 ed., govinfo): \"an amount equal to one-half of the taxes imposed by section 1401 (other than the taxes imposed by section 1401(b)(2)) for such taxable year\" (https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partVI-sec164.htm). Same line and wording on the 2025 form: Schedule SE (Form 1040) 2025: \"Deduction for one-half of self-employment tax.\" (https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf)"
+      }
+    },
+    "seHealth": {
+      "sCorpRule": {
+        "v": "Health insurance premiums an S corporation pays or reimburses for a more-than-2% shareholder-employee are (1) deductible by the S corporation as compensation and reported as wages in the shareholder's Form W-2 box 1 (subject to income tax); (2) NOT wages for social security, Medicare or FUTA if provided under a plan meeting IRC 3121(a)(2)(B), so they are not in W-2 boxes 3/5; (3) deductible by the shareholder above the line as self-employed health insurance (IRC 162(l); Schedule 1 line 17 / Form 7206), but only if the S corporation paid or reimbursed the premiums and reported them on the W-2, and limited to the shareholder's earned income from that corporation, which for this purpose is Medicare wages (W-2 box 5) from that corporation; no deduction for any month the shareholder (or spouse) was eligible for another employer-subsidized health plan.",
+        "src": "IRS Notice 2008-1, 'Law and Analysis'",
+        "url": "https://www.irs.gov/pub/irs-drop/n-08-01.pdf",
+        "quote": "but are not wages subject to Social Security and Medicare taxes if the requirements for exclusion under section 3121(a)(2)(B) are satisfied",
+        "verified": true,
+        "note": "Additional sources read: IRS Notice 2008-1: \"the S corporation must report the accident and health insurance premiums paid or reimbursed as wages on the 2-percent\" (https://www.irs.gov/pub/irs-drop/n-08-01.pdf); Instructions for Form 1040 (2025): \"income is your Medicare wages (box 5 of Form W-2) from that corporation.\" (https://www.irs.gov/pub/irs-pdf/i1040gi.pdf) (Self-Employed Health Insurance Deduction Worksheet, Schedule 1 line 17); IRS Pub. 15 (Circular E) (2026): \"taxes, the health insurance benefits are excluded from the\" (https://www.irs.gov/pub/irs-prior/p15--2026.pdf) (sec. 5, Health insurance plans). Pub. 535 was discontinued; Form 7206 and the Form 1040 instructions are its successors for this worksheet."
+      }
+    },
+    "solo401k": {
+      "selfEmployedRule": {
+        "v": "Self-employed (sole proprietor/partner) employer contribution to a SEP, profit-sharing or solo 401(k): compensation = net earnings from self-employment = net profit minus the deduction for one-half of SE tax minus the contribution itself. Because of that circularity, a plan rate of 25% becomes an effective 20% (rate / (1 + rate)) of [net profit - one-half SE tax deduction]. Pub. 560 Deduction Worksheet for Self-Employed: step 3 = net profit - SE tax deduction (Schedule 1 line 15); step 5 = step 3 x reduced rate; capped by compensation cap x plan rate (step 6) and the sec. 415(c) dollar limit (step 8). For a solo 401(k), elective deferrals (up to the sec. 402(g) limit, plus catch-up) are added on top via steps 9-19; the employer piece is then limited to the smallest of step 7, (415(c) limit - deferrals), or one-half of (step 3 - deferrals), and deferrals cannot exceed remaining net earnings.",
+        "src": "IRS Pub. 560 (2025), ch. 5, Rate Table for Self-Employed (footnote) and Deduction Worksheet for Self-Employed",
+        "url": "https://www.irs.gov/pub/irs-pdf/p560.pdf",
+        "quote": "can't be more than 20% of your net earnings (figured without deducting contributions for yourself) from the business that has the plan",
+        "verified": true,
+        "note": "Worksheet text read: IRS Pub. 560 (2025): \"Net earnings from self-employment. Subtract step 2 from step 1\" (https://www.irs.gov/pub/irs-pdf/p560.pdf); IRS Pub. 560 (2025): \"Enter your deduction for self-employment tax from Schedule 1 (Form 1040), line 15\" (https://www.irs.gov/pub/irs-pdf/p560.pdf); rate table: IRS Pub. 560 (2025): \"25* .................... 0.200000*\" (https://www.irs.gov/pub/irs-pdf/p560.pdf). Dollar figures in the 2025 worksheet ($350,000, $70,000, $23,500) change each year - use the per-year retirement keys."
+      }
+    },
+    "irmaa": {
+      "lookbackRule": {
+        "v": {
+          "lookbackYears": 2,
+          "fallbackYears": 3
+        },
+        "src": "20 CFR 418.1135(a) (eCFR as of 2026-10-01), para. (a)",
+        "url": "https://www.ecfr.gov/current/title-20/section-418.1135",
+        "quote": "for the tax year 2 years prior to the effective year of the income-related monthly adjustment amount determination",
+        "verified": true,
+        "note": "SSA uses the tax year 3 years prior when IRS cannot supply the 2-years-prior return (para. (b)). A more recent year can be used in the circumstances of 20 CFR 418.1201-418.1270 (para. (e)). MAGI definition: 20 CFR 418.1010(b)(6) (eCFR as of 2026-10-01): \"Modified adjusted gross income is your adjusted gross income as defined by the Internal Revenue Code, plus the following forms of tax-exempt income:\" (https://www.ecfr.gov/current/title-20/section-418.1010) (i) tax-exempt interest income; (ii) U.S. savings bond interest used for higher education; (iii) foreign earned income; (iv) income from Guam, American Samoa or the Northern Mariana Islands; (v) income from Puerto Rico."
+      }
+    }
+  },
+  "_meta": {
+    "generated": "2026-11-23",
+    "scope": "Federal payroll tax, retirement plan limits, HSA, Medicare Part B/D IRMAA, RMD, SE rules; tax years 2025-2027.",
+    "method": "Every value was read from the cited primary document downloaded on 2026-11-23 (PDF text extracted with pypdf/pdfplumber; HTML parsed). Every 'quote' (and every quoted snippet inside a note) was machine-checked to occur verbatim in the extracted source text, modulo whitespace, line-break hyphenation and curly/straight quotes. IRMAA tiers and the Uniform Lifetime table were parsed programmatically from the source tables, not typed.",
+    "conventions": {
+      "money": "plain numbers (USD)",
+      "rates": "decimal strings",
+      "leaf": "{v, src, url, quote, verified, note?}"
+    },
+    "leafCounts": {
+      "verified": 124,
+      "unverified": 1,
+      "unverifiedPaths": [
+        "allYears.rmd.startAgeBorn1959"
+      ]
+    },
+    "caveats": [
+      "2027 FICA/SE/FUTA rates are statutory (U.S. Code 2024 edition on govinfo) and corroborated by the IRS early-release DRAFT of Pub. 15 (2027); final Pub. 15 (2027) and the 2027 Schedule SE were not yet issued on 2026-11-23.",
+      "ssa.gov (cbb.html and COLA fact sheets) refused automated fetches (HTTP 403); wage bases come from SSA's Federal Register determinations and were cross-checked against Pub. 15 / Schedule SE.",
+      "FUTA net rate 0.6% assumes the full 5.4% state credit; credit-reduction states were not researched.",
+      "highEarnerRothCatchUpWageThreshold is applied to PRIOR-year FICA wages; the 2025 mandate was waived by the Notice 2023-62 administrative transition period.",
+      "IRMAA tier objects carry extra keys (magiOverInclusive, magiUpToInclusive, partBIrmaaMonthly) beyond the requested four so that the exact CMS boundary wording is preserved.",
+      "RMD applicable age for people born in 1959 is unresolved in final law (proposed regulation says 73)."
+    ]
+  }
+}
