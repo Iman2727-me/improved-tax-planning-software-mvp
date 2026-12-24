@@ -111,3 +111,7 @@ npm run tax -- show dana --trace qbi.deduction
 - There is no e-filing and no connection to tax preparation software.
 
 The full list is in [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md).
+
+## License
+
+[MIT](LICENSE)
