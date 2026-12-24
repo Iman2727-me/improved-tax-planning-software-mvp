@@ -84,7 +84,7 @@ export function App() {
           <ConfirmButton className="btn small" label="Reset demo" confirmLabel="Click again to reset everything" title="Restores every sample client and removes your options and edits" onConfirm={() => { const f = freshState(); setState(f); setSel(f.order[0]!); setTrace(null); }} />
         </span>
       </div>
-      <div className="top"><h1>Tax Scenario Planner</h1><span className="muted" style={{ color: '#cfe0f0' }}>Sample Tax Firm (fictional)</span><span className="sp" /><label className="who">Working as <input value={user} onChange={(e) => setUser(e.target.value)} aria-label="Your name, recorded in the change history" /></label><button className="btn small" onClick={() => setWelcome(true)}>How this works</button></div>
+      <div className="top"><h1>Improved Tax Planning Software MVP</h1><span className="muted" style={{ color: '#cfe0f0' }}>Sample Tax Firm (fictional)</span><span className="sp" /><label className="who">Working as <input value={user} onChange={(e) => setUser(e.target.value)} aria-label="Your name, recorded in the change history" /></label><button className="btn small" onClick={() => setWelcome(true)}>How this works</button></div>
       {welcome && <div className="welcome" role="dialog" aria-label="Welcome"><div className="wbox">
         <h2>Welcome. Here is how this works.</h2>
         <p className="lead">This tool answers one kind of question: <b>“If my client changes something before year-end, how much tax do they save?”</b></p>

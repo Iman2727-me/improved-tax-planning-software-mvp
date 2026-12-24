@@ -1,4 +1,4 @@
-# Tax Scenario Planner
+# Improved Tax Planning Software MVP
 
 A tax planning workbench for accountants, built as a TypeScript monorepo. It answers one question: "If this client changes something before year-end, what happens to their tax?" You change a salary, a retirement contribution or the terms of a business sale, and the return is recomputed across the business, Form 1040 and the state returns. Every number can be opened to show its formula, its inputs and the law behind it.
 
@@ -8,13 +8,17 @@ It runs entirely in the browser with eight fictional clients. It needs no accoun
 
 > **Concept demo, not tax advice.** All people, companies and amounts are fictional. No CPA has reviewed the calculations.
 
+## Background
+
+An accountant friend walked me through the problems they run into with tax planning software. We used Claude Code to build this MVP of what a better version could look like. It was an idea I was exploring, and it is not in active development.
+
 ## Quick start
 
 You need [Node.js](https://nodejs.org) 22.13 or later in the 22 line, or Node 24.
 
 ```
-git clone https://github.com/Iman2727-me/tax-scenario-planner.git
-cd tax-scenario-planner
+git clone https://github.com/Iman2727-me/improved-tax-planning-software-mvp.git
+cd improved-tax-planning-software-mvp
 npm ci
 npm run demo
 ```
